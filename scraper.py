@@ -83,7 +83,23 @@ NOVAS_JSON = DATA_DIR / "novas.json"
 UFS = {"AC", "AL", "AP", "AM", "BA", "CE", "DF", "ES", "GO", "MA", "MT", "MS", "MG", "PA",
        "PB", "PR", "PE", "PI", "RJ", "RN", "RS", "RO", "RR", "SC", "SP", "SE", "TO"}
 
-TRADUCAO = {  # o portal às vezes responde em inglês
+ESTADOS_UF = {
+    "acre": "AC", "alagoas": "AL", "amapa": "AP", "amazonas": "AM", "bahia": "BA", "ceara": "CE",
+    "distrito federal": "DF", "espirito santo": "ES", "goias": "GO", "maranhao": "MA", "mato grosso": "MT",
+    "mato grosso do sul": "MS", "minas gerais": "MG", "para": "PA", "paraiba": "PB", "parana": "PR",
+    "pernambuco": "PE", "piaui": "PI", "rio de janeiro": "RJ", "rio grande do norte": "RN",
+    "rio grande do sul": "RS", "rondonia": "RO", "roraima": "RR", "santa catarina": "SC", "sao paulo": "SP",
+    "sergipe": "SE", "tocantins": "TO",
+}
+
+TRADUCAO = {  # o portal às vezes responde em inglês ou em códigos internos
+    "on-site": "Presencial", "hybrid": "Híbrido", "remote": "Remoto",
+    "vacancy_type_effective": "CLT", "vacancy_legal_entity": "PJ", "vacancy_type_autonomous": "Autônomo",
+    "vacancy_type_internship": "Estágio", "vacancy_type_temporary": "Temporário",
+    "vacancy_type_talent_pool": "Banco de talentos", "vacancy_type_intermittent": "Intermitente",
+    "vacancy_type_lecturer": "Docente", "vacancy_type_apprentice": "Jovem aprendiz",
+    "vacancy_type_trainee": "Trainee", "vacancy_type_associate": "Associado",
+    "vacancy_type_freelancer": "Freelancer", "vacancy_type_summer": "Temporário", "vacancy_type_outsource": "Terceirizado",
     "On site": "Presencial", "Hybrid": "Híbrido", "Remote": "Remoto",
     "Effective": "CLT", "Legal Entity": "PJ", "Autonomous": "Autônomo",
     "Internship": "Estágio", "Temporary": "Temporário", "Talent Pool": "Banco de talentos",
@@ -194,7 +210,8 @@ def _gupy_next_data(html: str) -> list[dict]:
             "titulo": j.get("name", ""),
             "empresa": j.get("careerPageName", ""),
             "cidade": j.get("city", "") or "",
-            "uf": (j.get("state") or "")[:2].upper() if len(j.get("state") or "") == 2 else "",
+            "uf": uf_de(j.get("state") or ""),
+            "estado": j.get("state") or "",
             "modelo": TRADUCAO.get(j.get("workplaceType", ""), j.get("workplaceType", "")),
             "contrato": TRADUCAO.get(j.get("type", ""), j.get("type", "")),
             "pcd": bool(j.get("disabilities")),
@@ -545,6 +562,25 @@ def gerar_slug(v: dict) -> str:
 # PIPELINE
 # ----------------------------------------------------------------------------
 
+def uf_de(estado: str) -> str:
+    e = (estado or "").strip()
+    if e.upper() in UFS:
+        return e.upper()
+    return ESTADOS_UF.get(normalizar(e).strip(), "")
+
+
+def arrumar_campos(v: dict) -> dict:
+    """Traduz códigos do portal (on-site, vacancy_type_effective...) e o estado por extenso para a UF."""
+    for campo in ("modelo", "contrato"):
+        bruto = v.get(campo) or ""
+        v[campo] = TRADUCAO.get(bruto, TRADUCAO.get(bruto.lower(), bruto))
+    if not v.get("uf") and v.get("estado"):
+        v["uf"] = uf_de(v["estado"])
+    if v.get("empresa") and v["empresa"].islower():
+        v["empresa"] = v["empresa"][:1].upper() + v["empresa"][1:]
+    return v
+
+
 def processar(brutas: list[dict], agora: datetime) -> list[dict]:
     limite = (agora - timedelta(days=IDADE_MAXIMA_DIAS)).date().isoformat()
     limpas = {}
@@ -553,6 +589,7 @@ def processar(brutas: list[dict], agora: datetime) -> list[dict]:
             continue
         if v.get("publicada_em") and v["publicada_em"] < limite:
             continue
+        arrumar_campos(v)
         v.update(taxonomia.classificar(v["titulo"]))
         v["slug"] = gerar_slug(v)
         limpas.setdefault(v["id"], v)  # dedup: mesma vaga aparece em vários termos
@@ -561,7 +598,14 @@ def processar(brutas: list[dict], agora: datetime) -> list[dict]:
 
 def carregar_base() -> dict:
     if BASE_JSON.exists():
-        return {v["id"]: v for v in json.loads(BASE_JSON.read_text(encoding="utf-8"))["vagas"]}
+        base = {}
+        for v in json.loads(BASE_JSON.read_text(encoding="utf-8"))["vagas"]:
+            if not taxonomia.eh_do_nicho(v.get("titulo", "")):  # regras do nicho podem ter mudado
+                continue
+            arrumar_campos(v)
+            v.update(taxonomia.classificar(v["titulo"]))
+            base[v["id"]] = v
+        return base
     return {}
 
 

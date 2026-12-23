@@ -32,26 +32,29 @@ ESPECIALIDADES = [
     ("civil", "Civil", "engenharia",
      ["civil", "producao civil"], ["obra", "orcament", "edificac", "estrutur", "residente", "pavimenta", "construc",
                                    "custos", "fundac", "geotecn", "hidraul", "hidrossanit", "drenagem", "rodovi",
-                                   "ferrovi", "barragem", "concreto", "infraestrutura", "incorpora", "terraplen"]),
+                                   "ferrovi", "barragem", "concreto", "infraestrutura", "incorpora", "terraplen",
+                                   "incendio", "avcb", "ppci"]),
     ("eletrica", "Elétrica", "engenharia",
      ["eletric", "eletrotec", "eletronic"], ["energia", "subestac", "spda", "automacao", "instrumentac",
                                               "fotovolt", "solar", "transmissao", "distribuicao de energia", "telecom"]),
     ("mecanica", "Mecânica", "engenharia",
      ["mecanic", "mecatronic", "automotiv", "naval"], ["hvac", "climatiz", "refrigerac", "nr 12", "nr12",
-                                                                  "caldeir", "soldagem", "usinagem", "confiabilidade"]),
+                                                                  "caldeir", "soldagem", "usinagem", "confiabilidade",
+                                                                  "motor", "rotativ", "manutencao", "pcm", "equipamentos"]),
     ("seguranca-do-trabalho", "Segurança do Trabalho", "engenharia",
      ["seguranca do trabalho", "seguranca ocupacional"], ["sesmt", "higiene ocupacional", "sst"]),
     ("ambiental", "Ambiental e Sanitária", "engenharia",
-     ["ambiental", "sanitar"], ["saneamento", "licenciamento", "residuos", "efluente"]),
+     ["ambiental", "sanitar"], ["saneamento", "licenciamento", "residuos", "efluente", "agua", "aguas"]),
     ("producao", "Produção", "engenharia",
      ["engenheiro de producao", "engenheira de producao", "engenharia de producao", "engenheiro a de producao"],
-     ["melhoria continua", "lean", "pcp"]),
+     ["melhoria continua", "lean", "pcp", "manufatura", "qualidade fornecedor"]),
 ]
 OUTRAS = ("outras", "Outras engenharias", "engenharia")
 
 # Especialidades que o site NÃO cobre: a vaga é descartada se o título só aponta para elas
 FORA_DO_SITE = ["metalurg", "quimic", "petroquim", "engenharia de alimentos", "engenheiro de alimentos",
-                "de minas", "mineracao", "geolog", "agrimens", "cartograf"]
+                "de minas", "mineracao", " mina ", "geolog", "agrimens", "cartograf",
+                "engenharia clinica", "engenheiro clinico", "engenheira clinica"]
 
 # Funções (o que a pessoa faz), cruzam com qualquer especialidade
 FUNCOES = [
@@ -99,10 +102,10 @@ CATEGORIAS_PROJETO = [
 
 # Precisa ter pelo menos uma destas raízes para ser do nicho
 RAIZES = ["engenh", "arquitet", "urbanis", "paisagis", "orcamentist", "coordenador de obra", "gerente de obra"]
-EXCLUIR = ["estagio", "estagiario", "jovem aprendiz", "trainee de vendas", "tecnico em", "auxiliar", "vendedor",
+EXCLUIR = ["estagio", "estagiari", "mediador pedagogico", "engenheiro de sistema ", "engenheira de sistema ", "tecnico de engenharia", "tecnico a de engenharia", "tecnico a engenharia", "tecnico engenharia", "jovem aprendiz", "trainee de vendas", "tecnico em", "auxiliar", "vendedor",
            "assistente administrativo"]
 # Vagas de TI que usam "engenheiro"/"arquiteto" no título (palavras inteiras)
-TI = ["software", "dados", "data", "cloud", "devops", "devsecops", "sre", "sistemas", "solucoes", "solucao", "ti",
+TI = ["software", "dados", "data", "cloud", "devops", "devsecops", "sre", "sistemas", "visao computacional", "solucoes", "solucao", "ti",
       "tecnologia da informacao", "integracao", "integracoes", "ciberseguranca", "seguranca da informacao",
       "machine learning", "ml", "ia", "inteligencia artificial", "llm", "front", "frontend", "front end", "backend",
       "back end", "fullstack", "full stack", "mobile", "android", "ios", "qa", "testes", "kafka", "java", "python",
