@@ -1,0 +1,20 @@
+---
+import Base from "../layouts/Base.astro";
+import ListaVagas from "../components/ListaVagas.astro";
+import { SITE } from "../config";
+import { vagas, atualizadoEm, horaBR } from "../lib/vagas";
+---
+<Base titulo={`Vagas de engenharia e arquitetura — ${SITE.nome}`}
+      descricao={`${vagas.length} vagas de engenharia e arquitetura abertas agora no Brasil, presenciais e remotas.`}>
+  <section class="secao">
+    <div class="wrap estreito">
+      <h1 class="h">Vagas de engenharia e arquitetura</h1>
+      <p class="atual">Atualizado em {horaBR(atualizadoEm)}</p>
+      <ListaVagas vagas={vagas} />
+    </div>
+  </section>
+</Base>
+<style>
+  .h { font-size: clamp(1.8rem, 5vw, 2.4rem); margin: 0 0 4px; }
+  .atual { color: var(--suave); margin: 0 0 20px; font-size: .9rem; }
+</style>

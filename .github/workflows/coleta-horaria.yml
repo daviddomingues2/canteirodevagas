@@ -1,0 +1,39 @@
+name: Coleta horária de vagas
+
+on:
+  schedule:
+    - cron: "7 */3 * * *"    # a cada 3 horas (~240 publicações/mês; o plano grátis do Cloudflare permite 500)
+  workflow_dispatch:          # botão "Run workflow" para rodar na mão
+
+permissions:
+  contents: write
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: |
+          pip install requests beautifulsoup4 playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Rodar coletor
+        env:
+          JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
+        run: python scraper.py
+
+      - name: Salvar dados no repositório
+        run: |
+          git config user.name "canteiro-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git pull --rebase
+          git add data/
+          git diff --staged --quiet || git commit -m "vagas: $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push

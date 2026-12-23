@@ -1,0 +1,38 @@
+---
+import { type Vaga, dataCurta, iniciais } from "../lib/vagas";
+interface Props { v: Vaga; }
+const { v } = Astro.props;
+const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+---
+<li class="item" data-area={v.area} data-esp={v.especialidade_slug} data-func={v.funcao_slug} data-modelo={v.modelo}
+    data-uf={v.uf} data-txt={norm(`${v.titulo} ${v.empresa} ${v.cidade} ${v.uf}`)}>
+  <a href={`/vaga/${v.slug}/`}>
+    <span class="avatar" aria-hidden="true">
+      {v.logo ? <img src={v.logo} alt="" loading="lazy" referrerpolicy="no-referrer" width="44" height="44" /> : iniciais(v.empresa)}
+    </span>
+    <span class="corpo">
+      <span class="titulo">{v.titulo}</span>
+      <span class="sub">{v.empresa} · <time datetime={v.publicada_em ?? ""}>{dataCurta(v.publicada_em)}</time></span>
+      <span class="tags">
+        {v.modelo === "Remoto" ? <span class="remoto">Remoto</span> : v.cidade && <span>{v.cidade}{v.uf && `, ${v.uf}`}</span>}
+        {v.modelo === "Híbrido" && <span>Híbrido</span>}
+        {v.contrato && <span>{v.contrato}</span>}
+        <span class="esp">{v.especialidade}</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<style>
+  .item a { display: flex; gap: 14px; padding: 18px 4px; text-decoration: none; color: inherit; border-bottom: 1px solid var(--linha); }
+  .item a:hover .titulo { color: var(--marca-esc); }
+  .avatar { flex: none; width: 44px; height: 44px; border-radius: 10px; background: var(--marca-claro); color: var(--marca-esc); display: grid; place-items: center; font-weight: 800; font-size: .9rem; overflow: hidden; }
+  .avatar img { width: 100%; height: 100%; object-fit: contain; background: #fff; border: 1px solid var(--linha); border-radius: 10px; }
+  .corpo { display: grid; gap: 3px; }
+  .titulo { color: var(--tinta); font-weight: 700; font-size: 1.02rem; line-height: 1.35; }
+  .sub { color: var(--suave); font-size: .88rem; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .tags span { font-size: .76rem; font-weight: 600; color: var(--texto); background: var(--fundo); border: 1px solid var(--linha); padding: 2px 9px; border-radius: 999px; }
+  .tags .esp { color: var(--marca-esc); background: var(--marca-claro); border-color: var(--marca-borda); }
+  .tags .remoto { color: #0f5132; background: #e8f7ee; border-color: #b7e4c7; }
+</style>

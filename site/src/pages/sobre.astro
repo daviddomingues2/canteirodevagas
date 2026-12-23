@@ -1,0 +1,74 @@
+---
+import Base from "../layouts/Base.astro";
+import Alerta from "../components/Alerta.astro";
+import { SITE } from "../config";
+import { vagas } from "../lib/vagas";
+const empresas = new Set(vagas.map((v) => v.empresa)).size;
+---
+<Base titulo={`Quem somos — ${SITE.nome}`}
+      descricao={`O ${SITE.nome} reúne vagas e projetos de engenharia e arquitetura de todo o Brasil, presenciais e remotos, atualizados a cada 3 horas.`}>
+  <section class="topo-sobre">
+    <div class="wrap estreito">
+      <h1>Sobre o <em>{SITE.nome}</em></h1>
+      <p>O {SITE.nome} reúne em um só lugar as vagas de engenharia e arquitetura publicadas em portais de recrutamento e páginas de carreira de empresas de todo o Brasil. Não temos vínculo com as empresas contratantes: a candidatura é sempre feita no site delas.</p>
+      <div class="acoes">
+        <a class="btn" href="/vagas/">Explorar vagas</a>
+        <a class="btn sec" href="/cadastrar/">Receber alertas</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao">
+    <div class="wrap estreito">
+      <h2>Nossa missão</h2>
+      <p class="grande">Fazer o engenheiro e o arquiteto acharem trabalho sem garimpar vaga da área no meio de milhares de anúncios de outras profissões. E dar um lugar para quem precisa contratar um levantamento, um orçamento ou um projeto complementar de outro profissional.</p>
+    </div>
+  </section>
+
+  <section class="secao cinza">
+    <div class="wrap">
+      <div class="titulo-secao"><h2>O que você encontra aqui</h2></div>
+      <ul class="cards">
+        <li><h3>Vagas de todas as especialidades</h3><p>Civil, elétrica, mecânica, segurança do trabalho, ambiental, produção e arquitetura e urbanismo.</p><a href="/vagas/">Ver vagas →</a></li>
+        <li><h3>Vagas remotas</h3><p>Projetos, BIM, orçamento e planejamento que dá para fazer de qualquer lugar.</p><a href="/remoto/">Ver remotas →</a></li>
+        <li><h3>Projetos pontuais</h3><p>Levantamentos, orçamentos, projetos complementares e laudos que outros profissionais precisam terceirizar.</p><a href="/projetos/">Ver projetos →</a></li>
+        <li><h3>Alertas no e-mail</h3><p>No máximo um e-mail por dia, só com a sua especialidade, o seu estado ou o trabalho remoto.</p><a href="/cadastrar/">Cadastrar →</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao">
+    <div class="wrap estreito">
+      <h2>Como as vagas chegam aqui</h2>
+      <p>A cada 3 horas, buscamos vagas públicas em portais de recrutamento e páginas de carreira. Um filtro separa o que é de engenharia e arquitetura de verdade (ficam de fora, por exemplo, vagas de "engenheiro de software" e "arquiteto de dados"), classifica por especialidade e função e tira as vagas antigas. Hoje são <strong>{vagas.length} vagas</strong> de <strong>{empresas} empresas</strong>.</p>
+      <p>Mostramos só o que a própria empresa publicou: cargo, local, requisitos e benefícios. Não recebemos currículos e não participamos de nenhum processo seletivo.</p>
+
+      <h2>Quem faz o {SITE.nome}</h2>
+      <p>Somos profissionais da construção civil que cansaram de procurar vaga e profissional da área em lugares feitos para todo mundo. O {SITE.nome} é o site que a gente queria ter: simples, rápido e só com o que interessa para quem trabalha com obra e projeto.</p>
+
+      <h2>Para empresas</h2>
+      <p>Sua vaga de engenharia ou arquitetura pode aparecer em destaque para quem é da área e da sua região. <a href="/anuncie/">Veja como anunciar</a>.</p>
+
+      <h2>Fale com a gente</h2>
+      <p>Vaga encerrada, anúncio para retirar, sugestão ou parceria: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+    </div>
+  </section>
+
+  <section class="secao cinza"><div class="wrap"><Alerta /></div></section>
+</Base>
+
+<style>
+  .topo-sobre { text-align: center; padding: 64px 0 48px; background: #f3f7fa; }
+  .topo-sobre h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 16px; }
+  .topo-sobre h1 em { font-style: normal; color: var(--marca); }
+  .topo-sobre p { max-width: 620px; margin: 0 auto 26px; font-size: 1.06rem; }
+  .acoes { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  h2 { font-size: 1.5rem; margin: 32px 0 10px; }
+  .estreito > h2:first-child { margin-top: 0; }
+  .grande { font-size: 1.12rem; color: var(--tinta); }
+  .cards { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .cards li { background: var(--branco); border: 1px solid var(--linha); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px; }
+  .cards h3 { font-size: 1.05rem; margin: 0; }
+  .cards p { margin: 0; color: var(--suave); font-size: .95rem; flex: 1; }
+  .cards a { font-weight: 700; text-decoration: none; margin-top: 6px; }
+</style>

@@ -1,0 +1,85 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE } from "../../config";
+import { projetos, localProjeto, type Projeto } from "../../lib/projetos";
+import { dataLonga } from "../../lib/vagas";
+
+export function getStaticPaths() {
+  return projetos.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props as { p: Projeto };
+const msg = encodeURIComponent(`Olá, ${p.nome}! Vi seu projeto "${p.titulo}" no Canteiro de Vagas e tenho interesse.`);
+const assunto = encodeURIComponent(`Interesse no projeto: ${p.titulo}`);
+const wa = p.whatsapp ? `https://wa.me/${p.whatsapp.startsWith("55") ? p.whatsapp : "55" + p.whatsapp}?text=${msg}` : "";
+const paragrafos = p.descricao.split(/\n{2,}/).map((t) => t.trim()).filter(Boolean);
+---
+<Base titulo={`${p.titulo} — Projeto pontual | ${SITE.nome}`}
+      descricao={`${p.categoria_nome} · ${localProjeto(p)}. ${p.descricao.slice(0, 140)}`}>
+  <article class="secao">
+    <div class="wrap estreito">
+      <a class="voltar" href="/projetos/">← Todos os projetos</a>
+      <p class="cat">{p.categoria_nome}{p.exemplo && <b class="ex">Exemplo</b>}</p>
+      <h1>{p.titulo}</h1>
+
+      <ul class="fatos">
+        <li><span>Local</span>{localProjeto(p)}</li>
+        {p.prazo && <li><span>Prazo</span>{dataLonga(p.prazo)}</li>}
+        {p.orcamento && <li><span>Orçamento</span>{p.orcamento}</li>}
+        {p.profissional_nome && <li><span>Profissional</span>{p.profissional_nome}</li>}
+        <li><span>Publicado</span>{dataLonga(p.publicado_em)}</li>
+        <li><span>Quem publicou</span>{p.nome}{p.empresa && ` · ${p.empresa}`}</li>
+      </ul>
+
+      <section class="desc">
+        <h2>O que precisa ser feito</h2>
+        {paragrafos.map((t) => <p>{t}</p>)}
+      </section>
+
+      <div class="ad" aria-hidden="true">Publicidade</div>
+
+      <section class="contato">
+        <h2>Tem interesse?</h2>
+        <p>Fale direto com {p.nome}. Combine escopo, valores, prazos e a responsabilidade técnica (ART/RRT) diretamente.</p>
+        <div class="botoes">
+          {wa && <a class="btn" href={wa} target="_blank" rel="nofollow noopener">Chamar no WhatsApp</a>}
+          <a class={wa ? "btn sec" : "btn"} href={`mailto:${p.email}?subject=${assunto}`}>Enviar e-mail</a>
+        </div>
+        <p class="mail">{p.email}</p>
+      </section>
+
+      <aside class="regras">
+        <h2>Regras do Canteiro</h2>
+        <ul>
+          <li>O Canteiro de Vagas só conecta os profissionais. Não intermedeia pagamentos nem garante o serviço.</li>
+          <li>Quem executa o serviço assina a responsabilidade técnica. É proibido "emprestar" ART ou RRT (acobertamento), o que é infração ética no Crea e no CAU.</li>
+          <li>Desconfie de pedidos de pagamento antecipado para "liberar" o projeto. <a href={`mailto:${SITE.email}?subject=Denúncia projeto ${p.id}`}>Denuncie aqui</a>.</li>
+        </ul>
+      </aside>
+    </div>
+  </article>
+  {wa && <div class="barra-fixa"><a class="btn" href={wa} target="_blank" rel="nofollow noopener">Chamar no WhatsApp</a></div>}
+</Base>
+
+<style>
+  .voltar { display: inline-block; font-weight: 600; font-size: .9rem; text-decoration: none; margin-bottom: 20px; }
+  .cat { margin: 0 0 6px; font-weight: 700; color: var(--marca-esc); }
+  .ex { margin-left: 8px; font-size: .75rem; background: #fef3c7; color: #92400e; padding: 2px 8px; border-radius: 999px; }
+  h1 { font-size: clamp(1.5rem, 5vw, 2.1rem); margin: 0; }
+  .fatos { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); border: 1px solid var(--linha); border-radius: 12px; overflow: hidden; }
+  .fatos li { box-shadow: 0 0 0 .5px var(--linha); padding: 12px 16px; font-weight: 600; color: var(--tinta); font-size: .95rem; }
+  .fatos span { display: block; font-size: .75rem; color: var(--suave); }
+  .desc { margin-top: 32px; }
+  .desc h2, .contato h2, .regras h2 { font-size: 1.2rem; margin: 0 0 10px; }
+  .desc p { white-space: pre-line; margin: 0 0 12px; }
+  .contato { margin-top: 28px; padding: 28px 20px; border-radius: 16px; background: var(--marca-claro); border: 1px solid var(--marca-borda); text-align: center; }
+  .contato p { margin: 0 0 16px; color: var(--texto); }
+  .botoes { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .mail { font-size: .85rem; color: var(--suave) !important; margin: 12px 0 0 !important; }
+  .regras { margin-top: 28px; padding: 20px; border-radius: 12px; background: var(--fundo); font-size: .9rem; }
+  .regras ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+  .barra-fixa { display: none; }
+  @media (max-width: 700px) {
+    .barra-fixa { display: block; position: sticky; bottom: 0; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: rgba(255,255,255,.95); border-top: 1px solid var(--linha); }
+    .barra-fixa .btn { width: 100%; }
+  }
+</style>

@@ -1,0 +1,30 @@
+name: Carrossel diário do Instagram
+
+on:
+  schedule:
+    - cron: "3 10 * * *"     # 07:03 em Brasília (10:03 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow requests
+      - name: Gerar carrossel
+        run: python instagram.py
+      - name: Salvar (o site republica e a página /instagram-hoje é atualizada)
+        run: |
+          git config user.name "canteiro-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git pull --rebase
+          git add instagram/ site/public/instagram-hoje/
+          git diff --staged --quiet || git commit -m "instagram: $(date -u +'%Y-%m-%d')"
+          git push

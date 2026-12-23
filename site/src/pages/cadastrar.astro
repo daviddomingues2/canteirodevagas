@@ -1,0 +1,132 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE, AREAS, ESPECIALIDADES } from "../config";
+const UFS = ["AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS","MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO"];
+---
+<Base titulo={`Receba vagas de engenharia e arquitetura no seu e-mail — ${SITE.nome}`}
+      descricao="Escolha sua especialidade, estado ou trabalho remoto e receba as vagas e projetos novos no seu e-mail. Grátis.">
+  {SITE.turnstileSiteKey && <script slot="head" src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+  <section class="topo-cad">
+    <div class="wrap estreito">
+      <h1>Vagas da sua área, no seu e-mail</h1>
+      <p>Engenharia e arquitetura, presencial ou remoto. Escolha o que você faz e a gente avisa quando surgir vaga ou projeto novo.</p>
+      <ul class="garantias">
+        <li>No máximo 1 e-mail por dia</li>
+        <li>Grátis, cancele com 1 clique</li>
+        <li>Só engenharia e arquitetura</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao" style="padding-top:0">
+    <div class="wrap estreito">
+      <form id="cad" class="cartao" novalidate>
+        <fieldset>
+          <legend>Qual a sua especialidade?</legend>
+          <p class="ajuda">Toque em uma ou mais. Sem escolha, você recebe todas.</p>
+          {AREAS.map((a) => (
+            <>
+              <p class="grupo">{a.nome}</p>
+              <div class="chips">
+                {ESPECIALIDADES.filter((e) => e.area === a.slug && e.slug !== "outras").map((e) => (
+                  <label class="chip"><input type="checkbox" name="esp" value={e.slug} /><span>{e.nome}</span></label>
+                ))}
+              </div>
+            </>
+          ))}
+        </fieldset>
+
+        <fieldset>
+          <legend>Como você quer trabalhar?</legend>
+          <p class="ajuda">Opcional. Sem escolha, você recebe todos os modelos.</p>
+          <div class="chips">
+            {["Presencial", "Híbrido", "Remoto"].map((m) => <label class="chip"><input type="checkbox" name="modelo" value={m} /><span>{m}</span></label>)}
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Em quais estados?</legend>
+          <p class="ajuda">Opcional, vale para vagas presenciais e híbridas. Sem escolha, você recebe vagas do Brasil todo.</p>
+          <div class="chips ufs">
+            {UFS.map((u) => <label class="chip"><input type="checkbox" name="uf" value={u} /><span>{u}</span></label>)}
+          </div>
+        </fieldset>
+
+        <label class="opcao"><input type="checkbox" name="projetos" checked />
+          <span><b>Também quero receber projetos pontuais</b><br />Levantamentos, orçamentos, projetos complementares e laudos que outros profissionais precisam terceirizar.</span>
+        </label>
+
+        <div class="campos">
+          <label>Primeiro nome *<input name="nome" required autocomplete="given-name" placeholder="Seu primeiro nome" maxlength="60" /></label>
+          <label>E-mail *<input name="email" type="email" required autocomplete="email" placeholder="seu@email.com" maxlength="200" /></label>
+        </div>
+
+        {SITE.turnstileSiteKey && <div class="cf-turnstile" data-sitekey={SITE.turnstileSiteKey} data-language="pt-br"></div>}
+
+        <button class="btn grande" type="submit">Quero receber as vagas</button>
+        <p class="msg" role="status" hidden></p>
+        <p class="lgpd">Usamos seu nome e e-mail só para enviar as vagas. Veja a <a href="/privacidade/">política de privacidade</a>.</p>
+      </form>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .topo-cad { text-align: center; padding: 56px 0 32px; background: #f3f7fa; }
+  .topo-cad h1 { font-size: clamp(1.8rem, 6vw, 2.6rem); margin: 0 0 12px; }
+  .topo-cad p { margin: 0 auto 18px; max-width: 540px; font-size: 1.05rem; }
+  .garantias { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; color: var(--texto); font-size: .92rem; }
+  .garantias li::before { content: "✓"; color: var(--marca); font-weight: 800; margin-right: 6px; }
+  .cartao { background: var(--branco); border: 1px solid var(--linha); border-radius: 16px; padding: 28px 22px; margin-top: -8px; box-shadow: 0 6px 24px rgba(15, 23, 42, .05); }
+  fieldset { border: 0; padding: 0; margin: 0 0 26px; }
+  legend { font-weight: 800; color: var(--tinta); font-size: 1.05rem; padding: 0; }
+  .ajuda { margin: 4px 0 12px; color: var(--suave); font-size: .9rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip input { position: absolute; opacity: 0; pointer-events: none; }
+  .chip span { display: inline-flex; align-items: center; min-height: 42px; padding: 0 16px; border: 1.5px solid #cbd5e1; border-radius: 999px; font-weight: 600; font-size: .92rem; cursor: pointer; user-select: none; }
+  .ufs .chip span { min-width: 52px; justify-content: center; padding: 0 10px; }
+  .chip input:checked + span { background: var(--marca); border-color: var(--marca); color: var(--branco); }
+  .chip input:focus-visible + span { outline: 3px solid var(--marca-borda); outline-offset: 2px; }
+  .grupo { font-weight: 700; font-size: .85rem; color: var(--suave); margin: 14px 0 8px; }
+  .opcao { display: flex; gap: 12px; align-items: flex-start; padding: 16px; border: 1px solid var(--marca-borda); background: var(--marca-claro); border-radius: 12px; margin: 0 0 22px; font-size: .92rem; cursor: pointer; }
+  .opcao input { accent-color: var(--marca); width: 20px; height: 20px; margin-top: 2px; flex: none; }
+  .campos { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); margin-bottom: 18px; }
+  .campos label { display: grid; gap: 6px; font-weight: 700; font-size: .92rem; color: var(--tinta); }
+  .campos input { font: inherit; font-size: 16px; font-weight: 400; min-height: 48px; padding: 0 14px; border: 1px solid #cbd5e1; border-radius: 10px; }
+  .cf-turnstile { margin-bottom: 16px; }
+  .btn.grande { width: 100%; min-height: 54px; font-size: 1.05rem; }
+  .msg { font-weight: 600; margin: 14px 0 0; text-align: center; }
+  .msg.ok { color: var(--marca-esc); }
+  .msg.erro { color: #b91c1c; }
+  .lgpd { font-size: .8rem; color: var(--suave); margin: 12px 0 0; text-align: center; }
+</style>
+
+<script is:inline>
+  {
+    const f = document.getElementById("cad");
+    const msg = f.querySelector(".msg"), btn = f.querySelector('button[type="submit"]');
+    const mostrar = (t, tipo) => { msg.textContent = t; msg.className = "msg " + tipo; msg.hidden = false; };
+    const marcados = (n) => [...f.querySelectorAll(`input[name="${n}"]:checked`)].map((c) => c.value);
+    f.addEventListener("input", () => { if (msg.classList.contains("erro")) msg.hidden = true; });
+    f.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const nome = f.nome.value.trim(), email = f.email.value.trim();
+      if (!nome) { f.nome.focus(); return mostrar("Digite seu primeiro nome.", "erro"); }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { f.email.focus(); return mostrar("Digite um e-mail válido.", "erro"); }
+      const token = f.querySelector('[name="cf-turnstile-response"]')?.value;
+      if (f.querySelector(".cf-turnstile") && !token) return mostrar("Conclua a verificação de segurança.", "erro");
+      btn.disabled = true; btn.textContent = "Enviando…";
+      try {
+        const r = await fetch("/api/inscrever", {
+          method: "POST", headers: { "content-type": "application/json" },
+          body: JSON.stringify({ nome, email, especialidades: marcados("esp"), modelos: marcados("modelo"), estados: marcados("uf"), projetos: f.projetos.checked, token }),
+        });
+        const d = await r.json().catch(() => ({}));
+        if (r.ok) { f.innerHTML = '<p class="msg ok" style="font-size:1.1rem">Pronto, ' + nome.replace(/[<>&"]/g, "") + '! Amanhã cedo chegam as primeiras vagas no seu e-mail.</p>'; return; }
+        mostrar(d.erro || "Não conseguimos cadastrar agora. Tente de novo.", "erro");
+        window.turnstile?.reset();
+      } catch { mostrar("Sem conexão. Tente de novo.", "erro"); }
+      btn.disabled = false; btn.textContent = "Quero receber as vagas";
+    });
+  }
+</script>

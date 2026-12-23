@@ -1,0 +1,33 @@
+---
+import Base from "../layouts/Base.astro";
+import ListaVagas from "../components/ListaVagas.astro";
+import Alerta from "../components/Alerta.astro";
+import { SITE, ESPECIALIDADES, rotulo, type Especialidade } from "../config";
+import { vagas } from "../lib/vagas";
+
+export function getStaticPaths() {
+  return ESPECIALIDADES.map((e) => ({ params: { especialidade: e.slug }, props: { e } }));
+}
+const { e } = Astro.props as { e: Especialidade };
+const lista = vagas.filter((v) => v.especialidade_slug === e.slug);
+const nome = rotulo(e);
+const remotas = lista.filter((v) => v.modelo === "Remoto").length;
+---
+<Base titulo={`Vagas de ${nome} — ${SITE.nome}`}
+      descricao={`${lista.length} vagas abertas de ${nome} no Brasil, presenciais e remotas, atualizadas a cada 3 horas.`}>
+  <section class="secao">
+    <div class="wrap estreito">
+      <h1 class="h">Vagas de {nome}</h1>
+      <p class="atual">{lista.length} vagas abertas agora{remotas > 0 && `, ${remotas} remotas`}</p>
+      {lista.length > 0
+        ? <ListaVagas vagas={lista} fixar={{ campo: "esp", valor: e.slug }} />
+        : <p class="vazio">Nenhuma vaga aberta nesta especialidade agora. Cadastre-se para ser avisado assim que surgir uma.</p>}
+    </div>
+  </section>
+  <section class="secao cinza"><div class="wrap"><Alerta /></div></section>
+</Base>
+<style>
+  .h { font-size: clamp(1.8rem, 5vw, 2.4rem); margin: 0 0 4px; }
+  .atual { color: var(--suave); margin: 0 0 20px; font-size: .9rem; }
+  .vazio { padding: 24px; border-radius: 12px; background: var(--fundo); color: var(--suave); }
+</style>

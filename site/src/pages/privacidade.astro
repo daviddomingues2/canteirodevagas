@@ -1,0 +1,18 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE } from "../config";
+---
+<Base titulo={`Política de Privacidade — ${SITE.nome}`} descricao={`Como o ${SITE.nome} trata seus dados.`}>
+  <section class="secao"><div class="wrap prosa">
+    <h1>Política de Privacidade</h1>
+    <p><em>Modelo inicial. Revise com seu contador ou advogado antes de publicar.</em></p>
+    <h2>Dados que coletamos</h2>
+    <p>Se você se cadastrar nos alertas, guardamos seu e-mail e suas especialidades de interesse, só para enviar as vagas. Você pode cancelar a qualquer momento pelo link no rodapé de cada e-mail.</p>
+    <h2>Cookies e publicidade</h2>
+    <p>Usamos o Google AdSense para exibir anúncios. O Google e seus parceiros podem usar cookies para mostrar anúncios com base nas suas visitas a este e a outros sites. Você pode desativar a publicidade personalizada em <a href="https://adssettings.google.com" rel="nofollow">adssettings.google.com</a>.</p>
+    <h2>Vagas de terceiros</h2>
+    <p>As vagas são coletadas de fontes públicas. Ao clicar em uma vaga, você vai para o site da empresa ou do portal, e a política de privacidade de lá passa a valer.</p>
+    <h2>Seus direitos (LGPD)</h2>
+    <p>Você pode pedir acesso, correção ou exclusão dos seus dados pelo e-mail <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  </div></section>
+</Base>

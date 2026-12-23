@@ -1,0 +1,135 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE, AREAS, ESPECIALIDADES } from "../../config";
+import tax from "../../../../data/taxonomia.json";
+const UFS = ["AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS","MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO"];
+---
+<Base titulo={`Publicar um projeto ou serviço pontual — ${SITE.nome}`}
+      descricao="Precisa terceirizar um levantamento, orçamento, projeto complementar ou laudo? Publique grátis e receba contato de engenheiros e arquitetos.">
+  {SITE.turnstileSiteKey && <script slot="head" src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+  <section class="topo-cad">
+    <div class="wrap estreito">
+      <h1>Publique um projeto pontual</h1>
+      <p>Descreva o que precisa. Engenheiros e arquitetos interessados falam direto com você.</p>
+      <ul class="garantias"><li>Grátis</li><li>Revisado antes de ir ao ar</li><li>Fica no ar por até 45 dias</li></ul>
+    </div>
+  </section>
+
+  <section class="secao" style="padding-top:0">
+    <div class="wrap estreito">
+      <form id="pub" class="cartao" novalidate>
+        <h2>O serviço</h2>
+        <label>Título *<input name="titulo" required maxlength="120" placeholder="Levantamento de quantitativos de alvenaria, torre de 12 pavimentos" /></label>
+        <label>Tipo de serviço *
+          <select name="categoria" required>
+            <option value="">Escolha</option>
+            {tax.categorias_projeto.map((c) => <option value={c.slug}>{c.nome}</option>)}
+          </select>
+        </label>
+        <label>Profissional que você procura
+          <select name="profissional">
+            <option value="">Tanto faz</option>
+            {AREAS.map((a) => (
+              <optgroup label={a.nome}>
+                {ESPECIALIDADES.filter((e) => e.area === a.slug && e.slug !== "outras").map((e) => <option value={e.slug}>{e.nome}</option>)}
+              </optgroup>
+            ))}
+          </select>
+        </label>
+        <label>Descrição *<textarea name="descricao" required maxlength="4000" rows="7" placeholder="O que precisa ser entregue, em que formato (planilha, DWG, IFC...), quais projetos você já tem, tamanho da obra e qualquer detalhe que ajude o profissional a orçar."></textarea></label>
+
+        <h2>Onde e quando</h2>
+        <label class="check"><input type="checkbox" name="remoto" /> Pode ser feito a distância (sem visita à obra)</label>
+        <div class="dupla" id="local">
+          <label>Cidade *<input name="cidade" maxlength="60" placeholder="Itapema" /></label>
+          <label>Estado *
+            <select name="uf"><option value="">UF</option>{UFS.map((u) => <option value={u}>{u}</option>)}</select>
+          </label>
+        </div>
+        <div class="dupla">
+          <label>Prazo de entrega<input name="prazo" type="date" /></label>
+          <label>Orçamento disponível<input name="orcamento" maxlength="60" placeholder="Até R$ 3.000 ou a combinar" /></label>
+        </div>
+
+        <h2>Seu contato</h2>
+        <p class="ajuda">Aparece na página do projeto para os interessados falarem com você.</p>
+        <div class="dupla">
+          <label>Nome *<input name="nome" required maxlength="80" autocomplete="name" placeholder="Seu nome" /></label>
+          <label>Empresa<input name="empresa" maxlength="80" autocomplete="organization" placeholder="Opcional" /></label>
+        </div>
+        <div class="dupla">
+          <label>E-mail *<input name="email" type="email" required maxlength="200" autocomplete="email" placeholder="seu@email.com" /></label>
+          <label>WhatsApp<input name="whatsapp" type="tel" maxlength="20" autocomplete="tel" placeholder="(47) 99999-9999" /></label>
+        </div>
+
+        <label class="check aceite"><input type="checkbox" name="aceite" />
+          <span>Confirmo que é um serviço técnico real, que a responsabilidade técnica (ART/RRT) será de quem executar e que meu contato pode aparecer no site.</span>
+        </label>
+
+        {SITE.turnstileSiteKey && <div class="cf-turnstile" data-sitekey={SITE.turnstileSiteKey} data-language="pt-br"></div>}
+        <button class="btn grande" type="submit">Enviar para revisão</button>
+        <p class="msg" role="status" hidden></p>
+      </form>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .topo-cad { text-align: center; padding: 56px 0 32px; background: #f3f7fa; }
+  .topo-cad h1 { font-size: clamp(1.8rem, 6vw, 2.6rem); margin: 0 0 12px; }
+  .topo-cad p { margin: 0 auto 18px; max-width: 540px; font-size: 1.05rem; }
+  .garantias { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; font-size: .92rem; }
+  .garantias li::before { content: "✓"; color: var(--marca); font-weight: 800; margin-right: 6px; }
+  .cartao { background: var(--branco); border: 1px solid var(--linha); border-radius: 16px; padding: 24px 20px; margin-top: -8px; box-shadow: 0 6px 24px rgba(15, 23, 42, .05); display: grid; gap: 14px; }
+  .cartao h2 { font-size: 1.1rem; margin: 10px 0 0; }
+  .cartao label { display: grid; gap: 6px; font-weight: 700; font-size: .92rem; color: var(--tinta); }
+  .cartao input:not([type=checkbox]), .cartao select, .cartao textarea { font: inherit; font-size: 16px; font-weight: 400; min-height: 48px; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 10px; background: var(--branco); }
+  .cartao textarea { resize: vertical; line-height: 1.5; }
+  .dupla { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
+  .check { display: flex !important; grid-template-columns: none; gap: 10px; align-items: flex-start; font-weight: 600 !important; cursor: pointer; }
+  .check input { accent-color: var(--marca); width: 20px; height: 20px; margin-top: 1px; flex: none; }
+  .aceite { padding: 14px; background: var(--fundo); border-radius: 12px; font-weight: 500 !important; font-size: .88rem !important; }
+  .ajuda { margin: -8px 0 0; color: var(--suave); font-size: .88rem; }
+  .btn.grande { width: 100%; min-height: 54px; font-size: 1.05rem; }
+  .msg { font-weight: 600; margin: 0; text-align: center; }
+  .msg.ok { color: var(--marca-esc); }
+  .msg.erro { color: #b91c1c; }
+</style>
+
+<script is:inline>
+  {
+    const f = document.getElementById("pub");
+    const msg = f.querySelector(".msg"), btn = f.querySelector('button[type="submit"]'), local = document.getElementById("local");
+    const mostrar = (t, tipo) => { msg.textContent = t; msg.className = "msg " + tipo; msg.hidden = false; };
+    f.remoto.addEventListener("change", () => { local.hidden = f.remoto.checked; });
+    f.addEventListener("input", () => { if (msg.classList.contains("erro")) msg.hidden = true; });
+    f.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const v = (n) => f[n].value.trim();
+      const checagens = [
+        [v("titulo").length >= 8, "titulo", "Dê um título com pelo menos 8 caracteres."],
+        [!!v("categoria"), "categoria", "Escolha o tipo de serviço."],
+        [v("descricao").length >= 40, "descricao", "Descreva o serviço com pelo menos 40 caracteres."],
+        [f.remoto.checked || (v("cidade") && v("uf")), "cidade", "Informe cidade e estado, ou marque que pode ser feito a distância."],
+        [!!v("nome"), "nome", "Informe seu nome."],
+        [/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v("email")), "email", "Digite um e-mail válido."],
+        [f.aceite.checked, "aceite", "Confirme que leu as regras."],
+      ];
+      const falha = checagens.find(([ok]) => !ok);
+      if (falha) { f[falha[1]].focus(); return mostrar(falha[2], "erro"); }
+      const token = f.querySelector('[name="cf-turnstile-response"]')?.value;
+      if (f.querySelector(".cf-turnstile") && !token) return mostrar("Conclua a verificação de segurança.", "erro");
+      btn.disabled = true; btn.textContent = "Enviando…";
+      const dados = Object.fromEntries(["titulo","categoria","profissional","descricao","cidade","uf","prazo","orcamento","nome","empresa","email","whatsapp"].map((n) => [n, v(n)]));
+      try {
+        const r = await fetch("/api/projeto", { method: "POST", headers: { "content-type": "application/json" },
+          body: JSON.stringify({ ...dados, remoto: f.remoto.checked, aceite: true, token }) });
+        const d = await r.json().catch(() => ({}));
+        if (r.ok) { f.innerHTML = '<p class="msg ok" style="font-size:1.1rem">Recebemos seu projeto! Ele entra no ar depois de uma revisão rápida, normalmente no mesmo dia.</p>'; return; }
+        mostrar(d.erro || "Não conseguimos receber agora. Tente de novo.", "erro");
+        window.turnstile?.reset();
+      } catch { mostrar("Sem conexão. Tente de novo.", "erro"); }
+      btn.disabled = false; btn.textContent = "Enviar para revisão";
+    });
+  }
+</script>

@@ -1,0 +1,31 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE } from "../config";
+---
+<Base titulo={`Anuncie sua vaga de engenharia — ${SITE.nome}`}
+      descricao="Divulgue sua vaga de engenharia para quem procura exatamente esse cargo.">
+  <section class="secao">
+    <div class="wrap prosa">
+      <h1>Sua vaga na frente de quem é da área</h1>
+      <p>Aqui só tem vaga de engenharia, então ela não se perde no meio de anúncios de vendedor e atendente.</p>
+      <div class="plano">
+        <p class="preco">{SITE.precoDestaque}<span> por vaga, 30 dias</span></p>
+        <ul>
+          <li>Destaque no topo da especialidade e do estado</li>
+          <li>Envio na newsletter da especialidade</li>
+          <li>O candidato vai direto para o seu link de inscrição</li>
+        </ul>
+        <a class="btn" href={`mailto:${SITE.email}?subject=Quero anunciar uma vaga`}>Quero anunciar</a>
+        <p class="mail">{SITE.email}</p>
+      </div>
+      <p>Sua empresa já publica vagas pela Gupy? Elas talvez já apareçam aqui sem custo. O destaque garante a posição no topo.</p>
+    </div>
+  </section>
+</Base>
+<style>
+  .plano { border: 1px solid var(--marca-borda); background: var(--marca-claro); border-radius: 16px; padding: 24px; margin: 24px 0; }
+  .preco { font-size: 2rem; font-weight: 800; color: var(--tinta); margin: 0 0 8px; }
+  .preco span { font-size: .95rem; font-weight: 500; color: var(--suave); }
+  .plano ul { padding-left: 18px; margin: 0 0 20px; }
+  .mail { font-size: .85rem; color: var(--suave); margin: 8px 0 0; }
+</style>

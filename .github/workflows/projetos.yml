@@ -1,0 +1,40 @@
+name: Publicar projetos aprovados
+
+on:
+  issues:
+    types: [labeled, unlabeled, closed, reopened, edited]
+  schedule:
+    - cron: "13 9 * * *"   # todo dia, para tirar do ar os vencidos
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: read
+
+concurrency:
+  group: projetos
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    if: github.event_name != 'issues' || contains(join(github.event.issue.labels.*.name, ','), 'projeto')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Gerar data/projetos.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python projetos.py
+      - name: Salvar (o site republica sozinho)
+        run: |
+          git config user.name "canteiro-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git pull --rebase
+          git add data/projetos.json
+          git diff --staged --quiet || git commit -m "projetos: atualiza lista publicada"
+          git push

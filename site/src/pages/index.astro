@@ -1,0 +1,79 @@
+---
+import Base from "../layouts/Base.astro";
+import ListaVagas from "../components/ListaVagas.astro";
+import Alerta from "../components/Alerta.astro";
+import { SITE } from "../config";
+import { vagas } from "../lib/vagas";
+const recentes = vagas.slice(0, 8);
+const empresas = [...new Set(vagas.map((v) => v.empresa))].filter((e) => e !== "Confidencial").slice(0, 14);
+---
+<Base titulo={`${SITE.nome} — Vagas de engenharia e arquitetura`}
+      descricao="Vagas e projetos para engenheiros e arquitetos, presenciais e remotos, reunidos em um só lugar e atualizados a cada 3 horas.">
+  <section class="hero">
+    <div class="wrap estreito">
+      <h1>Vagas de <em>engenharia</em><br />e arquitetura</h1>
+      <p>Presenciais e remotas, de todas as especialidades, atualizadas a cada 3 horas. E um espaço para quem precisa contratar um projeto, um orçamento ou um laudo de outro profissional.</p>
+      <div class="acoes">
+        <a class="btn" href="/cadastrar/">Quero receber vagas</a>
+        <a class="btn sec" href="/vagas/">Ver {vagas.length} vagas abertas</a>
+      </div>
+      <div class="atalhos">
+        <a href="/remoto/">Vagas remotas</a><a href="/arquitetura/">Arquitetura</a><a href="/projetos/">Projetos pontuais</a><a href="/projetos/publicar/">Publicar um projeto</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="empresas">
+    <div class="wrap">
+      <p>Empresas contratando agora</p>
+      <ul>{empresas.map((e) => <li>{e}</li>)}</ul>
+    </div>
+  </section>
+
+  <section class="secao">
+    <div class="wrap estreito">
+      <div class="titulo-secao">
+        <h2>Vagas recentes</h2>
+        <p>Publicadas nos últimos dias.</p>
+      </div>
+      <ListaVagas vagas={recentes} filtros={false} />
+      <p class="mais"><a href="/vagas/">Ver todas as vagas →</a></p>
+    </div>
+  </section>
+
+  <section class="secao cinza">
+    <div class="wrap">
+      <div class="titulo-secao"><h2>Como funciona</h2></div>
+      <ol class="passos">
+        <li><b>1</b><h3>Escolha a especialidade</h3><p>Engenharia de todas as modalidades ou arquitetura, no estado que quiser ou remoto.</p></li>
+        <li><b>2</b><h3>Leia a vaga aqui</h3><p>Descrição, requisitos e benefícios completos, sem pular de site em site.</p></li>
+        <li><b>3</b><h3>Candidate-se</h3><p>O botão leva direto para a inscrição no site da empresa.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="secao">
+    <div class="wrap"><Alerta /></div>
+  </section>
+</Base>
+
+<style>
+  .hero { text-align: center; padding: 72px 0 56px; background: #f3f7fa; }
+  .hero h1 { font-size: clamp(2.1rem, 7vw, 3.4rem); margin: 0 0 16px; font-weight: 800; }
+  .hero h1 em { font-style: normal; color: var(--marca); }
+  .hero p { font-size: 1.08rem; color: var(--texto); margin: 0 auto 28px; max-width: 560px; }
+  .acoes { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .atalhos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
+  .atalhos a { font-size: .88rem; font-weight: 600; color: var(--texto); text-decoration: none; padding: 6px 12px; border: 1px solid var(--linha); border-radius: 999px; background: var(--branco); }
+  .atalhos a:hover { border-color: var(--marca-borda); color: var(--marca-esc); }
+  .empresas { padding: 8px 0 24px; text-align: center; }
+  .empresas p { font-size: .78rem; font-weight: 700; color: #94a3b8; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 12px; }
+  .empresas ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; color: var(--suave); font-weight: 600; font-size: .92rem; }
+  .mais { text-align: center; margin: 24px 0 0; font-weight: 700; }
+  .mais a { text-decoration: none; }
+  .passos { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .passos li { background: var(--branco); border: 1px solid var(--linha); border-radius: 14px; padding: 22px; }
+  .passos b { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--marca); color: var(--branco); }
+  .passos h3 { font-size: 1.05rem; margin: 14px 0 4px; }
+  .passos p { margin: 0; color: var(--suave); font-size: .95rem; }
+</style>

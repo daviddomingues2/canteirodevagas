@@ -1,0 +1,26 @@
+name: Resumo diário por e-mail
+
+on:
+  schedule:
+    - cron: "37 10 * * *"    # 07:37 em Brasília (10:37 UTC)
+  workflow_dispatch:
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Enviar resumo das vagas novas
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_LISTAS: ${{ secrets.BREVO_LISTAS }}
+          BREVO_REMETENTE_EMAIL: ${{ secrets.BREVO_REMETENTE_EMAIL }}
+          CANCELAR_SEGREDO: ${{ secrets.CANCELAR_SEGREDO }}
+        run: |
+          if [ -z "$BREVO_API_KEY" ]; then echo "Brevo ainda não configurado; pulando."; exit 0; fi
+          python newsletter.py

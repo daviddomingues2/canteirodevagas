@@ -1,0 +1,102 @@
+---
+import VagaItem from "./VagaItem.astro";
+import { AREAS, ESPECIALIDADES, FUNCOES, MODELOS } from "../config";
+import { type Vaga } from "../lib/vagas";
+
+interface Props { vagas: Vaga[]; filtros?: boolean; fixar?: { campo: "esp" | "modelo"; valor: string } }
+const { vagas, filtros = true, fixar } = Astro.props;
+const ufs = [...new Set(vagas.map((v) => v.uf).filter(Boolean))].sort();
+const tem = (campo: keyof Vaga, valor: string) => vagas.some((v) => v[campo] === valor);
+const esps = ESPECIALIDADES.filter((e) => tem("especialidade_slug", e.slug));
+const funcs = FUNCOES.filter((f) => tem("funcao_slug", f.slug));
+const areasComVaga = AREAS.filter((a) => tem("area", a.slug));
+---
+{filtros && (
+  <div class="filtros">
+    <input id="busca" type="search" placeholder="Buscar cargo, empresa ou cidade" autocomplete="off" aria-label="Buscar" />
+    {fixar?.campo !== "esp" && areasComVaga.length > 1 && (
+      <div class="pills" role="group" aria-label="Área">
+        <button class="pill ativo" data-area="">Todas</button>
+        {areasComVaga.map((a) => <button class="pill" data-area={a.slug}>{a.nome}</button>)}
+      </div>
+    )}
+    <div class="selects">
+      {fixar?.campo !== "esp" && (
+        <select id="f-esp" aria-label="Especialidade">
+          <option value="">Todas as especialidades</option>
+          {esps.map((e) => <option value={e.slug} data-area={e.area}>{e.nome}</option>)}
+        </select>
+      )}
+      <select id="f-func" aria-label="Função">
+        <option value="">Todas as funções</option>
+        {funcs.map((f) => <option value={f.slug}>{f.nome}</option>)}
+      </select>
+      {fixar?.campo !== "modelo" && (
+        <select id="f-modelo" aria-label="Modelo de trabalho">
+          <option value="">Presencial, híbrido e remoto</option>
+          {MODELOS.map((m) => <option value={m}>{m}</option>)}
+        </select>
+      )}
+      <select id="f-uf" aria-label="Estado">
+        <option value="">Todo o Brasil</option>
+        {ufs.map((u) => <option value={u}>{u}</option>)}
+      </select>
+    </div>
+    <p class="qtd"><span id="qtd">{vagas.length}</span> vagas</p>
+  </div>
+)}
+
+<ul class="lista" id="lista">
+  {vagas.map((v) => <VagaItem v={v} />)}
+</ul>
+<p id="vazio" hidden>Nenhuma vaga com esses filtros.</p>
+
+<style>
+  .filtros { margin-bottom: 8px; }
+  #busca { width: 100%; font: inherit; font-size: 16px; padding: 13px 16px; border: 1px solid var(--linha); border-radius: 12px; background: var(--fundo); }
+  .pills { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+  .pill { font: 600 .88rem var(--fonte); min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--linha); background: var(--branco); color: var(--texto); cursor: pointer; }
+  .pill.ativo { background: var(--marca); border-color: var(--marca); color: var(--branco); }
+  .selects { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); margin-top: 10px; }
+  .selects select { font: 600 .88rem var(--fonte); min-height: 40px; padding: 0 10px; border: 1px solid var(--linha); border-radius: 10px; background: var(--branco); color: var(--texto); }
+  .qtd { margin: 14px 0 0; font-size: .85rem; color: var(--suave); }
+  .lista { list-style: none; margin: 0; padding: 0; }
+  #vazio { text-align: center; color: var(--suave); padding: 32px 0; }
+</style>
+
+{filtros && (
+  <script is:inline>
+    {
+      const $ = (id) => document.getElementById(id);
+      const busca = $("busca"), fEsp = $("f-esp"), fFunc = $("f-func"), fMod = $("f-modelo"), fUf = $("f-uf");
+      const pills = document.querySelectorAll(".pill"), itens = document.querySelectorAll("#lista .item");
+      const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+      let area = "";
+      const filtrar = () => {
+        const q = norm(busca.value.trim());
+        let n = 0;
+        itens.forEach((li) => {
+          const d = li.dataset;
+          const ok = (!area || d.area === area) && (!fEsp || !fEsp.value || d.esp === fEsp.value)
+            && (!fFunc.value || d.func === fFunc.value) && (!fMod || !fMod.value || d.modelo === fMod.value)
+            && (!fUf.value || d.uf === fUf.value) && (!q || d.txt.includes(q));
+          li.hidden = !ok;
+          if (ok) n++;
+        });
+        $("qtd").textContent = n;
+        $("vazio").hidden = n > 0;
+      };
+      pills.forEach((p) => p.addEventListener("click", () => {
+        pills.forEach((x) => x.classList.remove("ativo"));
+        p.classList.add("ativo");
+        area = p.dataset.area;
+        if (fEsp) {  // mostra só as especialidades da área escolhida
+          [...fEsp.options].forEach((o) => { o.hidden = !!(o.value && area && o.dataset.area !== area); });
+          if (fEsp.selectedOptions[0]?.hidden) fEsp.value = "";
+        }
+        filtrar();
+      }));
+      [busca, fEsp, fFunc, fMod, fUf].forEach((el) => el && el.addEventListener(el === busca ? "input" : "change", filtrar));
+    }
+  </script>
+)}

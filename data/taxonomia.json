@@ -1,0 +1,187 @@
+{
+ "areas": [
+  {
+   "slug": "engenharia",
+   "nome": "Engenharia"
+  },
+  {
+   "slug": "arquitetura",
+   "nome": "Arquitetura"
+  }
+ ],
+ "especialidades": [
+  {
+   "slug": "arquitetura",
+   "nome": "Arquitetura e Urbanismo",
+   "area": "arquitetura"
+  },
+  {
+   "slug": "civil",
+   "nome": "Civil",
+   "area": "engenharia"
+  },
+  {
+   "slug": "eletrica",
+   "nome": "Elétrica",
+   "area": "engenharia"
+  },
+  {
+   "slug": "mecanica",
+   "nome": "Mecânica",
+   "area": "engenharia"
+  },
+  {
+   "slug": "seguranca-do-trabalho",
+   "nome": "Segurança do Trabalho",
+   "area": "engenharia"
+  },
+  {
+   "slug": "ambiental",
+   "nome": "Ambiental e Sanitária",
+   "area": "engenharia"
+  },
+  {
+   "slug": "producao",
+   "nome": "Produção",
+   "area": "engenharia"
+  },
+  {
+   "slug": "outras",
+   "nome": "Outras engenharias",
+   "area": "engenharia"
+  }
+ ],
+ "funcoes": [
+  {
+   "slug": "bim",
+   "nome": "BIM e compatibilização"
+  },
+  {
+   "slug": "orcamento",
+   "nome": "Orçamento e custos"
+  },
+  {
+   "slug": "planejamento",
+   "nome": "Planejamento e controle"
+  },
+  {
+   "slug": "projetos",
+   "nome": "Projetos"
+  },
+  {
+   "slug": "obras",
+   "nome": "Obras e execução"
+  },
+  {
+   "slug": "qualidade",
+   "nome": "Qualidade"
+  },
+  {
+   "slug": "manutencao",
+   "nome": "Manutenção"
+  },
+  {
+   "slug": "pericia",
+   "nome": "Perícia, laudos e avaliação"
+  },
+  {
+   "slug": "gestao",
+   "nome": "Gestão e coordenação"
+  },
+  {
+   "slug": "comercial",
+   "nome": "Comercial e técnico-comercial"
+  },
+  {
+   "slug": "ensino",
+   "nome": "Ensino e pesquisa"
+  },
+  {
+   "slug": "outras",
+   "nome": "Outras funções"
+  }
+ ],
+ "modelos": [
+  "Presencial",
+  "Híbrido",
+  "Remoto"
+ ],
+ "categorias_projeto": [
+  {
+   "slug": "levantamento-quantitativo",
+   "nome": "Levantamento de quantitativos"
+  },
+  {
+   "slug": "orcamento",
+   "nome": "Orçamento de obra"
+  },
+  {
+   "slug": "planejamento",
+   "nome": "Cronograma e planejamento"
+  },
+  {
+   "slug": "projeto-arquitetonico",
+   "nome": "Projeto arquitetônico"
+  },
+  {
+   "slug": "interiores",
+   "nome": "Projeto de interiores"
+  },
+  {
+   "slug": "projeto-estrutural",
+   "nome": "Projeto estrutural e fundações"
+  },
+  {
+   "slug": "projeto-hidrossanitario",
+   "nome": "Projeto hidrossanitário e drenagem"
+  },
+  {
+   "slug": "projeto-eletrico",
+   "nome": "Projeto elétrico, SPDA e dados"
+  },
+  {
+   "slug": "ppci",
+   "nome": "PPCI e prevenção de incêndio"
+  },
+  {
+   "slug": "climatizacao",
+   "nome": "Climatização e exaustão (HVAC)"
+  },
+  {
+   "slug": "bim",
+   "nome": "Modelagem BIM e compatibilização"
+  },
+  {
+   "slug": "laudo",
+   "nome": "Laudo, vistoria e perícia"
+  },
+  {
+   "slug": "avaliacao",
+   "nome": "Avaliação de imóveis"
+  },
+  {
+   "slug": "topografia",
+   "nome": "Topografia e georreferenciamento"
+  },
+  {
+   "slug": "regularizacao",
+   "nome": "Aprovação, regularização e habite-se"
+  },
+  {
+   "slug": "acompanhamento",
+   "nome": "Acompanhamento e fiscalização de obra"
+  },
+  {
+   "slug": "seguranca",
+   "nome": "Segurança do trabalho (PGR, laudos)"
+  },
+  {
+   "slug": "ambiental",
+   "nome": "Licenciamento e estudos ambientais"
+  },
+  {
+   "slug": "outro",
+   "nome": "Outro serviço técnico"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+---
+import Base from "../../layouts/Base.astro";
+import VagaItem from "../../components/VagaItem.astro";
+import Alerta from "../../components/Alerta.astro";
+import { SITE } from "../../config";
+import { vagas, type Vaga, dataLonga, iniciais, rotuloVaga } from "../../lib/vagas";
+
+export function getStaticPaths() {
+  return vagas.map((v) => ({ params: { slug: v.slug }, props: { v } }));
+}
+const { v } = Astro.props as { v: Vaga };
+const parecidas = vagas.filter((x) => x.id !== v.id && x.especialidade_slug === v.especialidade_slug)
+  .sort((a, b) => Number(b.uf === v.uf) - Number(a.uf === v.uf)).slice(0, 4);
+const local = [v.cidade, v.uf].filter(Boolean).join(", ");
+const descricaoMeta = `${v.empresa} contrata ${v.titulo}${local ? ` em ${local}` : ""}. Veja requisitos, benefícios e como se candidatar.`;
+
+const tipo: Record<string, string> = { CLT: "FULL_TIME", PJ: "CONTRACTOR", "Autônomo": "CONTRACTOR", "Temporário": "TEMPORARY", "Estágio": "INTERN" };
+const textoDescricao = (v.secoes ?? []).map((s) => `<h3>${s.titulo}</h3>${s.html}`).join("") || `<p>${v.titulo} — ${v.empresa}</p>`;
+const ld = {
+  "@context": "https://schema.org/",
+  "@type": "JobPosting",
+  title: v.titulo,
+  description: textoDescricao,
+  datePosted: v.publicada_em,
+  ...(v.prazo ? { validThrough: `${v.prazo}T23:59:00-03:00` } : {}),
+  ...(tipo[v.contrato] ? { employmentType: tipo[v.contrato] } : {}),
+  hiringOrganization: { "@type": "Organization", name: v.empresa, ...(v.logo ? { logo: v.logo } : {}) },
+  ...(v.modelo === "Remoto"
+    ? { jobLocationType: "TELECOMMUTE", applicantLocationRequirements: { "@type": "Country", name: "BR" } }
+    : { jobLocation: { "@type": "Place", address: { "@type": "PostalAddress", addressLocality: v.cidade, addressRegion: v.uf, addressCountry: "BR" } } }),
+  directApply: false,
+};
+const temDescricao = (v.secoes?.length ?? 0) > 0;
+---
+<Base titulo={`${v.titulo} — ${v.empresa} | ${SITE.nome}`} descricao={descricaoMeta}>
+  {temDescricao && <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />}
+  <article class="secao">
+    <div class="wrap estreito">
+      <a class="voltar" href="/vagas/">← Todas as vagas</a>
+
+      <header class="cab">
+        <span class="avatar" aria-hidden="true">
+          {v.logo ? <img src={v.logo} alt="" referrerpolicy="no-referrer" width="56" height="56" /> : iniciais(v.empresa)}
+        </span>
+        <div>
+          <p class="empresa">{v.empresa}</p>
+          <h1>{v.titulo}</h1>
+        </div>
+      </header>
+
+      <ul class="fatos">
+        {v.modelo === "Remoto" ? <li><span>Local</span>Remoto{local && ` (empresa em ${local})`}</li> : local && <li><span>Local</span>{local}</li>}
+        {v.modelo && <li><span>Modelo</span>{v.modelo}</li>}
+        {v.contrato && <li><span>Contrato</span>{v.contrato}</li>}
+        <li><span>Área</span>{rotuloVaga(v)}</li>
+        {v.funcao_slug !== "outras" && <li><span>Função</span>{v.funcao}</li>}
+        {v.publicada_em && <li><span>Publicada</span>{dataLonga(v.publicada_em)}</li>}
+        {v.prazo && <li><span>Inscrições até</span>{dataLonga(v.prazo)}</li>}
+        {v.pcd && <li><span>PcD</span>Vaga também para PcD</li>}
+      </ul>
+
+      <div class="ad" aria-hidden="true">Publicidade</div>
+
+      {temDescricao ? (
+        <div class="descricao">
+          {v.secoes!.map((s) => (
+            <section>
+              <h2>{s.titulo}</h2>
+              <div class="html" set:html={s.html} />
+            </section>
+          ))}
+        </div>
+      ) : (
+        <p class="aviso">A descrição completa desta vaga entra na próxima atualização do site. Enquanto isso, veja os detalhes na página de inscrição.</p>
+      )}
+
+      <div class="candidatar" id="candidatar">
+        <a class="btn grande" href={v.url} target="_blank" rel="nofollow noopener">Candidatar-se a esta vaga</a>
+        <p>A inscrição é feita no site da {v.empresa}{v.fonte === "Gupy" ? ", pela Gupy" : ""}. O {SITE.nome} não recebe currículos.</p>
+      </div>
+
+      <div class="ad" aria-hidden="true">Publicidade</div>
+
+      {parecidas.length > 0 && (
+        <section class="parecidas">
+          <h2>Vagas parecidas</h2>
+          <ul>{parecidas.map((p) => <VagaItem v={p} />)}</ul>
+        </section>
+      )}
+    </div>
+  </article>
+
+  <section class="secao cinza"><div class="wrap"><Alerta /></div></section>
+
+  <div class="barra-fixa"><a class="btn" href={v.url} target="_blank" rel="nofollow noopener">Candidatar-se</a></div>
+</Base>
+
+<style>
+  .voltar { display: inline-block; font-weight: 600; font-size: .9rem; text-decoration: none; margin-bottom: 24px; }
+  .cab { display: flex; gap: 16px; align-items: flex-start; }
+  .avatar { flex: none; width: 56px; height: 56px; border-radius: 14px; background: var(--marca-claro); color: var(--marca-esc); display: grid; place-items: center; font-weight: 800; overflow: hidden; }
+  .avatar img { width: 100%; height: 100%; object-fit: contain; background: #fff; border: 1px solid var(--linha); border-radius: 14px; }
+  .empresa { margin: 2px 0 4px; font-weight: 700; color: var(--marca-esc); }
+  h1 { font-size: clamp(1.5rem, 5vw, 2.1rem); margin: 0; }
+  .fatos { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 0; border: 1px solid var(--linha); border-radius: 12px; overflow: hidden; }
+  .fatos li { box-shadow: 0 0 0 .5px var(--linha); padding: 12px 16px; font-weight: 600; color: var(--tinta); font-size: .95rem; }
+  .fatos span { display: block; font-size: .75rem; font-weight: 600; color: var(--suave); }
+  .descricao section { margin-top: 32px; }
+  .descricao h2 { font-size: 1.2rem; margin: 0 0 10px; }
+  .html { color: var(--texto); }
+  .html :global(ul), .html :global(ol) { padding-left: 1.2em; margin: 8px 0; }
+  .html :global(li) { margin: 4px 0; }
+  .html :global(h3), .html :global(h4) { font-size: 1rem; font-weight: 600; color: var(--texto); letter-spacing: 0; line-height: 1.6; margin: 8px 0; }
+  .html :global(p) { margin: 8px 0; }
+  .aviso { margin-top: 28px; padding: 16px; border-radius: 12px; background: var(--fundo); color: var(--suave); }
+  .candidatar { margin-top: 36px; padding: 28px 20px; border-radius: 16px; background: var(--marca-claro); border: 1px solid var(--marca-borda); text-align: center; }
+  .btn.grande { min-height: 54px; font-size: 1.05rem; width: min(100%, 380px); }
+  .candidatar p { margin: 12px 0 0; font-size: .85rem; color: var(--suave); }
+  .parecidas h2 { font-size: 1.2rem; margin: 40px 0 4px; }
+  .parecidas ul { list-style: none; padding: 0; margin: 0; }
+  .barra-fixa { display: none; }
+  @media (max-width: 700px) {
+    .barra-fixa { display: block; position: sticky; bottom: 0; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: rgba(255,255,255,.95); border-top: 1px solid var(--linha); }
+    .barra-fixa .btn { width: 100%; }
+  }
+</style>

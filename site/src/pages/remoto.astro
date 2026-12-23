@@ -1,0 +1,29 @@
+---
+import Base from "../layouts/Base.astro";
+import ListaVagas from "../components/ListaVagas.astro";
+import Alerta from "../components/Alerta.astro";
+import { SITE } from "../config";
+import { vagas } from "../lib/vagas";
+const lista = vagas.filter((v) => v.modelo === "Remoto");
+const hibridas = vagas.filter((v) => v.modelo === "Híbrido").length;
+---
+<Base titulo={`Vagas remotas de engenharia e arquitetura — ${SITE.nome}`}
+      descricao="Vagas home office para engenheiros e arquitetos: projetos, BIM, orçamento, planejamento e mais.">
+  <section class="secao">
+    <div class="wrap estreito">
+      <h1 class="h">Vagas remotas de engenharia e arquitetura</h1>
+      <p class="atual">Projetos, BIM, orçamento, planejamento e outras funções que dá para fazer de qualquer lugar.</p>
+      {lista.length > 0
+        ? <ListaVagas vagas={lista} fixar={{ campo: "modelo", valor: "Remoto" }} />
+        : <p class="vazio">Nenhuma vaga 100% remota aberta agora{hibridas > 0 && ` (há ${hibridas} híbridas na lista geral)`}. Cadastre-se e marque "Remoto" para ser avisado.</p>}
+      <p class="mais"><a href="/projetos/">Procurando trabalho pontual? Veja os projetos e serviços →</a></p>
+    </div>
+  </section>
+  <section class="secao cinza"><div class="wrap"><Alerta /></div></section>
+</Base>
+<style>
+  .h { font-size: clamp(1.8rem, 5vw, 2.4rem); margin: 0 0 4px; }
+  .atual { color: var(--suave); margin: 0 0 20px; }
+  .vazio { padding: 24px; border-radius: 12px; background: var(--fundo); color: var(--suave); }
+  .mais { margin-top: 24px; font-weight: 700; }
+</style>

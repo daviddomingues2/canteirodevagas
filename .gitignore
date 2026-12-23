@@ -1,0 +1,6 @@
+node_modules/
+site/dist/
+site/.astro/
+__pycache__/
+.DS_Store
+newsletter-previa*.html

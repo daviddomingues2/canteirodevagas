@@ -1,0 +1,123 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE } from "../../config";
+import tax from "../../../../data/taxonomia.json";
+import { projetos, localProjeto } from "../../lib/projetos";
+import { dataCurta } from "../../lib/vagas";
+const cats = tax.categorias_projeto.filter((c) => projetos.some((p) => p.categoria === c.slug));
+const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+---
+<Base titulo={`Projetos e serviços pontuais de engenharia e arquitetura — ${SITE.nome}`}
+      descricao="Levantamentos, orçamentos, projetos complementares, laudos e outros serviços que engenheiros e arquitetos precisam terceirizar.">
+  <section class="topo-proj">
+    <div class="wrap estreito">
+      <h1>Projetos e serviços <em>pontuais</em></h1>
+      <p>Levantamento, orçamento, projeto complementar, laudo, BIM. Quando um engenheiro ou arquiteto precisa terceirizar uma parte do trabalho, publica aqui e outro profissional assume.</p>
+      <div class="acoes">
+        <a class="btn" href="/projetos/publicar/">Publicar um projeto</a>
+        <a class="btn sec" href="/cadastrar/">Receber projetos por e-mail</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao">
+    <div class="wrap estreito">
+      {projetos.length === 0 ? (
+        <div class="vazio">
+          <h2>Ainda não há projetos abertos</h2>
+          <p>Precisa terceirizar um levantamento, um orçamento ou um projeto complementar? Publique grátis. A demanda passa por uma revisão rápida e vai para o site e para o e-mail de quem se cadastrou.</p>
+          <a class="btn" href="/projetos/publicar/">Publicar o primeiro projeto</a>
+        </div>
+      ) : (
+        <>
+          <div class="filtros">
+            <select id="f-cat" aria-label="Tipo de serviço">
+              <option value="">Todos os tipos de serviço</option>
+              {cats.map((c) => <option value={c.slug}>{c.nome}</option>)}
+            </select>
+            <select id="f-local" aria-label="Local">
+              <option value="">Presencial e a distância</option>
+              <option value="remoto">Só a distância</option>
+            </select>
+          </div>
+          <ul class="lista" id="lista-proj">
+            {projetos.map((p) => (
+              <li class="proj" data-cat={p.categoria} data-remoto={p.remoto ? "1" : "0"}>
+                <a href={`/projetos/${p.slug}/`}>
+                  <span class="cat">{p.categoria_nome}{p.exemplo && <b class="ex">Exemplo</b>}</span>
+                  <span class="titulo">{p.titulo}</span>
+                  <span class="resumo">{p.descricao.slice(0, 150)}{p.descricao.length > 150 ? "…" : ""}</span>
+                  <span class="tags">
+                    <span class={p.remoto ? "remoto" : ""}>{localProjeto(p)}</span>
+                    {p.prazo && <span>Prazo {dataCurta(p.prazo)}</span>}
+                    {p.orcamento && <span>{p.orcamento}</span>}
+                    {p.profissional_nome && <span>{p.profissional_nome}</span>}
+                    <span class="data">publicado {dataCurta(p.publicado_em)}</span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p id="vazio-f" hidden>Nenhum projeto com esses filtros.</p>
+        </>
+      )}
+    </div>
+  </section>
+
+  <section class="secao cinza">
+    <div class="wrap">
+      <div class="titulo-secao"><h2>Como funciona</h2></div>
+      <ol class="passos">
+        <li><b>1</b><h3>Publique a demanda</h3><p>Descreva o serviço, o prazo e como quer ser contatado. É grátis.</p></li>
+        <li><b>2</b><h3>Revisão rápida</h3><p>Conferimos se é um serviço técnico real antes de ir ao ar.</p></li>
+        <li><b>3</b><h3>Profissionais chamam você</h3><p>Quem tem interesse fala direto com você por WhatsApp ou e-mail. Valores e ART/RRT são combinados entre vocês.</p></li>
+      </ol>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .topo-proj { text-align: center; padding: 56px 0 40px; background: #f3f7fa; }
+  .topo-proj h1 { font-size: clamp(1.9rem, 6vw, 2.8rem); margin: 0 0 12px; }
+  .topo-proj h1 em { font-style: normal; color: var(--marca); }
+  .topo-proj p { max-width: 600px; margin: 0 auto 24px; font-size: 1.05rem; }
+  .acoes { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .vazio { text-align: center; padding: 32px 20px; border: 1px dashed var(--linha); border-radius: 16px; }
+  .vazio h2 { margin: 0 0 8px; font-size: 1.3rem; }
+  .vazio p { color: var(--suave); max-width: 520px; margin: 0 auto 20px; }
+  .filtros { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); margin-bottom: 8px; }
+  .filtros select { font: 600 .88rem var(--fonte); min-height: 42px; padding: 0 10px; border: 1px solid var(--linha); border-radius: 10px; background: var(--branco); color: var(--texto); }
+  .lista { list-style: none; margin: 0; padding: 0; }
+  .proj a { display: grid; gap: 6px; padding: 20px 4px; border-bottom: 1px solid var(--linha); text-decoration: none; color: inherit; }
+  .proj a:hover .titulo { color: var(--marca-esc); }
+  .cat { font-size: .78rem; font-weight: 700; color: var(--marca-esc); }
+  .ex { margin-left: 8px; font-size: .7rem; background: #fef3c7; color: #92400e; padding: 1px 8px; border-radius: 999px; }
+  .titulo { font-weight: 800; color: var(--tinta); font-size: 1.08rem; line-height: 1.35; }
+  .resumo { color: var(--texto); font-size: .92rem; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+  .tags span { font-size: .76rem; font-weight: 600; color: var(--texto); background: var(--fundo); border: 1px solid var(--linha); padding: 2px 9px; border-radius: 999px; }
+  .tags .remoto { color: #0f5132; background: #e8f7ee; border-color: #b7e4c7; }
+  .tags .data { background: none; border-color: transparent; color: var(--suave); }
+  .passos { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .passos li { background: var(--branco); border: 1px solid var(--linha); border-radius: 14px; padding: 22px; }
+  .passos b { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--marca); color: var(--branco); }
+  .passos h3 { font-size: 1.05rem; margin: 14px 0 4px; }
+  .passos p { margin: 0; color: var(--suave); font-size: .95rem; }
+  #vazio-f { text-align: center; color: var(--suave); padding: 24px 0; }
+</style>
+
+<script is:inline>
+  {
+    const c = document.getElementById("f-cat"), l = document.getElementById("f-local");
+    const itens = document.querySelectorAll("#lista-proj .proj");
+    const filtrar = () => {
+      let n = 0;
+      itens.forEach((li) => {
+        const ok = (!c.value || li.dataset.cat === c.value) && (!l.value || li.dataset.remoto === "1");
+        li.hidden = !ok; if (ok) n++;
+      });
+      document.getElementById("vazio-f").hidden = n > 0;
+    };
+    c?.addEventListener("change", filtrar); l?.addEventListener("change", filtrar);
+  }
+</script>
