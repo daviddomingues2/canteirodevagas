@@ -5,7 +5,14 @@ import { type Vaga } from "../lib/vagas";
 
 interface Props { vagas: Vaga[]; filtros?: boolean; fixar?: { campo: "esp" | "modelo"; valor: string } }
 const { vagas, filtros = true, fixar } = Astro.props;
-const ufs = [...new Set(vagas.map((v) => v.uf).filter(Boolean))].sort();
+const NOMES_UF: Record<string, string> = { AC: "Acre", AL: "Alagoas", AP: "Amapá", AM: "Amazonas", BA: "Bahia", CE: "Ceará",
+  DF: "Distrito Federal", ES: "Espírito Santo", GO: "Goiás", MA: "Maranhão", MT: "Mato Grosso", MS: "Mato Grosso do Sul",
+  MG: "Minas Gerais", PA: "Pará", PB: "Paraíba", PR: "Paraná", PE: "Pernambuco", PI: "Piauí", RJ: "Rio de Janeiro",
+  RN: "Rio Grande do Norte", RS: "Rio Grande do Sul", RO: "Rondônia", RR: "Roraima", SC: "Santa Catarina",
+  SP: "São Paulo", SE: "Sergipe", TO: "Tocantins" };
+const contaUf: Record<string, number> = {};
+for (const v of vagas) if (v.uf) contaUf[v.uf] = (contaUf[v.uf] || 0) + 1;
+const ufs = Object.keys(NOMES_UF).sort((a, b) => NOMES_UF[a].localeCompare(NOMES_UF[b], "pt-BR"));
 const tem = (campo: keyof Vaga, valor: string) => vagas.some((v) => v[campo] === valor);
 const esps = ESPECIALIDADES.filter((e) => tem("especialidade_slug", e.slug));
 const funcs = FUNCOES.filter((f) => tem("funcao_slug", f.slug));
@@ -39,7 +46,7 @@ const areasComVaga = AREAS.filter((a) => tem("area", a.slug));
       )}
       <select id="f-uf" aria-label="Estado">
         <option value="">Todo o Brasil</option>
-        {ufs.map((u) => <option value={u}>{u}</option>)}
+        {ufs.map((u) => <option value={u}>{NOMES_UF[u]} ({contaUf[u] || 0})</option>)}
       </select>
     </div>
     <p class="qtd"><span id="qtd">{vagas.length}</span> vagas</p>

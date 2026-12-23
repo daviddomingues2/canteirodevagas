@@ -576,6 +576,11 @@ def arrumar_campos(v: dict) -> dict:
         v[campo] = TRADUCAO.get(bruto, TRADUCAO.get(bruto.lower(), bruto))
     if not v.get("uf") and v.get("estado"):
         v["uf"] = uf_de(v["estado"])
+    if not v.get("uf"):  # muitas vagas trazem a UF no título: "Jundiaí/SP", "- SC", "(MG)"
+        m = re.findall(r"(?:[/\-–(|,]\s*)([A-Z]{2})\b", v.get("titulo") or "")
+        achadas = [u for u in m if u in UFS]
+        if achadas:
+            v["uf"] = achadas[-1]
     if v.get("empresa") and v["empresa"].islower():
         v["empresa"] = v["empresa"][:1].upper() + v["empresa"][1:]
     return v
