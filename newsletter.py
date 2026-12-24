@@ -145,6 +145,28 @@ def titulo_email(n_vagas: int, n_proj: int) -> str:
     return " e ".join(partes) + " para você"
 
 
+NOMES_LISTAS = {  # o mesmo de site/functions/api/inscrever.js
+    "arquitetura": "Canteiro · Arquitetura e Urbanismo", "civil": "Canteiro · Civil", "eletrica": "Canteiro · Elétrica",
+    "mecanica": "Canteiro · Mecânica", "seguranca-do-trabalho": "Canteiro · Segurança do Trabalho",
+    "ambiental": "Canteiro · Ambiental e Sanitária", "producao": "Canteiro · Produção",
+    "outras": "Canteiro · Outras engenharias", "projetos": "Canteiro · Projetos pontuais",
+}
+
+
+def achar_listas(cab: dict) -> dict:
+    """slug -> id das listas do Brevo, pelo nome (o site as cria na primeira inscrição)."""
+    por_nome, offset = {}, 0
+    while True:
+        r = requests.get(f"{API}/contacts/lists", headers=cab, params={"limit": 50, "offset": offset}, timeout=30)
+        r.raise_for_status()
+        ls = r.json().get("lists", [])
+        por_nome.update({l["name"]: l["id"] for l in ls})
+        if len(ls) < 50:
+            break
+        offset += 50
+    return {slug: por_nome[nome] for slug, nome in NOMES_LISTAS.items() if nome in por_nome}
+
+
 def inscritos(cab: dict, listas: dict) -> dict:
     """Junta os contatos de todas as listas: email -> {nome, especialidades, estados}."""
     pessoas = {}
@@ -199,7 +221,10 @@ def main():
     if not os.environ.get("CANCELAR_SEGREDO"):
         sys.exit("Defina CANCELAR_SEGREDO (o mesmo do Cloudflare) para o link de cancelar funcionar.")
     cab = {"api-key": os.environ["BREVO_API_KEY"], "content-type": "application/json", "accept": "application/json"}
-    listas = json.loads(os.environ.get("BREVO_LISTAS", "{}"))
+    listas = json.loads(os.environ["BREVO_LISTAS"]) if os.environ.get("BREVO_LISTAS") else achar_listas(cab)
+    if not listas:
+        print("Ainda não há listas no Brevo (ninguém se inscreveu); nada a enviar.")
+        return
     remetente = {"name": "Canteiro de Vagas", "email": os.environ["BREVO_REMETENTE_EMAIL"]}
     teto = int(os.environ.get("MAX_ENVIOS", "290"))
 
