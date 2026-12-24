@@ -158,6 +158,14 @@ def achar_listas(cab: dict) -> dict:
     por_nome, offset = {}, 0
     while True:
         r = requests.get(f"{API}/contacts/lists", headers=cab, params={"limit": 50, "offset": offset}, timeout=30)
+        if r.status_code in (401, 403):  # explica o motivo sem mostrar a chave
+            k = cab["api-key"]
+            try:
+                motivo = r.json().get("message", "")
+            except ValueError:
+                motivo = ""
+            sys.exit(f"O Brevo recusou a chave ({r.status_code}): {motivo} | formato de chave de API: "
+                     f"{'sim' if k.startswith('xkeysib-') else 'NÃO'} | espaço ou quebra de linha sobrando: {'SIM' if k != k.strip() else 'não'}")
         r.raise_for_status()
         ls = r.json().get("lists", [])
         por_nome.update({l["name"]: l["id"] for l in ls})
