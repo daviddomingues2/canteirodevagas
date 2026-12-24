@@ -13,7 +13,7 @@ const empresas = vagas.filter((v) => v.logo && v.empresa !== "Confidencial" && !
       descricao="Vagas e projetos para engenheiros e arquitetos, presenciais e remotos, reunidos em um só lugar e atualizados a cada 3 horas.">
   <section class="hero">
     <div class="wrap estreito">
-      <h1>Receba vagas de <em>Engenharia e Arquitetura</em> no seu e-mail</h1>
+      <h1>Receba vagas de <em>Engenharia e Arquitetura</em> <span class="nw">no seu e-mail</span></h1>
       <p>Presenciais e remotas, de todas as especialidades e estados. Atualizadas a cada 3 horas, direto na sua caixa de entrada.</p>
       <a class="btn grande" href="/cadastrar/">Quero receber vagas</a>
       <p class="nota">Cadastro em 1 minuto. Grátis, no máximo 1 e-mail por dia.</p>
@@ -60,7 +60,8 @@ const empresas = vagas.filter((v) => v.logo && v.empresa !== "Confidencial" && !
 <style>
   .hero { text-align: center; padding: 64px 0 64px; background: #f3f5f9; }
   .hero h1 { font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1.04; margin: 0 0 22px; font-weight: 800; letter-spacing: -0.03em; }
-  .hero h1 em { font-style: normal; color: var(--marca); }
+  .hero h1 em { font-style: normal; color: var(--marca); display: block; }
+  .hero h1 .nw { white-space: nowrap; }
   .hero p { font-size: clamp(1.1rem, 3.6vw, 1.3rem); line-height: 1.5; color: var(--texto); margin: 0 auto 32px; max-width: 560px; }
   .btn.grande { width: 100%; max-width: 420px; min-height: 60px; font-size: 1.15rem; border-radius: 12px; }
   .hero .nota { font-size: .95rem; color: var(--suave); margin: 14px auto 0; }
