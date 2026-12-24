@@ -8,7 +8,7 @@ export const SITE = {
   // Preço da vaga em destaque (página Anuncie)
   precoDestaque: "R$ 149",
   // Chave pública do Cloudflare Turnstile (verificação anti-robô do cadastro). Vazio = sem verificação.
-  turnstileSiteKey: "",
+  turnstileSiteKey: "0x4AAAAAAG_7GdapZDl3RCiP",
 };
 
 import tax from "../../data/taxonomia.json";
