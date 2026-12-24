@@ -1,5 +1,81 @@
 {
- "atualizado_em": "2026-12-24T07:08-03:00",
- "total": 242,
- "novas": []
+ "atualizado_em": "2026-12-24T15:40-03:00",
+ "total": 244,
+ "novas": [
+  {
+   "titulo": "Pessoa Engenheira de Planejamento",
+   "empresa": "Timenow",
+   "cidade": "Anápolis",
+   "uf": "GO",
+   "estado": "Goiás",
+   "modelo": "Presencial",
+   "contrato": "CLT",
+   "pcd": true,
+   "logo": "https://attachments.gupy.io/production/companies/296/career/206/images/2021-04-22_19-36_logo.jpg",
+   "publicada_em": "2026-12-24",
+   "url": "https://time-now.gupy.io/job/eyJqb2JJZCI6MTMwNzQxNzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "id": "gupy-13074174",
+   "area": "engenharia",
+   "especialidade_slug": "outras",
+   "especialidade": "Outras engenharias",
+   "funcao_slug": "planejamento",
+   "funcao": "Planejamento e controle",
+   "slug": "pessoa-engenheira-de-planejamento-timenow-13074174",
+   "visto_primeiro_em": "2026-12-24T15:40-03:00",
+   "visto_ultimo_em": "2026-12-24T15:40-03:00",
+   "secoes": [
+    {
+     "titulo": "Descrição da vaga",
+     "html": "<p>Na busca contínua por mentes criativas e apaixonadas por inovação, estamos à procura de indivíduos que desafiem os limites, que abracem o novo e tracem caminhos inexplorados rumo a um futuro promissor.</p><p>Com 30 anos de expertise em Consultoria e Gestão de Projetos, somos uma referência nacional em Engenharia Consultiva, em constante expansão global. Com DNA de inovação, nos reinventamos e evoluímos.</p><p>Nossa equipe, formada por mais de 2,8 mil colaboradores, trabalha para impulsionar nossa empresa rumo a um futuro ainda mais relevante, global e digital até 2030. Se você se identifica com nosso propósito, vamos juntos imaginar um futuro e engenhá-lo?</p>"
+    },
+    {
+     "titulo": "Responsabilidades e atribuições",
+     "html": "<p><strong>Descrição sumária:</strong></p><p>Desenvolver, integrar, atualizar e controlar o planejamento do projeto e da construção, alinhando engenharia, suprimentos, materiais, contratos, execução e comissionamento, com informações confiáveis para a tomada de decisão. A atuação é em projeto brownfield de modernização e ampliação de uma unidade industrial do agronegócio, com a planta em operação.</p><p><strong>Descrição detalhada:</strong></p><ul><li>Elaborar e manter o cronograma integrado do projeto, com disciplinas, empresas executoras, interfaces, marcos e caminho crítico;</li><li>Consolidar os cronogramas das empresas executoras e verificar a consistência com o planejamento geral;</li><li>Monitorar o avanço físico e os prazos, comparando planejado e realizado e identificando desvios e tendências;</li><li>Analisar impactos no cronograma, simular cenários e propor ações preventivas e corretivas;</li></ul><ul><li>Implementar e conduzir as rotinas de Last Planner System (LPS): look ahead, planejamento semanal, interfaces, gestão de restrições e PPC;</li><li>Integrar o planejamento aos princípios de Advanced Work Packaging (AWP), com coerência entre EWPs, CWPs, IWPs e a prontidão das frentes de trabalho;</li><li>Conduzir reuniões de planejamento e promover a integração entre cliente, gerenciadora e empresas executoras;</li></ul><ul><li>Elaborar curvas de avanço, indicadores, projeções e relatórios gerenciais;</li><li>Estruturar e validar as informações de planejamento e avanço físico para os painéis em Power BI;</li><li>Emitir alertas antecipados sobre riscos de prazo, restrições e possíveis impactos nos marcos;</li><li>Apoiar tecnicamente análises de mudanças, extensões de prazo e pleitos, sem assumir a aprovação.</li></ul>"
+    },
+    {
+     "titulo": "Requisitos e qualificações",
+     "html": "<p><strong>Como requisito básico, você deve ter:</strong></p><ul><li>Ensino Superior completo em Engenharia Mecânica, Civil ou Elétrica;</li><li>Domínio do Microsoft Project;</li><li>Conhecimento de caminho crítico, curvas de avanço, gestão de restrições, LPS e AWP;</li><li>Conhecimento de Excel e ferramentas de análise de dados.</li></ul><p><strong>Você se destaca se tiver:</strong></p><ul><li>Experiência com Power BI;</li><li>Experiência em projetos brownfield e plantas em operação;</li><li>Residência em Anápolis, Goiânia, Brasília ou região.</li></ul>"
+    }
+   ],
+   "prazo": "2027-01-28"
+  },
+  {
+   "titulo": "Analista de Engenharia Mecânica - Pleno",
+   "empresa": "Tecto Data Centers",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "estado": "São Paulo",
+   "modelo": "Híbrido",
+   "contrato": "CLT",
+   "pcd": true,
+   "logo": "https://attachments.gupy.io/production/companies/25315/career/197416/images/2026-03-11_12-13_companyLogoUrl.png",
+   "publicada_em": "2026-12-24",
+   "url": "https://tecto.gupy.io/job/eyJqb2JJZCI6MTMwMDUxNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "id": "gupy-13005145",
+   "area": "engenharia",
+   "especialidade_slug": "mecanica",
+   "especialidade": "Mecânica",
+   "funcao_slug": "outras",
+   "funcao": "Outras funções",
+   "slug": "analista-de-engenharia-mecanica-pleno-tecto-data-centers-13005145",
+   "visto_primeiro_em": "2026-12-24T15:40-03:00",
+   "visto_ultimo_em": "2026-12-24T15:40-03:00",
+   "secoes": [
+    {
+     "titulo": "Descrição da vaga",
+     "html": "<p>Na Tec.to, acreditamos que a tecnologia conecta pessoas e transforma o futuro. Somos uma empresa inovadora e focada em excelência, operando com uma cultura dinâmica e colaborativa. Nosso time trabalha com autonomia, paixão e compromisso, sempre em busca dos melhores resultados.</p><p>Buscamos um Analista de Engenharia Mecânica - Pleno para atuar na concepção, desenvolvimento e otimização de sistemas mecânicos, garantindo a inovação e a qualidade dos nossos projetos. Você será responsável por executar análises complexas, prototipagem e testes, contribuindo diretamente para o avanço tecnológico e a excelência dos produtos da Tec.to.</p>"
+    },
+    {
+     "titulo": "Responsabilidades e atribuições",
+     "html": "<ul><li>Realizar testes e acompanhamento de campo em produtos e sistemas mecânicos, coletando dados e identificando oportunidades de melhoria.</li><li>Conduzir análises de causa raiz (RCAs) para problemas e incidentes, propondo e implementando soluções eficazes.</li><li>Acompanhar a performance de equipamentos e componentes, identificando desvios e atuando na correção de falhas.</li><li>Desenvolver e manter documentações técnicas, como MOPs (Method Operational Procedures), SOPs (Standard Operational Procedures) e EOPs (Emergency Operational Procedures), referentes à parte mecânica dos sites.</li><li>Colaborar com a equipe de engenharia no desenvolvimento e validação de novas soluções técnicas.</li><li>Elaborar relatórios técnicos detalhados sobre testes, análises e soluções implementadas.</li></ul>"
+    },
+    {
+     "titulo": "Requisitos e qualificações",
+     "html": "<ul><li>Experiência em testes e acompanhamento de campo na área de engenharia mecânica.</li><li>Conhecimento em metodologias de análise de causa raiz (RCA).</li><li>Habilidade para diagnosticar problemas, propor e implementar soluções técnicas.</li><li>Domínio de ferramentas de coleta e análise de dados.</li><li>Experiência na elaboração de documentação técnica (MOPs, SOPs, EOPs).</li><li>Capacidade de trabalhar em equipe e comunicar-se de forma clara e objetiva.</li><li>Formação superior em Engenharia Mecânica ou áreas correlatas.</li><li>Conhecimento em ferramentas de CAD (Computer-Aided Design) e simulação (desejável).</li><li>Certificações em gerenciamento de projetos ou qualidade (desejável).</li></ul>"
+    }
+   ]
+  }
+ ]
 }
