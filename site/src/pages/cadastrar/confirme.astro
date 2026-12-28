@@ -1,0 +1,93 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE, ESPECIALIDADES } from "../../config";
+import { vagas } from "../../lib/vagas";
+// as 3 vagas mais recentes e o total de cada especialidade, para a pessoa ver o que vem por aí
+const porEsp = Object.fromEntries(ESPECIALIDADES.map((e) => {
+  const lista = vagas.filter((v) => v.especialidade_slug === e.slug);
+  return [e.slug, { nome: e.nome, total: lista.length, recentes: lista.slice(0, 3).map((v) => v.titulo) }];
+}));
+const total = { nome: "engenharia e arquitetura", total: vagas.length, recentes: vagas.slice(0, 3).map((v) => v.titulo) };
+---
+<Base titulo={`Confirme seu e-mail — ${SITE.nome}`} descricao="Falta confirmar seu e-mail para receber as vagas.">
+  <meta slot="head" name="robots" content="noindex" />
+  <section class="confirme">
+    <div class="wrap estreito">
+      <h1>Falta só confirmar seu e-mail</h1>
+      <p class="lead">Enviamos um link de confirmação para <b id="cf-email">o seu e-mail</b>. Clique nele para liberar o envio das vagas. Sem isso, nada é enviado.</p>
+      <ol class="passos">
+        <li><b>1.</b> Abra seu e-mail e procure também em <strong>spam</strong>, <strong>lixo eletrônico</strong> e <strong>promoções</strong></li>
+        <li><b>2.</b> Clique em <strong>Confirmar inscrição</strong></li>
+        <li><b>3.</b> Pronto: as vagas novas chegam direto na sua caixa de entrada</li>
+      </ol>
+      <p class="reenvio">Não recebeu? <button type="button" id="reenviar">Reenviar o e-mail de confirmação</button></p>
+      <p class="msg" hidden></p>
+
+      <div class="area" id="area" hidden>
+        <p class="rotulo">Sua área</p>
+        <h2 id="area-titulo"></h2>
+        <p id="area-total"></p>
+        <ul id="area-lista"></ul>
+        <a class="btn" id="area-link" href="/vagas/">Ver as vagas</a>
+      </div>
+    </div>
+  </section>
+  <script type="application/json" id="dados-area" set:html={JSON.stringify({ porEsp, total })} />
+</Base>
+
+<style>
+  .confirme { padding: 56px 0 72px; background: #f3f5f9; text-align: center; min-height: 70vh; }
+  h1 { font-size: clamp(2rem, 8vw, 3rem); margin: 0 0 16px; font-weight: 800; }
+  .lead { font-size: clamp(1.05rem, 3.6vw, 1.2rem); margin: 0 auto 28px; max-width: 540px; }
+  .passos { list-style: none; text-align: left; max-width: 520px; margin: 0 auto; padding: 22px 26px; background: var(--marca-claro);
+            border: 2px solid var(--marca-borda); border-radius: 16px; display: grid; gap: 14px; font-size: 1.05rem; }
+  .passos b { color: var(--marca); margin-right: 8px; }
+  .reenvio { margin: 22px 0 0; color: var(--suave); }
+  .reenvio button { background: none; border: 0; padding: 0; color: var(--marca); font: inherit; cursor: pointer; }
+  .msg { margin: 10px 0 0; font-weight: 600; }
+  .msg.ok { color: #166534; } .msg.erro { color: #b91c1c; }
+  .area { text-align: left; max-width: 520px; margin: 40px auto 0; background: var(--branco); border: 2px solid var(--marca-borda); border-radius: 16px; padding: 26px; }
+  .rotulo { color: var(--marca); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .85rem; margin: 0 0 6px; }
+  .area h2 { font-size: 1.6rem; margin: 0 0 8px; }
+  .area ul { padding-left: 20px; margin: 12px 0 20px; }
+  .area .btn { width: 100%; }
+</style>
+
+<script is:inline>
+  {
+    let c = null;
+    try { c = JSON.parse(sessionStorage.getItem("cv-cadastro") || "null"); } catch {}
+    const msg = document.querySelector(".msg");
+    const mostrar = (t, tipo) => { msg.textContent = t; msg.className = "msg " + tipo; msg.hidden = false; };
+    if (c?.email) document.getElementById("cf-email").textContent = c.email;
+
+    // prévia da área escolhida
+    const dados = JSON.parse(document.getElementById("dados-area").textContent);
+    const esp = c?.especialidades?.length === 1 ? c.especialidades[0] : null;
+    const a = (esp && dados.porEsp[esp]) || dados.total;
+    if (a.total) {
+      const nome = esp ? (esp === "arquitetura" ? a.nome : "Engenharia " + a.nome) : "engenharia e arquitetura";
+      document.getElementById("area-titulo").textContent = "Vagas de " + nome;
+      document.getElementById("area-total").textContent = a.total + (a.total === 1 ? " vaga aberta agora. A mais recente:" : " vagas abertas agora. As mais recentes:");
+      const ul = document.getElementById("area-lista");
+      for (const t of a.recentes) { const li = document.createElement("li"); li.textContent = t; ul.appendChild(li); }
+      const link = document.getElementById("area-link");
+      link.href = esp ? "/" + esp + "/" : "/vagas/";
+      link.textContent = "Ver as " + a.total + " vagas";
+      document.getElementById("area").hidden = false;
+    }
+
+    const btn = document.getElementById("reenviar");
+    btn.addEventListener("click", async () => {
+      if (!c?.email || !c.assinado) return mostrar("Faça o cadastro de novo para receber outro link.", "erro");
+      btn.disabled = true;
+      try {
+        const r = await fetch("/api/inscrever", { method: "POST", headers: { "content-type": "application/json" },
+          body: JSON.stringify({ ...c, reenvio: true }) });
+        const d = await r.json().catch(() => ({}));
+        mostrar(r.ok ? "Enviamos de novo. Confira também o spam." : (d.erro || "Não deu certo. Tente de novo."), r.ok ? "ok" : "erro");
+      } catch { mostrar("Sem conexão. Tente de novo.", "erro"); }
+      setTimeout(() => { btn.disabled = false; }, 30000);
+    });
+  }
+</script>
