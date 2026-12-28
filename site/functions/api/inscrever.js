@@ -61,7 +61,8 @@ export async function onRequestPost({ request, env }) {
   const link = `${new URL(request.url).origin}/api/confirmar?d=${dados}&s=${await assinar(env.CANCELAR_SEGREDO, dados)}`;
 
   const r = await brevo(env, "POST", "/smtp/email", {
-    sender: { name: "Canteiro de Vagas", email: env.BREVO_REMETENTE_EMAIL || "david.domingues@hotmail.com" },
+    sender: { name: "Canteiro de Vagas", email: env.BREVO_REMETENTE_EMAIL || "contato@canteirodevagas.com.br" },
+    replyTo: { email: "contato@canteirodevagas.com.br", name: "Canteiro de Vagas" },
     to: [{ email, name: nome }],
     subject: `${nome}, confirme sua inscrição no Canteiro de Vagas`,
     htmlContent: emailConfirmacao(nome, link),

@@ -233,7 +233,10 @@ def main():
     if not listas:
         print("Ainda não há listas no Brevo (ninguém se inscreveu); nada a enviar.")
         return
-    remetente = {"name": "Canteiro de Vagas", "email": os.environ["BREVO_REMETENTE_EMAIL"]}
+    # remetente do domínio próprio (autenticado no Brevo); um e-mail de outro domínio no secret é ignorado
+    env_rem = os.environ.get("BREVO_REMETENTE_EMAIL", "")
+    remetente = {"name": "Canteiro de Vagas",
+                 "email": env_rem if env_rem.endswith("@canteirodevagas.com.br") else "contato@canteirodevagas.com.br"}
     teto = int(os.environ.get("MAX_ENVIOS", "290"))
 
     enviados = sem_vagas = 0
