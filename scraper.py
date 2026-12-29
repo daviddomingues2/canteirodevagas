@@ -642,14 +642,42 @@ def processar(brutas: list[dict], agora: datetime) -> list[dict]:
 
 
 def deduplicar(base: dict) -> dict:
-    """A mesma vaga pode vir da Gupy e do Jooble, ou repetida no Jooble com ids diferentes.
-    Fica uma por (título, empresa, cidade), preferindo a da Gupy (tem descrição completa)."""
-    escolhidas = {}
-    for v in sorted(base.values(), key=lambda v: (v.get("fonte") == "Jooble", v.get("visto_primeiro_em") or "")):
-        chave = (taxonomia.normalizar(v.get("titulo", "")), taxonomia.normalizar(v.get("empresa", "")),
-                 taxonomia.normalizar(v.get("cidade", "")))
-        escolhidas.setdefault(chave, v)
-    return {v["id"]: v for v in escolhidas.values()}
+    """Remove a mesma vaga repetida (Gupy x Jooble, ou o Jooble com ids diferentes).
+    Duas vagas são a mesma quando têm o mesmo título e:
+      - empresas compatíveis: iguais, uma começa com a outra ("Motiva" x "Motiva Rodovias") ou uma está vazia;
+      - locais compatíveis: mesma cidade, um deles vazio/"home office", ou um é o nome do estado do outro.
+    Vagas iguais em cidades diferentes (ex.: green4T em 5 capitais) continuam separadas.
+    Fica a mais completa: Gupy primeiro (tem descrição), depois a que tem empresa e cidade."""
+    n = taxonomia.normalizar
+    sem_local = {"", "home office", "remoto", "brasil", "brazil"}
+    nome_estado = {n(k): uf for k, uf in ESTADOS_UF.items()}
+
+    def empresa(v):
+        return re.sub(r"[^a-z0-9 ]", "", n(v.get("empresa", ""))).strip()
+
+    def mesma(a, b):
+        ea, eb = empresa(a), empresa(b)
+        ca, cb = n(a.get("cidade", "")).strip(), n(b.get("cidade", "")).strip()
+        if ea and eb:  # as duas têm empresa: precisam bater, e o local não pode contradizer
+            if not (ea == eb or ea.startswith(eb) or eb.startswith(ea)):
+                return False
+            if ca == cb or ca in sem_local or cb in sem_local:
+                return True
+            return nome_estado.get(ca) == (b.get("uf") or "") or nome_estado.get(cb) == (a.get("uf") or "")
+        # uma sem empresa: só junta se a cidade for a mesma E o título for específico (3+ palavras).
+        # "Engenheiro Civil" sem empresa em São Paulo pode ser qualquer uma: na dúvida, mantém as duas.
+        return ca == cb and ca not in sem_local and len(n(a.get("titulo", "")).split()) >= 3
+
+    def qualidade(v):
+        return (v.get("fonte") != "Gupy", not v.get("empresa"), not v.get("cidade"), v.get("visto_primeiro_em") or "")
+
+    por_titulo = {}
+    for v in sorted(base.values(), key=qualidade):
+        t = re.sub(r"[^a-z0-9 ]", "", n(v.get("titulo", ""))).strip()
+        grupo = por_titulo.setdefault(t, [])
+        if not any(mesma(v, w) for w in grupo):
+            grupo.append(v)
+    return {v["id"]: v for g in por_titulo.values() for v in g}
 
 
 def carregar_base() -> dict:
