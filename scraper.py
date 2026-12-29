@@ -66,7 +66,10 @@ TERMOS_GUPY_REMOTO = ["engenheiro", "engenheira", "engenharia", "arquiteto", "ar
 TERMOS_JOOBLE = [
     "engenheiro civil", "engenheiro eletricista", "engenheiro mecânico",
     "engenheiro de obras", "engenheiro de segurança do trabalho",
+    "engenheiro ambiental", "engenheiro de produção", "engenheiro de planejamento",
+    "arquiteto", "arquiteto urbanista",
 ]
+PAGINAS_JOOBLE = 3
 
 MAX_PAGINAS_POR_TERMO = 10        # a Gupy mostra ~12 vagas por página
 IDADE_MAXIMA_DIAS = 45            # descarta vagas antigas (há anúncios de 2022 ainda no ar)
@@ -309,7 +312,7 @@ def coletar_jooble(sessao: requests.Session) -> list[dict]:
         for base in ([endpoint] if endpoint else bases):
             for local in (["Brasil"] if "br." in base else ["Brazil", "Brasil"]):
                 try:
-                    r = sessao.post(base + chave, json={"keywords": termo, "location": local}, timeout=30)
+                    r = sessao.post(base + chave, json={"keywords": termo, "location": local, "page": 1}, timeout=30)
                     if r.status_code >= 400:
                         print(f"  ! Jooble {base.split('/')[2]} '{termo}': HTTP {r.status_code} {r.text[:120]!r}", file=sys.stderr)
                         continue
@@ -325,8 +328,23 @@ def coletar_jooble(sessao: requests.Session) -> list[dict]:
                 print("  Jooble: chave recusada em todos os endereços, pulando.")
                 return []
             continue
+        for pag in range(2, PAGINAS_JOOBLE + 1):
+            if len(jobs) < 20 * (pag - 1):
+                break
+            try:
+                time.sleep(PAUSA_ENTRE_REQUISICOES)
+                r = sessao.post(endpoint + chave, json={"keywords": termo, "location": "Brasil" if "br." in endpoint else "Brazil", "page": pag}, timeout=30)
+                r.raise_for_status()
+                mais = r.json().get("jobs", [])
+            except (requests.RequestException, ValueError):
+                break
+            if not mais:
+                break
+            jobs += mais
         for j in jobs:
             loc = j.get("location", "") or ""
+            if loc.strip().lower() in ("brasil", "brazil"):
+                loc = ""
             uf = loc[-2:] if loc[-2:] in UFS else ""
             todas.append({
                 "id": f"jooble-{j.get('id')}",
@@ -589,6 +607,8 @@ def uf_de(estado: str) -> str:
 
 def arrumar_campos(v: dict) -> dict:
     """Traduz códigos do portal (on-site, vacancy_type_effective...) e o estado por extenso para a UF."""
+    if (v.get("cidade") or "").strip().lower() in ("brasil", "brazil"):
+        v["cidade"] = ""
     for campo in ("modelo", "contrato"):
         bruto = v.get(campo) or ""
         v[campo] = TRADUCAO.get(bruto, TRADUCAO.get(bruto.lower(), bruto))
