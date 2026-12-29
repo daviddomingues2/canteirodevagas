@@ -1,0 +1,37 @@
+---
+import Base from "../../layouts/Base.astro";
+import Alerta from "../../components/Alerta.astro";
+import CartaoPost from "../../components/CartaoPost.astro";
+import { SITE } from "../../config";
+import { POSTS, CATEGORIAS, slugCategoria } from "../../lib/blog";
+const [destaque, ...resto] = POSTS;
+const usadas = CATEGORIAS.filter((c) => POSTS.some((p) => p.categoria === c));
+---
+<Base titulo={`Blog do ${SITE.nome}: carreira, normas e gestão de obras`}
+      descricao="Artigos práticos para engenheiros e arquitetos: salário e piso, CREA e CAU, normas regulamentadoras, orçamento, planejamento e gestão de obras.">
+  <section class="secao">
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em"><a href="/">Início</a> › Blog</nav>
+      <h1 class="h">Blog do {SITE.nome}</h1>
+      <p class="sub">Carreira, normas e gestão de obras para engenheiros e arquitetos. Escrito por quem trabalha na área.</p>
+      <ul class="cats">
+        <li><a class="ativo" href="/blog/">Todos</a></li>
+        {usadas.map((c) => <li><a href={`/blog/categoria/${slugCategoria(c)}/`}>{c}</a></li>)}
+      </ul>
+      {destaque && <div class="destaque"><CartaoPost p={destaque} destaque /></div>}
+      <div class="grade">{resto.map((p) => <CartaoPost p={p} />)}</div>
+    </div>
+  </section>
+  <section class="secao cinza"><div class="wrap"><Alerta /></div></section>
+</Base>
+<style>
+  .trilha { font-size: .85rem; color: var(--suave); margin-bottom: 14px; }
+  .trilha a { color: var(--suave); }
+  .h { font-size: clamp(1.9rem, 5vw, 2.6rem); margin: 0 0 8px; }
+  .sub { color: var(--suave); margin: 0 0 20px; max-width: 640px; }
+  .cats { list-style: none; padding: 0; margin: 0 0 28px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .cats a { display: inline-block; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--linha); text-decoration: none; font-weight: 600; font-size: .88rem; color: var(--texto); }
+  .cats a.ativo, .cats a:hover { border-color: var(--marca); color: var(--marca); }
+  .destaque { margin-bottom: 20px; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px; }
+</style>

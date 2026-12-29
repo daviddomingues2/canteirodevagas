@@ -1,0 +1,3 @@
+/guias /blog/ 301
+/guias/ /blog/ 301
+/guias/* /blog/:splat 301

@@ -5,7 +5,7 @@ import Alerta from "../../components/Alerta.astro";
 import { SITE } from "../../config";
 import { vagas, type Vaga, dataLonga, iniciais, rotuloVaga } from "../../lib/vagas";
 import { CONTEUDO, trecho } from "../../lib/conteudo";
-import { GUIAS } from "../../lib/guias";
+import { POSTS as GUIAS } from "../../lib/blog";
 
 export function getStaticPaths() {
   return vagas.map((v) => ({ params: { slug: v.slug }, props: { v } }));
@@ -94,7 +94,7 @@ const temDescricao = true;
             <p class="nota">Lista feita pelo {SITE.nome} a partir das vagas da área. Confira os requisitos desta vaga no anúncio original.</p>
           </section>
         )}
-        {guia && <p class="guia-link">Leia também: <a href={`/guias/${guia.slug}/`}>{guia.titulo}</a></p>}
+        {guia && <p class="guia-link">Leia também: <a href={`/blog/${guia.slug}/`}>{guia.titulo}</a></p>}
       </div>
 
       <div class="candidatar" id="candidatar">

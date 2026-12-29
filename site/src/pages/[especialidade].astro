@@ -5,7 +5,7 @@ import Alerta from "../components/Alerta.astro";
 import { SITE, ESPECIALIDADES, rotulo, type Especialidade } from "../config";
 import { vagas } from "../lib/vagas";
 import { CONTEUDO } from "../lib/conteudo";
-import { GUIAS } from "../lib/guias";
+import { POSTS as GUIAS } from "../lib/blog";
 
 export function getStaticPaths() {
   return ESPECIALIDADES.map((e) => ({ params: { especialidade: e.slug }, props: { e } }));
@@ -56,7 +56,7 @@ const pct = (n: number) => Math.round((100 * n) / Math.max(lista.length, 1));
         <ul>{c.requisitos.map((x) => <li>{x}</li>)}</ul>
         {guias.length > 0 && (<>
           <h2>Guias para você</h2>
-          <ul>{guias.map((g) => <li><a href={`/guias/${g!.slug}/`}>{g!.titulo}</a></li>)}</ul>
+          <ul>{guias.map((g) => <li><a href={`/blog/${g!.slug}/`}>{g!.titulo}</a></li>)}</ul>
         </>)}
       </div>
     </section>

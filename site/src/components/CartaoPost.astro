@@ -1,0 +1,37 @@
+---
+import { type Post, slugCategoria } from "../lib/blog";
+import { dataLonga } from "../lib/vagas";
+interface Props { p: Post; destaque?: boolean }
+const { p, destaque = false } = Astro.props;
+const cores: Record<string, string> = {
+  "carreira": "#811841", "salario-e-mercado": "#E2187C", "normas-e-seguranca": "#1E293B",
+  "gestao-de-obras": "#9A3412", "projetos-e-bim": "#0F766E",
+};
+const cor = cores[slugCategoria(p.categoria)] ?? "#811841";
+---
+<article class:list={["cartao", { destaque }]}>
+  <a href={`/blog/${p.slug}/`} class="capa" style={`--cor:${cor}`} aria-hidden="true" tabindex="-1">
+    <span>{p.categoria}</span>
+  </a>
+  <div class="corpo">
+    <a class="cat" href={`/blog/categoria/${slugCategoria(p.categoria)}/`}>{p.categoria}</a>
+    <h3><a href={`/blog/${p.slug}/`}>{p.titulo}</a></h3>
+    <p class="desc">{p.descricao}</p>
+    <p class="meta"><time datetime={p.publicar}>{dataLonga(p.publicar)}</time> · {p.minutos} min de leitura</p>
+  </div>
+</article>
+<style>
+  .cartao { display: flex; flex-direction: column; border: 1px solid var(--linha); border-radius: 16px; overflow: hidden; background: #fff; height: 100%; }
+  .capa { display: flex; align-items: flex-end; aspect-ratio: 16 / 7; padding: 14px 16px; text-decoration: none;
+    background: linear-gradient(135deg, var(--cor), color-mix(in srgb, var(--cor) 55%, #000)); color: #fff; }
+  .capa span { font-family: Outfit, sans-serif; font-weight: 700; font-size: .85rem; letter-spacing: .04em; text-transform: uppercase; opacity: .9; }
+  .corpo { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+  .cat { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; text-decoration: none; color: var(--marca); }
+  h3 { font-size: 1.08rem; line-height: 1.35; margin: 6px 0 8px; }
+  h3 a { color: var(--tinta); text-decoration: none; }
+  h3 a:hover { color: var(--marca); }
+  .desc { color: var(--suave); font-size: .92rem; margin: 0 0 12px; flex: 1; }
+  .meta { font-size: .8rem; color: var(--suave); margin: 0; }
+  .destaque .capa { aspect-ratio: 16 / 6; }
+  .destaque h3 { font-size: clamp(1.25rem, 3vw, 1.6rem); }
+</style>

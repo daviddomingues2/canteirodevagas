@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /instagram-hoje/
+Disallow: /api/
+
+Sitemap: https://canteirodevagas.com.br/sitemap.xml
