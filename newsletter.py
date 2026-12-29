@@ -199,16 +199,36 @@ def inscritos(cab: dict, listas: dict) -> dict:
     return pessoas
 
 
+REGISTRO = RAIZ / "data" / "envios.json"
+
+
+def registrar_envio(agora):
+    reg = json.loads(REGISTRO.read_text(encoding="utf-8")) if REGISTRO.exists() else {}
+    reg["newsletter_ultimo_envio"] = agora.isoformat(timespec="minutes")
+    REGISTRO.write_text(json.dumps(reg, indent=1), encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--previa", action="store_true", help="gera o HTML de exemplo sem enviar")
     ap.add_argument("--horas", type=int, default=24)
+    ap.add_argument("--forcar", action="store_true", help="envia mesmo que o resumo de hoje já tenha saído")
     args = ap.parse_args()
 
     base = json.loads((RAIZ / "data" / "vagas.json").read_text(encoding="utf-8"))["vagas"]
     agora = datetime.now(timezone(timedelta(hours=-3)))
     hoje = agora.date().isoformat()
+    # Trava contra envio em dobro: o resumo sai no máximo 1 vez por dia, mesmo que o
+    # agendamento dispare mais de uma vez (Cloudflare + reserva do GitHub).
+    reg = json.loads(REGISTRO.read_text(encoding="utf-8")) if REGISTRO.exists() else {}
+    ultimo = reg.get("newsletter_ultimo_envio", "")
+    if ultimo[:10] == hoje and not args.forcar and not args.previa:
+        print(f"O resumo de hoje já foi enviado ({ultimo}); nada a fazer.")
+        return
+    # vagas novas desde o último envio (sem perder nem repetir vaga), limitado a 48h
     corte = (agora - timedelta(hours=args.horas)).isoformat(timespec="minutes")
+    if ultimo and not args.previa:
+        corte = max(ultimo, (agora - timedelta(hours=48)).isoformat(timespec="minutes"))
     novas = sorted([v for v in base if (v.get("visto_primeiro_em") or "") >= corte],
                    key=lambda v: v.get("publicada_em") or "", reverse=True)
     arq_proj = RAIZ / "data" / "projetos.json"
@@ -239,7 +259,7 @@ def main():
                  "email": env_rem if env_rem.endswith("@canteirodevagas.com.br") else "contato@canteirodevagas.com.br"}
     teto = int(os.environ.get("MAX_ENVIOS", "290"))
 
-    enviados = sem_vagas = 0
+    enviados = sem_vagas = falhas = 0
     for email, p in inscritos(cab, listas).items():
         if enviados >= teto:
             print(f"  Teto diário de {teto} e-mails atingido; o restante fica para amanhã.")
@@ -264,9 +284,14 @@ def main():
             r.raise_for_status()
             enviados += 1
         except requests.RequestException as e:
+            falhas += 1
             print(f"  ! falha ao enviar para um inscrito: {e}", file=sys.stderr)
         time.sleep(0.2)
-    print(f"Enviados: {enviados} | inscritos sem vaga nova hoje: {sem_vagas}")
+    print(f"Enviados: {enviados} | inscritos sem vaga nova hoje: {sem_vagas} | falhas: {falhas}")
+    if enviados or sem_vagas:
+        registrar_envio(agora)
+    if falhas and not enviados:
+        sys.exit("Nenhum e-mail saiu: todas as tentativas falharam (veja os erros acima).")
 
 
 if __name__ == "__main__":
