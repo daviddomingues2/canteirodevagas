@@ -298,15 +298,32 @@ def coletar_jooble(sessao: requests.Session) -> list[dict]:
     if not chave:
         print("  (Jooble ignorado: defina JOOBLE_KEY)")
         return []
-    endpoint = os.environ.get("JOOBLE_ENDPOINT", "https://br.jooble.org/api/") + chave
+    # A chave pode ter sido emitida no jooble.org (internacional) ou no br.jooble.org:
+    # testamos os dois e ficamos com o que aceitar.
+    bases = [os.environ["JOOBLE_ENDPOINT"]] if os.environ.get("JOOBLE_ENDPOINT") else [
+        "https://br.jooble.org/api/", "https://jooble.org/api/"]
     todas = []
+    endpoint = None
     for termo in TERMOS_JOOBLE:
-        try:
-            r = sessao.post(endpoint, json={"keywords": termo, "location": "Brasil"}, timeout=30)
-            r.raise_for_status()
-            jobs = r.json().get("jobs", [])
-        except (requests.RequestException, ValueError) as e:
-            print(f"  ! Jooble '{termo}': {e}", file=sys.stderr)
+        jobs = None
+        for base in ([endpoint] if endpoint else bases):
+            for local in (["Brasil"] if "br." in base else ["Brazil", "Brasil"]):
+                try:
+                    r = sessao.post(base + chave, json={"keywords": termo, "location": local}, timeout=30)
+                    if r.status_code >= 400:
+                        print(f"  ! Jooble {base.split('/')[2]} '{termo}': HTTP {r.status_code} {r.text[:120]!r}", file=sys.stderr)
+                        continue
+                    jobs = r.json().get("jobs", [])
+                    endpoint = base
+                    break
+                except (requests.RequestException, ValueError) as e:
+                    print(f"  ! Jooble '{termo}': {e}", file=sys.stderr)
+            if jobs is not None:
+                break
+        if jobs is None:
+            if not endpoint:
+                print("  Jooble: chave recusada em todos os endereços, pulando.")
+                return []
             continue
         for j in jobs:
             loc = j.get("location", "") or ""
