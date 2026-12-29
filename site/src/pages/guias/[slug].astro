@@ -1,0 +1,59 @@
+---
+import Base from "../../layouts/Base.astro";
+import VagaItem from "../../components/VagaItem.astro";
+import Alerta from "../../components/Alerta.astro";
+import { SITE, ESPECIALIDADES, rotulo } from "../../config";
+import { GUIAS, type Guia } from "../../lib/guias";
+import { vagas, dataLonga } from "../../lib/vagas";
+
+export function getStaticPaths() {
+  return GUIAS.map((g) => ({ params: { slug: g.slug }, props: { g } }));
+}
+const { g } = Astro.props as { g: Guia };
+const recentes = (g.esp ? vagas.filter((v) => v.especialidade_slug === g.esp) : vagas)
+  .slice().sort((a, b) => (b.publicada_em ?? "").localeCompare(a.publicada_em ?? "")).slice(0, 5);
+const esp = g.esp ? ESPECIALIDADES.find((e) => e.slug === g.esp) : undefined;
+const outros = GUIAS.filter((x) => x.slug !== g.slug).slice(0, 4);
+const ld = { "@context": "https://schema.org", "@type": "Article", headline: g.titulo, description: g.descricao,
+  dateModified: g.atualizado, author: { "@type": "Organization", name: SITE.nome }, publisher: { "@type": "Organization", name: SITE.nome } };
+---
+<Base titulo={`${g.titulo} — ${SITE.nome}`} descricao={g.descricao}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <article class="secao">
+    <div class="wrap estreito">
+      <a class="voltar" href="/guias/">← Guias</a>
+      <h1>{g.titulo}</h1>
+      <p class="meta">Atualizado em {dataLonga(g.atualizado)} · Equipe {SITE.nome}</p>
+      <div class="texto" set:html={g.html} />
+
+      {recentes.length > 0 && (
+        <section class="vagas">
+          <h2>{esp ? `Vagas recentes de ${rotulo(esp)}` : "Vagas publicadas recentemente"}</h2>
+          <ul>{recentes.map((v) => <VagaItem v={v} />)}</ul>
+          <a href={esp ? `/${esp.slug}/` : "/vagas/"}>Ver todas →</a>
+        </section>
+      )}
+
+      <section class="outros">
+        <h2>Outros guias</h2>
+        <ul>{outros.map((o) => <li><a href={`/guias/${o.slug}/`}>{o.titulo}</a></li>)}</ul>
+      </section>
+    </div>
+  </article>
+  <section class="secao cinza"><div class="wrap"><Alerta /></div></section>
+</Base>
+<style>
+  .voltar { display: inline-block; font-weight: 600; font-size: .9rem; text-decoration: none; margin-bottom: 20px; }
+  h1 { font-size: clamp(1.6rem, 5vw, 2.2rem); margin: 0 0 8px; }
+  .meta { color: var(--suave); font-size: .85rem; margin: 0 0 24px; }
+  .texto { font-size: 1.02rem; line-height: 1.75; }
+  .texto :global(h2) { font-size: 1.3rem; margin: 32px 0 10px; }
+  .texto :global(ul), .texto :global(ol) { padding-left: 1.3em; }
+  .texto :global(li) { margin: 6px 0; }
+  .texto :global(.fonte) { margin-top: 28px; padding: 14px 16px; border-radius: 12px; background: var(--fundo); color: var(--suave); font-size: .88rem; }
+  .vagas, .outros { margin-top: 44px; }
+  .vagas h2, .outros h2 { font-size: 1.2rem; margin: 0 0 6px; }
+  .vagas ul { list-style: none; padding: 0; margin: 0 0 10px; }
+  .outros ul { padding-left: 1.2em; }
+  .outros li { margin: 8px 0; }
+</style>

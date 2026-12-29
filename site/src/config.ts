@@ -4,7 +4,7 @@ export const SITE = {
   slogan: "Vagas de engenharia e arquitetura, atualizadas a cada 3 horas",
   email: "contato@canteirodevagas.com.br",
   // ID do AdSense (ca-pub-XXXXXXXXXXXXXXXX). Vazio = mostra só o espaço reservado.
-  adsenseClient: "",
+  adsenseClient: "ca-pub-9979403473119590",
   // Preço da vaga em destaque (página Anuncie)
   precoDestaque: "R$ 149",
   // Chave pública do Cloudflare Turnstile (verificação anti-robô do cadastro). Vazio = sem verificação.

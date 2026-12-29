@@ -4,6 +4,8 @@ import VagaItem from "../../components/VagaItem.astro";
 import Alerta from "../../components/Alerta.astro";
 import { SITE } from "../../config";
 import { vagas, type Vaga, dataLonga, iniciais, rotuloVaga } from "../../lib/vagas";
+import { CONTEUDO, trecho } from "../../lib/conteudo";
+import { GUIAS } from "../../lib/guias";
 
 export function getStaticPaths() {
   return vagas.map((v) => ({ params: { slug: v.slug }, props: { v } }));
@@ -15,7 +17,21 @@ const local = [v.cidade, v.uf].filter(Boolean).join(", ");
 const descricaoMeta = `${v.empresa} contrata ${v.titulo}${local ? ` em ${local}` : ""}. Veja requisitos, benefícios e como se candidatar.`;
 
 const tipo: Record<string, string> = { CLT: "FULL_TIME", PJ: "CONTRACTOR", "Autônomo": "CONTRACTOR", "Temporário": "TEMPORARY", "Estágio": "INTERN" };
-const textoDescricao = (v.secoes ?? []).map((s) => `<h3>${s.titulo}</h3>${s.html}`).join("") || `<p>${v.titulo} — ${v.empresa}</p>`;
+const empresaTxt = v.empresa && !/^confidencial$/i.test(v.empresa) ? v.empresa : "Uma empresa (nome não divulgado)";
+const modeloTxt = v.modelo === "Remoto" ? "em regime remoto" : v.modelo === "Híbrido" ? `em modelo híbrido${local ? `, com base em ${local}` : ""}` : local ? `em ${local}` : "";
+const sobre = [
+  `${empresaTxt} está contratando para o cargo de ${v.titulo}${modeloTxt ? ` ${modeloTxt}` : ""}${v.contrato ? `, com contratação ${v.contrato}` : ""}.`,
+  `A vaga é da área de ${rotuloVaga(v)}${v.funcao_slug !== "outras" ? `, na função de ${v.funcao.toLowerCase()}` : ""}.`,
+  v.publicada_em ? `Ela foi publicada em ${dataLonga(v.publicada_em)}${v.prazo ? ` e recebe inscrições até ${dataLonga(v.prazo)}` : ""}.` : "",
+  v.pcd ? "A vaga também é aberta a pessoas com deficiência." : "",
+].filter(Boolean).join(" ");
+// prefere as atribuições do cargo; a "Descrição da vaga" costuma abrir com a apresentação da empresa
+const secaoPrincipal = (v.secoes ?? []).find((s) => /responsabilidade|atribui/i.test(s.titulo)) ?? v.secoes?.[0];
+const brutoAnuncio = secaoPrincipal?.html || v.resumo || "";
+const trechoAnuncio = brutoAnuncio ? trecho(brutoAnuncio, 320) : "";
+const c = CONTEUDO[v.especialidade_slug];
+const guia = c?.guias.map((s) => GUIAS.find((g) => g.slug === s)).find(Boolean);
+const textoDescricao = `<p>${sobre}</p>${trechoAnuncio ? `<p>${trechoAnuncio}</p>` : ""}`;
 const ld = {
   "@context": "https://schema.org/",
   "@type": "JobPosting",
@@ -30,7 +46,7 @@ const ld = {
     : { jobLocation: { "@type": "Place", address: { "@type": "PostalAddress", addressLocality: v.cidade, addressRegion: v.uf, addressCountry: "BR" } } }),
   directApply: false,
 };
-const temDescricao = (v.secoes?.length ?? 0) > 0;
+const temDescricao = true;
 ---
 <Base titulo={`${v.titulo} — ${v.empresa} | ${SITE.nome}`} descricao={descricaoMeta}>
   {temDescricao && <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />}
@@ -59,35 +75,32 @@ const temDescricao = (v.secoes?.length ?? 0) > 0;
         {v.pcd && <li><span>PcD</span>Vaga também para PcD</li>}
       </ul>
 
-      <div class="ad" aria-hidden="true">Publicidade</div>
-
-      {temDescricao ? (
-        <div class="descricao">
-          {v.secoes!.map((s) => (
-            <section>
-              <h2>{s.titulo}</h2>
-              <div class="html" set:html={s.html} />
-            </section>
-          ))}
-        </div>
-      ) : v.resumo ? (
-        <div class="descricao">
+      <div class="descricao">
+        <section>
+          <h2>Sobre esta vaga</h2>
+          <p>{sobre}</p>
+        </section>
+        {trechoAnuncio && (
           <section>
-            <h2>Resumo da vaga</h2>
-            <p>{v.resumo}{v.resumo.length >= 590 ? "…" : ""}</p>
+            <h2>{secaoPrincipal && /responsabilidade|atribui/i.test(secaoPrincipal.titulo) ? "Principais atribuições (trecho do anúncio)" : "Trecho do anúncio"}</h2>
+            <blockquote>{trechoAnuncio}</blockquote>
+            <p class="nota">A descrição completa, com requisitos, benefícios e etapas do processo, está na página de inscrição da empresa.</p>
           </section>
-          <p class="aviso">Este é um resumo. A descrição completa, requisitos e benefícios estão na página de inscrição.</p>
-        </div>
-      ) : (
-        <p class="aviso">A descrição completa desta vaga entra na próxima atualização do site. Enquanto isso, veja os detalhes na página de inscrição.</p>
-      )}
+        )}
+        {c && (
+          <section>
+            <h2>O que vagas de {rotuloVaga(v)} costumam pedir</h2>
+            <ul>{c.requisitos.slice(0, 4).map((r) => <li>{r}</li>)}</ul>
+            <p class="nota">Lista feita pelo {SITE.nome} a partir das vagas da área. Confira os requisitos desta vaga no anúncio original.</p>
+          </section>
+        )}
+        {guia && <p class="guia-link">Leia também: <a href={`/guias/${guia.slug}/`}>{guia.titulo}</a></p>}
+      </div>
 
       <div class="candidatar" id="candidatar">
         <a class="btn grande" href={v.url} target="_blank" rel="nofollow noopener">Candidatar-se a esta vaga</a>
         <p>A inscrição é feita {v.empresa ? `no site da ${v.empresa}` : "no site do anunciante"}{v.fonte === "Gupy" ? ", pela Gupy" : v.fonte === "Jooble" ? ", via Jooble" : ""}. O {SITE.nome} não recebe currículos.</p>
       </div>
-
-      <div class="ad" aria-hidden="true">Publicidade</div>
 
       {parecidas.length > 0 && (
         <section class="parecidas">
@@ -120,6 +133,11 @@ const temDescricao = (v.secoes?.length ?? 0) > 0;
   .html :global(li) { margin: 4px 0; }
   .html :global(h3), .html :global(h4) { font-size: 1rem; font-weight: 600; color: var(--texto); letter-spacing: 0; line-height: 1.6; margin: 8px 0; }
   .html :global(p) { margin: 8px 0; }
+  .descricao ul { padding-left: 1.2em; }
+  .descricao li { margin: 6px 0; }
+  blockquote { margin: 0; padding: 12px 16px; border-left: 3px solid var(--marca-borda); background: var(--fundo); border-radius: 0 10px 10px 0; color: var(--texto); }
+  .nota { font-size: .85rem; color: var(--suave); margin: 8px 0 0; }
+  .guia-link { margin-top: 28px; font-weight: 600; }
   .aviso { margin-top: 28px; padding: 16px; border-radius: 12px; background: var(--fundo); color: var(--suave); }
   .candidatar { margin-top: 36px; padding: 28px 20px; border-radius: 16px; background: var(--marca-claro); border: 1px solid var(--marca-borda); text-align: center; }
   .btn.grande { min-height: 54px; font-size: 1.05rem; width: min(100%, 380px); }

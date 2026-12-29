@@ -4,6 +4,8 @@ import ListaVagas from "../components/ListaVagas.astro";
 import Alerta from "../components/Alerta.astro";
 import { SITE, ESPECIALIDADES, rotulo, type Especialidade } from "../config";
 import { vagas } from "../lib/vagas";
+import { CONTEUDO } from "../lib/conteudo";
+import { GUIAS } from "../lib/guias";
 
 export function getStaticPaths() {
   return ESPECIALIDADES.map((e) => ({ params: { especialidade: e.slug }, props: { e } }));
@@ -12,6 +14,17 @@ const { e } = Astro.props as { e: Especialidade };
 const lista = vagas.filter((v) => v.especialidade_slug === e.slug);
 const nome = rotulo(e);
 const remotas = lista.filter((v) => v.modelo === "Remoto").length;
+const hibridas = lista.filter((v) => v.modelo === "Híbrido").length;
+const c = CONTEUDO[e.slug];
+const guias = (c?.guias ?? []).map((s) => GUIAS.find((g) => g.slug === s)).filter(Boolean);
+const contar = (chave: (v: (typeof lista)[number]) => string) => {
+  const m = new Map<string, number>();
+  for (const v of lista) { const k = chave(v); if (k) m.set(k, (m.get(k) ?? 0) + 1); }
+  return [...m.entries()].sort((a, b) => b[1] - a[1]);
+};
+const topUF = contar((v) => v.uf).slice(0, 3);
+const topFuncao = contar((v) => (v.funcao_slug !== "outras" ? v.funcao : "")).slice(0, 3);
+const pct = (n: number) => Math.round((100 * n) / Math.max(lista.length, 1));
 ---
 <Base titulo={`Vagas de ${nome} — ${SITE.nome}`}
       descricao={`${lista.length} vagas abertas de ${nome} no Brasil, presenciais e remotas, atualizadas a cada 3 horas.`}>
@@ -19,15 +32,45 @@ const remotas = lista.filter((v) => v.modelo === "Remoto").length;
     <div class="wrap estreito">
       <h1 class="h">Vagas de {nome}</h1>
       <p class="atual">{lista.length} vagas abertas agora{remotas > 0 && `, ${remotas} remotas`}</p>
+      {c && <div class="intro">{c.intro.map((p) => <p>{p}</p>)}</div>}
+      {lista.length >= 5 && (
+        <p class="panorama">
+          <strong>Panorama de hoje:</strong> {topUF.length > 0 && <>os estados com mais vagas são {topUF.map(([uf, n]) => `${uf} (${n})`).join(", ")}; </>}
+          {pct(remotas + hibridas) > 0 && <>{pct(remotas + hibridas)}% das vagas são remotas ou híbridas; </>}
+          {topFuncao.length > 0 && <>as funções mais pedidas são {topFuncao.map(([f]) => f.toLowerCase()).join(", ")}.</>}
+        </p>
+      )}
       {lista.length > 0
         ? <ListaVagas vagas={lista} fixar={{ campo: "esp", valor: e.slug }} />
         : <p class="vazio">Nenhuma vaga aberta nesta especialidade agora. Cadastre-se para ser avisado assim que surgir uma.</p>}
     </div>
   </section>
+  {c && (
+    <section class="secao">
+      <div class="wrap estreito guia">
+        <h2>O que faz quem trabalha com {nome}</h2>
+        <ul>{c.oQueFaz.map((x) => <li>{x}</li>)}</ul>
+        <h2>Quem mais contrata</h2>
+        <p>{c.ondeContrata}</p>
+        <h2>O que as vagas costumam pedir</h2>
+        <ul>{c.requisitos.map((x) => <li>{x}</li>)}</ul>
+        {guias.length > 0 && (<>
+          <h2>Guias para você</h2>
+          <ul>{guias.map((g) => <li><a href={`/guias/${g!.slug}/`}>{g!.titulo}</a></li>)}</ul>
+        </>)}
+      </div>
+    </section>
+  )}
   <section class="secao cinza"><div class="wrap"><Alerta /></div></section>
 </Base>
 <style>
   .h { font-size: clamp(1.8rem, 5vw, 2.4rem); margin: 0 0 4px; }
   .atual { color: var(--suave); margin: 0 0 20px; font-size: .9rem; }
+  .intro p { margin: 0 0 12px; font-size: 1.02rem; }
+  .panorama { margin: 0 0 24px; padding: 14px 16px; border-radius: 12px; background: var(--marca-claro); border: 1px solid var(--marca-borda); font-size: .95rem; }
+  .guia h2 { font-size: 1.25rem; margin: 28px 0 8px; }
+  .guia h2:first-child { margin-top: 0; }
+  .guia ul { padding-left: 1.2em; }
+  .guia li { margin: 6px 0; }
   .vazio { padding: 24px; border-radius: 12px; background: var(--fundo); color: var(--suave); }
 </style>
