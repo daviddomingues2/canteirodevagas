@@ -23,6 +23,7 @@ export type Vaga = {
   salario?: string;
   logo?: string;
   secoes?: Secao[];
+  resumo?: string;
 };
 
 export const rotuloVaga = (v: Vaga) =>

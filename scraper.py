@@ -20,6 +20,7 @@ Uso:
 import base64
 import hashlib
 import csv
+import html
 import json
 import os
 import re
@@ -357,6 +358,7 @@ def coletar_jooble(sessao: requests.Session) -> list[dict]:
                 "url": j.get("link", ""),
                 "salario": j.get("salary", ""),
                 "fonte": "Jooble",
+                "resumo": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(j.get("snippet") or ""))).strip()[:600],
             })
         print(f"  Jooble '{termo}': {len(jobs)} vagas | ex: " + " ; ".join(
             f"{j.get('title','')[:40]} @ {j.get('location','')[:25]}" for j in jobs[:3]))
@@ -639,6 +641,17 @@ def processar(brutas: list[dict], agora: datetime) -> list[dict]:
     return list(limpas.values())
 
 
+def deduplicar(base: dict) -> dict:
+    """A mesma vaga pode vir da Gupy e do Jooble, ou repetida no Jooble com ids diferentes.
+    Fica uma por (título, empresa, cidade), preferindo a da Gupy (tem descrição completa)."""
+    escolhidas = {}
+    for v in sorted(base.values(), key=lambda v: (v.get("fonte") == "Jooble", v.get("visto_primeiro_em") or "")):
+        chave = (taxonomia.normalizar(v.get("titulo", "")), taxonomia.normalizar(v.get("empresa", "")),
+                 taxonomia.normalizar(v.get("cidade", "")))
+        escolhidas.setdefault(chave, v)
+    return {v["id"]: v for v in escolhidas.values()}
+
+
 def carregar_base() -> dict:
     if BASE_JSON.exists():
         base = {}
@@ -707,6 +720,7 @@ def main():
         manter = sorted(base.values(), key=lambda v: v.get("publicada_em") or "", reverse=True)[:MAX_VAGAS_NA_BASE]
         base = {v["id"]: v for v in manter}
 
+    base = deduplicar(base)
     salvar(base, novas, agora)
 
     por_esp = {}

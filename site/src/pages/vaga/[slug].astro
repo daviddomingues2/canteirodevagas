@@ -70,13 +70,21 @@ const temDescricao = (v.secoes?.length ?? 0) > 0;
             </section>
           ))}
         </div>
+      ) : v.resumo ? (
+        <div class="descricao">
+          <section>
+            <h2>Resumo da vaga</h2>
+            <p>{v.resumo}{v.resumo.length >= 590 ? "…" : ""}</p>
+          </section>
+          <p class="aviso">Este é um resumo. A descrição completa, requisitos e benefícios estão na página de inscrição.</p>
+        </div>
       ) : (
         <p class="aviso">A descrição completa desta vaga entra na próxima atualização do site. Enquanto isso, veja os detalhes na página de inscrição.</p>
       )}
 
       <div class="candidatar" id="candidatar">
         <a class="btn grande" href={v.url} target="_blank" rel="nofollow noopener">Candidatar-se a esta vaga</a>
-        <p>A inscrição é feita no site da {v.empresa}{v.fonte === "Gupy" ? ", pela Gupy" : ""}. O {SITE.nome} não recebe currículos.</p>
+        <p>A inscrição é feita {v.empresa ? `no site da ${v.empresa}` : "no site do anunciante"}{v.fonte === "Gupy" ? ", pela Gupy" : v.fonte === "Jooble" ? ", via Jooble" : ""}. O {SITE.nome} não recebe currículos.</p>
       </div>
 
       <div class="ad" aria-hidden="true">Publicidade</div>

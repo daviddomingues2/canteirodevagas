@@ -103,7 +103,8 @@ CATEGORIAS_PROJETO = [
 # Precisa ter pelo menos uma destas raízes para ser do nicho
 RAIZES = ["engenh", "arquitet", "urbanis", "paisagis", "orcamentist", "coordenador de obra", "gerente de obra"]
 EXCLUIR = ["estagio", "estagiari", "mediador pedagogico", "engenheiro de sistema ", "engenheira de sistema ", "tecnico de engenharia", "tecnico a de engenharia", "tecnico a engenharia", "tecnico engenharia", "jovem aprendiz", "trainee de vendas", "tecnico em", "auxiliar", "vendedor",
-           "assistente administrativo"]
+           "assistente administrativo", "pedagogic", "professor", "docente", "agronom", ".net", "arquiteto de api",
+           "arquiteta de api", "arquiteto a de api", "arquiteto de negocio", "arquiteta de negocio", "arquiteto a de negocio"]
 # Vagas de TI que usam "engenheiro"/"arquiteto" no título (palavras inteiras)
 TI = ["software", "dados", "data", "cloud", "devops", "devsecops", "sre", "sistemas", "visao computacional", "solucoes", "solucao", "ti",
       "tecnologia da informacao", "integracao", "integracoes", "ciberseguranca", "seguranca da informacao",
@@ -111,7 +112,7 @@ TI = ["software", "dados", "data", "cloud", "devops", "devsecops", "sre", "siste
       "back end", "fullstack", "full stack", "mobile", "android", "ios", "qa", "testes", "kafka", "java", "python",
       "golang", "salesforce", "sap", "observabilidade", "aplicacoes", "plataformas digitais", "infraestrutura de ti",
       "redes de computadores", "analytics", "bi", "banco de dados", "prompt", "arquitetura corporativa", "pre vendas",
-      "cientista", "computacao", "telecomunicacoes de ti", "ux", "ui", "produto digital"]
+      "cientista", "computacao", "telecomunicacoes de ti", "ux", "ui", "produto digital", "api", "apis", "net", "azure", "aws", "microservicos", "rpa"]
 _TI_RE = re.compile(r"\b(" + "|".join(re.escape(p) for p in TI) + r")\b")
 
 
