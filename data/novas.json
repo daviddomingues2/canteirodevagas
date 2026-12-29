@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-29T15:07-03:00",
- "total": 500,
+ "atualizado_em": "2026-12-29T18:07-03:00",
+ "total": 505,
  "novas": [
   {
    "titulo": "Engenheiro / Custos - Obras de infraestrutura ",
@@ -22,8 +22,8 @@
    "funcao_slug": "orcamento",
    "funcao": "Orçamento e custos",
    "slug": "engenheiro-custos-obras-de-infraestrutura-grupo-htb-12912245",
-   "visto_primeiro_em": "2026-12-29T15:07-03:00",
-   "visto_ultimo_em": "2026-12-29T15:07-03:00",
+   "visto_primeiro_em": "2026-12-29T18:07-03:00",
+   "visto_ultimo_em": "2026-12-29T18:07-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -39,6 +39,43 @@
     }
    ],
    "prazo": "2027-01-04"
+  },
+  {
+   "titulo": "ENGENHEIRO DE PLANEJAMENTO",
+   "empresa": "Confidencial",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "estado": "São Paulo",
+   "modelo": "Presencial",
+   "contrato": "CLT",
+   "pcd": true,
+   "logo": "https://career-page-prod.gupy.io/default-creation-images/confidencial_logo.png",
+   "publicada_em": "2026-12-29",
+   "url": "https://confidencial-saneamento.gupy.io/job/eyJqb2JJZCI6MTMwODQzOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "id": "gupy-13084393",
+   "area": "engenharia",
+   "especialidade_slug": "outras",
+   "especialidade": "Outras engenharias",
+   "funcao_slug": "planejamento",
+   "funcao": "Planejamento e controle",
+   "slug": "engenheiro-de-planejamento-confidencial-13084393",
+   "visto_primeiro_em": "2026-12-29T18:07-03:00",
+   "visto_ultimo_em": "2026-12-29T18:07-03:00",
+   "secoes": [
+    {
+     "titulo": "Descrição da vaga",
+     "html": "<p>Contribua para a previsibilidade das obras de saneamento com planejamento técnico consistente. Você atuará na estruturação de cronogramas, EAP e controles físico-financeiros, apoiando os gestores e a prestação de informações ao cliente. Atuação com autonomia, contando com o apoio da liderança nas demandas de maior complexidade.</p>"
+    },
+    {
+     "titulo": "Responsabilidades e atribuições",
+     "html": "<p>- Elaborar e revisar cronogramas executivos no MS Project.</p><p>- Estruturar a EAP e acompanhar marcos e liberações.</p><p>- Analisar custos e comparar realizado e orçado.</p><p>- Consolidar a produção e o avanço das frentes de obra.</p><p>- Atualizar indicadores e apoiar painéis no Power BI.</p><p>- Disponibilizar informações para medições e acompanhamento do contrato.</p>"
+    },
+    {
+     "titulo": "Requisitos e qualificações",
+     "html": "<p>Requisitos obrigatórios</p><p>Formação: Ensino Superior Completo; Pós-Graduação ou MBA | Curso/modalidade: Engenharia (Civil, Hídrica, Hidráulica, Ambiental).</p><p>Experiência: de 3 a 4 anos em atividades compatíveis com a função.</p><p>Conhecimentos técnicos:</p><p>- Planejamento, Controle e Orçamentos - nível intermediário.</p><p>- Controle de Execução de Obras - nível intermediário.</p><p>- Indicadores chave de desempenho (análise e tratamento de dados) - nível intermediário.</p><p>- Gestão de Projetos e de Custos - nível intermediário.</p><p>- Segmento do Saneamento - nível intermediário.</p><p>- Metodologia de Estrutura Analítica de Projetos - nível intermediário.</p><p>Sistemas e ferramentas:</p><p>- Pacote Office. Project. Sistemas Internos. Power BI - nível intermediário.</p><p>Treinamentos relacionados à função: Power BI e MS Project.</p><p>Diferenciais</p><p>- Gestão de (Projetos, Processos e Planejamento).</p><p>Competências comportamentais: Comunicação; Negociação; Relacionamento interpessoal; Foco no Cliente; Planejamento; Visão do Negócio; Foco em Resultados; Prazo; Trabalho em Equipe; Detalhista; Proatividade; Flexibilidade.</p>"
+    }
+   ]
   },
   {
    "titulo": "Pessoa Engenheira de Projetos",
@@ -60,8 +97,8 @@
    "funcao_slug": "projetos",
    "funcao": "Projetos",
    "slug": "pessoa-engenheira-de-projetos-timenow-12973330",
-   "visto_primeiro_em": "2026-12-29T15:07-03:00",
-   "visto_ultimo_em": "2026-12-29T15:07-03:00",
+   "visto_primeiro_em": "2026-12-29T18:07-03:00",
+   "visto_ultimo_em": "2026-12-29T18:07-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -98,8 +135,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-eletricista-grupo-sereng-12966172",
-   "visto_primeiro_em": "2026-12-29T15:07-03:00",
-   "visto_ultimo_em": "2026-12-29T15:07-03:00",
+   "visto_primeiro_em": "2026-12-29T18:07-03:00",
+   "visto_ultimo_em": "2026-12-29T18:07-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -115,6 +152,119 @@
     }
    ],
    "prazo": "2027-01-10"
+  },
+  {
+   "titulo": "ENGENHEIRO SUPERVISOR DE SEGURANÇA DO TRABALHO ",
+   "empresa": "J&F Investimentos",
+   "cidade": "Manaus",
+   "uf": "AM",
+   "estado": "Amazonas",
+   "modelo": "Presencial",
+   "contrato": "CLT",
+   "pcd": true,
+   "logo": "https://attachments.gupy.io/production/companies/629/career/46540/images/2022-01-24_18-53_logo.png",
+   "publicada_em": "2026-12-29",
+   "url": "https://j-f.gupy.io/job/eyJqb2JJZCI6MTMwODUzNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "id": "gupy-13085360",
+   "area": "engenharia",
+   "especialidade_slug": "seguranca-do-trabalho",
+   "especialidade": "Segurança do Trabalho",
+   "funcao_slug": "gestao",
+   "funcao": "Gestão e coordenação",
+   "slug": "engenheiro-supervisor-de-seguranca-do-trabalho-j-f-investimentos-13085360",
+   "visto_primeiro_em": "2026-12-29T18:07-03:00",
+   "visto_ultimo_em": "2026-12-29T18:07-03:00",
+   "secoes": [
+    {
+     "titulo": "Descrição da vaga",
+     "html": "<p>Presente em mais de 190 países e com 70 anos de história, o Grupo\nJ&amp;F possui um portfólio diversificado de empresas líderes em seus\nsegmentos, como a JBS (referência global em alimentos à base de proteína),\nEldorado Brasil Celulose, LHG Mining, Flora Higiene e Cosméticos, PicPay, Banco\nOriginal e Canal Rural.</p>\n<p>A <strong>Norte Tech</strong> integra esse ecossistema e se destaca como uma\ndas principais empresas brasileiras de serviços para o setor de energia\nelétrica. Atuamos com excelência em manutenção de redes, novas ligações,\ninspeções de campo, podas de vegetação e soluções técnicas especializadas para\ndistribuidoras de energia.</p>\n<p>Com operações nos estados do <strong>Amazonas e Roraima</strong>, atendemos\ngrandes concessionárias do setor, sempre com foco em qualidade, segurança e\neficiência operacional, contribuindo para o fortalecimento do sistema elétrico\nbrasileiro.</p>\n<p>Respaldados pela solidez do Grupo J&amp;F, também atuamos na\ncomercialização de energia no Mercado Livre e em projetos de Geração\nDistribuída em todo o Brasil, oferecendo gestão completa das contas e soluções\npersonalizadas para consumidores residenciais, comerciais e industriais.</p>\n<p><strong>NOSSA\nMISSÃO</strong></p>\n<p>Sermos os melhores naquilo que nos\npropusermos a fazer, com foco absoluto em nossas atividades, garantindo os\nmelhores produtos e serviços aos clientes, solidez aos fornecedores,\nrentabilidade aos acionistas e a oportunidade de um futuro melhor a todos os\nnossos colaboradores.</p>\n<p><strong>NOSSOS\nVALORES</strong></p>\n<p><strong>Atitude de Dono</strong> – Comprometido\ncom o resultado, conhece com profundidade aquilo que faz e tem a visão do todo.\nAge com obstinação, disciplina e foco no detalhe. É mão na massa, busca sempre\nser o melhor naquilo que faz e não desiste nunca. Está sempre disponível e dá o\nexemplo. Indigna-se, não se conforma, não fica quieto nem se omite quando vê\nalgo que não funciona bem ou possa ser melhorado. É atento aos gastos e à\neconomia de cada centavo. Está engajado com a cultura da organização.</p>\n<p><strong>Determinação </strong>– É obstinado,\nentrega resultados superiores e cumpre seus compromissos. Faz as coisas\nacontecerem, busca alternativas para os problemas e engaja as pessoas em prol\nde um objetivo comum. Tem senso de urgência, atitude de dono e não desiste\nnunca.</p>\n<p><strong>Disciplina </strong>– Cumpre o combinado,\né pontual com horário e seus compromissos. Executa suas tarefas de forma\ndisciplinada. É focado, pragmático, otimiza o tempo, atividades e recursos.\nEntrega resultados, não cria justificativas e desculpas.</p>\n<p><strong>Disponibilidade </strong>– É receptivo,\nacessível, disponível, não tem dia e não tem hora, está sempre pronto e tem o\ntrabalho como prioridade. Está aberto ao novo, às mudanças e motivado para\nnovos desafios.</p>\n<p><strong>Simplicidade </strong>– Faz as coisas\nacontecerem de forma simples e prática, é mão na massa, vai direto ao ponto,\ndescomplica e desburocratiza respeitando as normas.</p>\n<p><strong>Franqueza </strong>– É direto, sincero,\nverdadeiro e transparente em suas relações, sempre com respeito, de forma\npositiva, agregadora e acolhedora. Não se omite, expressa suas opiniões mesmo\nquando contrária aos demais. Sabe dizer não.</p>\n<p><strong>Humildade </strong>– Sabe ouvir, é\natencioso, considera a opinião dos outros, não importa quem fez, importa que\nfizemos. Não tem vergonha de perguntar nem de dizer que não sabe. Não é\narrogante nem vaidoso e age com respeito. Não se preocupa com status nem se\nacha dono da verdade. Prioriza o nós e não o eu.</p>\n<p>Estamos em constante busca por\nprofissionais que procuram trabalhar em um ambiente de trabalho que se preocupa\ncom clima organizacional, que ofereçam oportunidades de desenvolvimento,\natuando com o que mais fazemos de melhor.</p>\n<p><strong>Temos áreas como:</strong></p>\n<p>Logística;</p>\n<p>Segurança do Trabalho;</p>\n<p>Manutenção;</p>\n<p>Operação;</p>\n<p>Administrativo;</p>\n<p>Suprimentos;</p>\n<p>Recursos Humanos;</p>\n<p>entre muitas outras.</p>\n<br/>"
+    },
+    {
+     "titulo": "Responsabilidades e atribuições",
+     "html": "<p>Atuar na gestão e supervisão das atividades de Segurança do Trabalho, assegurando o cumprimento das Normas Regulamentadoras, da legislação aplicável e das políticas internas, com foco na prevenção de acidentes e doenças ocupacionais, no controle dos riscos e na promoção de um ambiente de trabalho seguro, contribuindo para o alcance das metas de segurança da organização</p>"
+    },
+    {
+     "titulo": "Requisitos e qualificações",
+     "html": "<p>Graduação completa em Engenharia;</p><p>Especialização em Engenharia de Segurança do Trabalho;</p><p> Registro ativo no CREA;</p><p>Experiência na área de Segurança do Trabalho;</p><p>Conhecimento das Normas Regulamentadoras e legislação de SST;</p><p>Experiência com acompanhamento de equipes e operações.</p>"
+    }
+   ],
+   "prazo": "2027-01-21"
+  },
+  {
+   "titulo": "Engenheiro(a) de Segurança do Trabalho",
+   "empresa": "Grupo Equatorial Energia",
+   "cidade": "Teresina",
+   "uf": "PI",
+   "estado": "Piauí",
+   "modelo": "Presencial",
+   "contrato": "CLT",
+   "pcd": true,
+   "logo": "https://attachments.gupy.io/production/companies/42640/career/132505/images/2025-09-25_19-12_companyLogoUrl.png",
+   "publicada_em": "2026-12-29",
+   "url": "https://equatorialservicos.gupy.io/job/eyJqb2JJZCI6MTMwMzkzODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "id": "gupy-13039386",
+   "area": "engenharia",
+   "especialidade_slug": "seguranca-do-trabalho",
+   "especialidade": "Segurança do Trabalho",
+   "funcao_slug": "outras",
+   "funcao": "Outras funções",
+   "slug": "engenheiro-a-de-seguranca-do-trabalho-grupo-equatorial-energia-13039386",
+   "visto_primeiro_em": "2026-12-29T18:07-03:00",
+   "visto_ultimo_em": "2026-12-29T18:07-03:00",
+   "secoes": [
+    {
+     "titulo": "Descrição da vaga",
+     "html": "<p><strong>Transformar o futuro começa agora e você pode fazer parte dessa jornada.</strong> 💙</p><p>Somos o Grupo Equatorial, a primeira empresa de multisserviços brasileira, com atuação nos setores de distribuição, geração renovável e comercialização de energia, saneamento, telecomunicações e serviços. Estamos presentes em diversas regiões do país, impactamos milhões de pessoas todos os dias por meio de soluções que impulsionam o desenvolvimento e geram impacto positivo para a sociedade.</p><p>Com uma trajetória marcada pela expansão que se transforma em oportunidades, seguimos crescendo com responsabilidade e abrindo espaço para novas ideias, culturas e perspectivas, comprometidos com a evolução constante das pessoas e dos negócios.</p><p>A Equatorial Serviços é uma das empresas do grupo e está presente no Maranhão, Pará, Piauí, Alagoas e Rio Grande do Sul. Chegamos para oferecer competitividade e eficiência em áreas como call center, vendas, atividades de backoffice e soluções completas para nossos clientes.</p><p>Para nós, os desafios são uma oportunidade de crescimento e o trabalho em conjunto nos leva mais longe.</p><p>Se você busca evoluir sua carreira e contribuir com um time que valoriza diferentes trajetórias e acredita no potencial de cada pessoa, seu lugar é aqui. </p><p>Buscamos um talento para atuar no cargo de Engenheiro(a) de Segurança do Trabalho<em>.</em></p><p><strong>Vamos, juntos, transformar colaboração em resultado?</strong></p>"
+    },
+    {
+     "titulo": "Responsabilidades e atribuições",
+     "html": "<p><strong>Nessa posição, você irá trabalhar na unidade da Equatorial Serviços - Teresina PI<em>.</em></strong></p><p>Esperamos que o(a) profissional possua experiência como Engenheiro(a) de Segurança do Trabalho, preferencialmente no segmento de Call Center, com conhecimento e atuação prática nas seguintes atividades:</p><ul><li>Investigação e análise de acidentes de trabalho, com elaboração e implementação de planos de ação e medidas corretivas e preventivas.</li><li>Conhecimento e experiência na gestão das obrigações de Saúde e Segurança do Trabalho (SST) no eSocial.</li><li>Experiência na realização de comunicações e transmissões de informações do SESMT por meio dos sistemas e plataformas do Governo Federal (gov.br).</li><li>Vivência com sistemas de gestão de Segurança do Trabalho e Saúde Previdenciária.</li><li>Conhecimento em ergonomia aplicada a ambientes de Call Center, considerando as particularidades das atividades e os riscos ocupacionais envolvidos.</li><li>Experiência no dimensionamento, constituição e acompanhamento da CIPA e da Brigada de Incêndio, em conformidade com os requisitos legais e normativos.</li></ul>\n<br/>"
+    },
+    {
+     "titulo": "Requisitos e qualificações",
+     "html": "<ul><li>Graduação completa em Engenharia ou Arquitetura, com especialização em Engenharia de Segurança do Trabalho.</li><li>Registro profissional ativo no respectivo conselho de classe.</li><li>Será considerado um diferencial possuir pós-graduação ou especialização em Ergonomia do Trabalho, Proteção e Prevenção contra Incêndios (PPCI) ou Higiene Ocupacional.</li></ul>"
+    }
+   ]
+  },
+  {
+   "titulo": "Engenheira/Engenheiro de Segurança do Trabalho Sênior (Projetos)",
+   "empresa": "Votorantim Cimentos",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "estado": "Paraná",
+   "modelo": "Presencial",
+   "contrato": "CLT",
+   "pcd": true,
+   "logo": "https://attachments.gupy.io/production/companies/326/career/248/images/2026-07-27_18-15_companyLogoUrl.png",
+   "publicada_em": "2026-11-19",
+   "url": "https://votorantimcimentos.gupy.io/job/eyJqb2JJZCI6MTI5MDM2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "id": "gupy-12903699",
+   "area": "engenharia",
+   "especialidade_slug": "seguranca-do-trabalho",
+   "especialidade": "Segurança do Trabalho",
+   "funcao_slug": "projetos",
+   "funcao": "Projetos",
+   "slug": "engenheira-engenheiro-de-seguranca-do-trabalho-senior-projetos-votorantim-12903699",
+   "visto_primeiro_em": "2026-12-29T18:07-03:00",
+   "visto_ultimo_em": "2026-12-29T18:07-03:00",
+   "secoes": [
+    {
+     "titulo": "Descrição da vaga",
+     "html": "<p>Há 90 anos construímos o futuro do Brasil e\nda construção. Somos uma multinacional brasileira de construção e soluções\nsustentáveis, presente em 9 países, com mais de 13.900 pessoas. Aqui, o\ndesenvolvimento é real: somos uma escola formadora, com mobilidade entre áreas\ne negócios, ambiente exigente e respeitoso, e carreiras construídas ao longo do\ntempo. Na Votorantim Cimentos, nada nasce pronto. Tudo é construção — e a sua\ncarreira pode ser a próxima.</p><p>Executar a estratégia, governança e programas\nde Segurança do Trabalho aplicados aos projetos corporativos da companhia,\nassegurando que os requisitos legais, padrões corporativos, controles críticos\ne princípios de prevenção sejam incorporados em todas as fases do ciclo de vida\ndos empreendimentos.</p>\n<p>Será responsável por liderar tecnicamente\nequipes de Engenheiros e Técnicos de Segurança, influenciar decisões\nestratégicas de investimento e garantir a gestão eficaz dos riscos associados a\nobras, montagens, comissionamentos, paradas gerais e projetos de expansão.</p>\n<br/>"
+    },
+    {
+     "titulo": "Responsabilidades e atribuições",
+     "html": "<p><strong>Liderança Estratégica</strong></p>\n<p>- Gerir equipe de engenheiros e técnicos de\nsegurança vinculados aos projetos corporativos.</p>\n<p>- Garantir padronização entre os diversos empreendimentos\nque compõe seu escopo de atuação.</p>\n<p>- Desenvolver competências da equipe.</p>\n<p>- Realizar gestão de desempenho.</p>\n<p><strong>Segurança em Projetos</strong></p>\n<p>- Garantir integração da segurança desde a fase\nconceitual dos projetos.</p>\n<p>- Participar das fases FEL (<em>Front-End Loading</em>),\nDesign for Safety, engenharia básica e detalhada.</p>\n<p>- Elaborar estratégias de gerenciamento de riscos.</p>\n<p>- Atuar nos processos de gestão de mudanças.</p>\n<p><strong>Gestão de Riscos Críticos</strong></p>\n<p>- Coordenar processos de identificação e avaliação\nde riscos.</p>\n<p>- Garantir implementação e monitoramento dos\ncontroles críticos.</p>\n<p>- Liderar programas CCM (Critical Control\nManagement).</p>\n<p>- Consolidar análises de potencial SIF (Serious\nInjury and Fatality).</p>\n<p><strong>Governança e Compliance</strong></p>\n<p>- Assegurar conformidade legal e corporativa.</p>\n<p>- Participar do desenvolvimento de padrões e\nrequisitos corporativos, quando requisitado.</p>\n<p>- Liderar auditorias de segurança nas frentes de\nserviço e canteiros de obra.</p>\n<p>- Apoiar processos de <em>due diligence</em> e\naquisição de ativos, quando requisitado.</p>\n<p>- Atuar diretamente na gestão de riscos de\natividades de alto potencial, incluindo:</p>\n<p>·     trabalho em altura;</p>\n<p>·     espaço confinado;</p>\n<p>·     bloqueio e etiquetagem (LOTO);</p>\n<p>·     energia elétrica;</p>\n<p>·     movimentação de cargas;</p>\n<p>·     equipamentos móveis;</p>\n<p>·     explosivos e mineração (quando aplicável);</p>\n<p>·     combate a incêndio e emergências industriais.</p>\n<p>- Conduzir investigações de acidentes e incidentes\nutilizando metodologias estruturadas (Ex.: Árvore de Causas, ICAM, FRAM, Bow\nTie, entre outras).</p>\n<p>- Monitorar indicadores de desempenho (KPIs) e\nelaborar planos de ação voltados à melhoria contínua dos resultados de\nsegurança.</p>\n<p><strong>Gestão de Contratadas</strong></p>\n<p>- Participar da definição de critérios corporativos\npara contratação, quando requisitado.</p>\n<p>- Participar de avaliações técnicas.</p>\n<p>- Monitorar desempenho de fornecedores.</p>\n<p>- Garantir gestão integrada dos riscos das empresas\ncontratadas.</p>"
+    },
+    {
+     "titulo": "Requisitos e qualificações",
+     "html": "<p>1. Ensino superior completo em Engenharia;<br/></p><p>2. Pós-graduação / especialização em\nEngenharia de Segurança do Trabalho;</p>\n3.\nRegistro ativo no CREA;<br/><br/><p>4.  Disponibilidade para viagem.</p>"
+    }
+   ],
+   "prazo": "2027-01-26"
   },
   {
    "titulo": "RODOVIA | ESPECIALISTA EM ENGENHARIA E PROJETOS",
@@ -136,8 +286,8 @@
    "funcao_slug": "projetos",
    "funcao": "Projetos",
    "slug": "rodovia-especialista-em-engenharia-e-projetos-motiva-13055717",
-   "visto_primeiro_em": "2026-12-29T15:07-03:00",
-   "visto_ultimo_em": "2026-12-29T15:07-03:00",
+   "visto_primeiro_em": "2026-12-29T18:07-03:00",
+   "visto_ultimo_em": "2026-12-29T18:07-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -153,6 +303,43 @@
     }
    ],
    "prazo": "2027-01-19"
+  },
+  {
+   "titulo": "Engenheiro de Processos Pleno",
+   "empresa": "https://www.linkedin.com/company/boston-metal-do-brasil/?viewAsMember=true",
+   "cidade": "Coronel Xavier Chaves",
+   "uf": "MG",
+   "estado": "Minas Gerais",
+   "modelo": "Presencial",
+   "contrato": "CLT",
+   "pcd": true,
+   "logo": "https://attachments.gupy.io/production/companies/68229/career/164192/images/2024-06-11_12-56_companyLogoUrl.png",
+   "publicada_em": "2026-12-29",
+   "url": "https://bostonmetalbrasil.gupy.io/job/eyJqb2JJZCI6MTMwODU0MjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "fonte": "Gupy",
+   "id": "gupy-13085424",
+   "area": "engenharia",
+   "especialidade_slug": "outras",
+   "especialidade": "Outras engenharias",
+   "funcao_slug": "outras",
+   "funcao": "Outras funções",
+   "slug": "engenheiro-de-processos-pleno-https-www-linkedin-com-company-boston-metal-do-13085424",
+   "visto_primeiro_em": "2026-12-29T18:07-03:00",
+   "visto_ultimo_em": "2026-12-29T18:07-03:00",
+   "secoes": [
+    {
+     "titulo": "Descrição da vaga",
+     "html": "<p>Somos uma empresa que nasceu com foco no futuro e buscamos soluções que contribuem para o meio ambiente. Simples assim, pensamos diferente!</p><p>Se você se identifica com os desafios e busca incessantemente a excelência e o crescimento contínuo, na Boston metal do Brasil você tem a oportunidade de transformar a sua carreira.</p>"
+    },
+    {
+     "titulo": "Responsabilidades e atribuições",
+     "html": "<ul><li>\n<p>Você vai atuar no controle e na melhoria de processos metalúrgicos, com atenção às etapas de fundição e às interfaces entre elas. O desafio é tornar a operação mais estável, segura e eficiente, tanto aprimorando processos existentes quanto ajudando a estruturar parâmetros, controles e padrões para novas etapas produtivas.\n</p><ul>\n<li><strong>Monitorar o desempenho dos processos produtivos</strong>, analisando variáveis operacionais, tendências e desvios desde a preparação de matérias-primas até as etapas de forno, vazamento, lingotamento e britagem.</li>\n<li><strong>Investigar gargalos e instabilidades na fundição</strong>, identificando causas e recomendando ações corretivas e preventivas. Considerar, conforme a etapa, o comportamento do metal líquido e da escória, a composição das ferroligas e o efeito de insumos e refratários.</li>\n<li><strong>Cruzar dados de produção com resultados de laboratório</strong> para entender desvios de qualidade, avaliar como uma etapa afeta a seguinte e propor ajustes nas faixas de operação e nos pontos de controle.</li>\n<li><strong>Estruturar controles para novas etapas e mudanças de processo</strong>, definindo critérios técnicos para testes industriais, acompanhando sua execução com Desenvolvimento e Operação e verificando a estabilidade e a eficácia das mudanças aprovadas.</li>\n<li><strong>Aplicar metodologias de excelência operacional</strong>, como PDCA, Lean ou DMAIC, em parceria com a área de Excelência Operacional. Priorizar melhorias pelo impacto em qualidade, produtividade, consumo e risco, e acompanhar os indicadores para verificar se os ganhos se mantêm.</li>\n<li><strong>Elaborar e revisar fluxogramas, balanços de processo e procedimentos operacionais</strong>, definindo pontos críticos, limites e orientações para resposta a desvios, com atenção aos requisitos de segurança, qualidade e meio ambiente.</li></ul>\n<br/></li></ul>"
+    },
+    {
+     "titulo": "Requisitos e qualificações",
+     "html": "<ul><li>Formação superior completa em <strong>Engenharia Metalúrgica, Engenharia de Materiais, Engenharia Química ou áreas correlatas</strong>, com <strong>CREA ativo</strong>. </li><li>Experiência em <strong>controle de processos industriais</strong>, com análise de variáveis operacionais, investigação de desvios e recomendação de ações corretivas e preventivas.</li><li>Conhecimento em análise de causa raiz, controle estatístico de processo (CEP) e metodologias de melhoria contínua, como <strong>PDCA, Lean ou DMAIC</strong>. </li><li>Conhecimento em planejamento de testes industriais e avaliação de riscos de processo, com ferramentas como FMEA. </li><li>Conhecimento em mapeamento e padronização de processos, incluindo fluxogramas, balanços de processo, definição de pontos de controle e procedimentos operacionais.</li><li>Inglês intermediário.</li></ul>"
+    }
+   ]
   },
   {
    "titulo": "Engenheiro de Equipamentos | Sorocaba-SP",
@@ -174,8 +361,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-de-equipamentos-sorocaba-sp-michael-page-enterprise-solutions-2-13048068",
-   "visto_primeiro_em": "2026-12-29T15:07-03:00",
-   "visto_ultimo_em": "2026-12-29T15:07-03:00",
+   "visto_primeiro_em": "2026-12-29T18:07-03:00",
+   "visto_ultimo_em": "2026-12-29T18:07-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
