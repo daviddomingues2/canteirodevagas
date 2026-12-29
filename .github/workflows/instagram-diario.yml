@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "3 10 * * *"     # 07:03 em Brasília (10:03 UTC)
   workflow_dispatch:
+    inputs:
+      teste:
+        description: "Só testar (não publicar)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -11,7 +16,7 @@ permissions:
 jobs:
   gerar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -26,5 +31,16 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add instagram/ site/public/instagram-hoje/
           git diff --staged --quiet || git commit -m "instagram: $(date -u +'%Y-%m-%d')"
+          git pull --rebase origin main
+          git push
+      - name: Publicar no Instagram (API oficial)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python publicar_instagram.py ${{ inputs.teste && '--teste' || '' }}
+      - name: Registrar publicação
+        run: |
+          git add instagram/publicados.json 2>/dev/null || true
+          git diff --staged --quiet || git commit -m "instagram: publicado $(date -u +'%Y-%m-%d')"
           git pull --rebase origin main
           git push

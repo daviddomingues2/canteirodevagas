@@ -284,6 +284,16 @@ def publicar_pagina(pasta: Path, texto: str):
     imgs = sorted(p.name for p in pasta.glob("*.png"))
     for n in imgs:
         shutil.copy(pasta / n, destino / n)
+    # Cópias em JPEG com a data no nome, para a publicação automática pela API do Instagram
+    # (a API só aceita JPEG; nome novo a cada dia evita imagem velha em cache).
+    from PIL import Image
+    jpgs = []
+    for i, n in enumerate(imgs, 1):
+        nj = f"ig-{pasta.name}-{i:02d}.jpg"
+        Image.open(pasta / n).convert("RGB").save(destino / nj, "JPEG", quality=92)
+        jpgs.append(nj)
+    (destino / "manifesto.json").write_text(json.dumps(
+        {"data": pasta.name, "imagens": jpgs, "legenda": texto}, ensure_ascii=False, indent=1), encoding="utf-8")
     cards = "".join(f'<a href="{n}" download><img src="{n}" alt="Slide {i}"></a>' for i, n in enumerate(imgs, 1))
     (destino / "index.html").write_text(f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
