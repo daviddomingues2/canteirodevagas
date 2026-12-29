@@ -666,7 +666,7 @@ def deduplicar(base: dict) -> dict:
             return nome_estado.get(ca) == (b.get("uf") or "") or nome_estado.get(cb) == (a.get("uf") or "")
         # uma sem empresa: só junta se a cidade for a mesma E o título for específico (3+ palavras).
         # "Engenheiro Civil" sem empresa em São Paulo pode ser qualquer uma: na dúvida, mantém as duas.
-        return ca == cb and ca not in sem_local and len(n(a.get("titulo", "")).split()) >= 3
+        return ca == cb and ca not in sem_local and len([p for p in n(a.get("titulo", "")).split() if len(p) > 3]) >= 3
 
     def qualidade(v):
         return (v.get("fonte") != "Gupy", not v.get("empresa"), not v.get("cidade"), v.get("visto_primeiro_em") or "")
