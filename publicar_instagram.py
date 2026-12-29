@@ -18,8 +18,24 @@ import requests
 
 RAIZ = Path(__file__).resolve().parent
 SITE = os.environ.get("SITE_URL", "https://canteirodevagas.com.br").rstrip("/")
-API = "https://graph.instagram.com/v23.0"
+# Token do "login unificado" (usuário do sistema, não expira) usa graph.facebook.com;
+# token do "login do Instagram" usa graph.instagram.com. Detectamos sozinhos.
+HOSTS = ["https://graph.facebook.com/v23.0", "https://graph.instagram.com/v23.0"]
+API = HOSTS[0]
 REGISTRO = RAIZ / "instagram" / "publicados.json"
+
+
+def escolher_host(uid):
+    global API
+    for h in HOSTS:
+        try:
+            r = requests.get(f"{h}/{uid}", params={"fields": "username", "access_token": os.environ["IG_TOKEN"]}, timeout=30)
+            if r.ok and "username" in r.json():
+                API = h
+                return r.json()["username"]
+        except Exception:
+            pass
+    raise RuntimeError("token não aceito em nenhum host da API (confira IG_TOKEN e IG_USER_ID)")
 
 
 def chamar(metodo, caminho, **params):
@@ -92,9 +108,10 @@ def main():
         print(f"Carrossel de {man['data']} já publicado ({registro[man['data']]}).")
         return
 
-    conta = chamar("GET", "me", fields="user_id,username")
-    print(f"Conta: @{conta.get('username')}")
-    renovar_token()
+    usuario = escolher_host(uid)
+    print(f"Conta: @{usuario} via {API.split('/')[2]}")
+    if "graph.instagram.com" in API:
+        renovar_token()  # token do login do Instagram vence em 60 dias; o de usuário do sistema não vence
 
     imagens = man["imagens"][:10]  # limite da API: 10 itens por carrossel
     urls = [f"{SITE}/instagram-hoje/{n}" for n in imagens]
