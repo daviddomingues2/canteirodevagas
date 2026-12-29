@@ -4,7 +4,7 @@ on:
   issues:
     types: [labeled, unlabeled, closed, reopened, edited]
   schedule:
-    - cron: "13 9 * * *"   # todo dia, para tirar do ar os vencidos
+    - cron: "43 15 * * *"  # reserva; o principal (06:13) vem do agendador do Cloudflare
   workflow_dispatch:
 
 permissions:

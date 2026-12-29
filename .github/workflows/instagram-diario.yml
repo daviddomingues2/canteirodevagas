@@ -2,7 +2,7 @@ name: Carrossel diário do Instagram
 
 on:
   schedule:
-    - cron: "3 10 * * *"     # 07:03 em Brasília (10:03 UTC)
+    - cron: "47 13 * * *"    # reserva: 10:47 em Brasília (o principal vem do Cloudflare às 07:03)
   workflow_dispatch:
     inputs:
       teste:
@@ -12,6 +12,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
 
 jobs:
   gerar:

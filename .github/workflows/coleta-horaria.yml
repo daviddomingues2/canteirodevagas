@@ -2,11 +2,15 @@ name: Coleta horária de vagas
 
 on:
   schedule:
-    - cron: "7 */3 * * *"    # a cada 3 horas (~240 publicações/mês; o plano grátis do Cloudflare permite 500)
+    - cron: "37 5,17 * * *"  # reserva 2x/dia; o principal (a cada 3h) vem do agendador do Cloudflare
   workflow_dispatch:          # botão "Run workflow" para rodar na mão
 
 permissions:
   contents: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
 
 jobs:
   coletar:

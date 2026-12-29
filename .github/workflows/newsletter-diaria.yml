@@ -1,9 +1,24 @@
 name: Resumo diário por e-mail
 
+# Horário principal: o agendador do Cloudflare (worker canteiro-agendador) dispara às 07:37.
+# O agendamento abaixo é só reserva, caso o Cloudflare falhe: a trava em data/envios.json
+# impede envio em dobro no mesmo dia.
 on:
   schedule:
-    - cron: "37 10 * * *"    # 07:37 em Brasília (10:37 UTC)
+    - cron: "17 14 * * *"    # reserva: 11:17 em Brasília
   workflow_dispatch:
+    inputs:
+      forcar:
+        description: "Enviar mesmo que o resumo de hoje já tenha saído"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: newsletter
+  cancel-in-progress: false
 
 jobs:
   enviar:
@@ -23,4 +38,13 @@ jobs:
           CANCELAR_SEGREDO: ${{ secrets.CANCELAR_SEGREDO }}
         run: |
           if [ -z "$BREVO_API_KEY" ]; then echo "Brevo ainda não configurado; pulando."; exit 0; fi
-          python newsletter.py
+          python newsletter.py ${{ inputs.forcar && '--forcar' || '' }}
+      - name: Registrar envio
+        if: always()
+        run: |
+          git config user.name "canteiro-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/envios.json 2>/dev/null || true
+          git diff --staged --quiet || git commit -m "newsletter: enviado $(date -u +'%Y-%m-%d')"
+          git pull --rebase origin main
+          git push
