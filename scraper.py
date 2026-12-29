@@ -340,7 +340,8 @@ def coletar_jooble(sessao: requests.Session) -> list[dict]:
                 "salario": j.get("salary", ""),
                 "fonte": "Jooble",
             })
-        print(f"  Jooble '{termo}': {len(jobs)} vagas")
+        print(f"  Jooble '{termo}': {len(jobs)} vagas | ex: " + " ; ".join(
+            f"{j.get('title','')[:40]} @ {j.get('location','')[:25]}" for j in jobs[:3]))
         time.sleep(PAUSA_ENTRE_REQUISICOES)
     return todas
 
