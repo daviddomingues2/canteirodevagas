@@ -111,7 +111,7 @@ const nomes = {
   }
 </script>
 
-<style>
+<style is:global>
   .topo { text-align: center; padding: 56px 0 36px; background: #f3f7fa; }
   .topo h1 { font-size: clamp(1.9rem, 6vw, 2.8rem); margin: 0 0 12px; }
   .topo h1 em { font-style: normal; color: var(--marca); }
@@ -137,5 +137,6 @@ const nomes = {
   .disp { font-weight: 700; }
   .d-imediata, .d-15dias { color: #15803d; }
   .mais { text-align: center; margin-top: 20px; }
+  .mais .btn[hidden], .vazio[hidden] { display: none; }
   .vazio { text-align: center; padding: 40px 16px; background: var(--fundo); border-radius: 16px; }
 </style>
