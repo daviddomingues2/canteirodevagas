@@ -1,0 +1,25 @@
+{
+ "softwares": [
+  "AutoCAD", "Revit", "SketchUp", "ArchiCAD", "Civil 3D", "Navisworks", "BIM 360 / ACC",
+  "TQS", "Eberick", "CYPECAD", "QiBuilder (AltoQi)", "SAP2000", "Robot",
+  "Lumion", "Enscape", "V-Ray", "Twinmotion",
+  "Excel avançado", "MS Project", "Primavera P6", "Power BI",
+  "OrçaFascio", "Sienge", "Volare", "Prevision",
+  "QGIS", "Topograph", "Metashape / drone"
+ ],
+ "tipos_projeto": [
+  { "slug": "residencial-unifamiliar", "nome": "Residencial unifamiliar (casas)" },
+  { "slug": "residencial-vertical", "nome": "Residencial multifamiliar / vertical" },
+  { "slug": "comercial", "nome": "Comercial e corporativo" },
+  { "slug": "industrial", "nome": "Industrial e galpões" },
+  { "slug": "institucional", "nome": "Institucional, saúde e educação" },
+  { "slug": "interiores", "nome": "Interiores e reformas" },
+  { "slug": "loteamento", "nome": "Loteamentos e infraestrutura" }
+ ],
+ "disponibilidade": [
+  { "slug": "imediata", "nome": "Disponível agora" },
+  { "slug": "15dias", "nome": "Disponível em até 15 dias" },
+  { "slug": "30dias", "nome": "Disponível em 30 dias ou mais" },
+  { "slug": "ocupado", "nome": "Agenda cheia no momento" }
+ ]
+}

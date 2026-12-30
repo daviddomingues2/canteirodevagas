@@ -6,7 +6,7 @@ const BASE = "https://canteirodevagas.com.br";
 export async function GET() {
   const hoje = new Date().toISOString().slice(0, 10);
   const urls: [string, string][] = [
-    ["/", hoje], ["/vagas/", hoje], ["/remoto/", hoje], ["/projetos/", hoje], ["/blog/", hoje],
+    ["/", hoje], ["/vagas/", hoje], ["/remoto/", hoje], ["/projetos/", hoje], ["/profissionais/", hoje], ["/profissionais/cadastrar/", hoje], ["/blog/", hoje],
     ["/sobre/", hoje], ["/cadastrar/", hoje], ["/anuncie/", hoje], ["/privacidade/", hoje],
     ...ESPECIALIDADES.map((e) => [`/${e.slug}/`, hoje] as [string, string]),
     ...CATEGORIAS.filter((c) => POSTS.some((p) => p.categoria === c)).map((c) => [`/blog/categoria/${slugCategoria(c)}/`, hoje] as [string, string]),

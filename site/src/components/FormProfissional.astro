@@ -1,0 +1,218 @@
+---
+// Formulário do perfil do profissional. modo="novo" (cadastro) ou "editar" (abre pelo link do e-mail: ?id=&t=)
+import { SITE, ESPECIALIDADES, rotulo } from "../config";
+import tax from "../../../data/taxonomia.json";
+import op from "../../lib/opcoes-profissionais.json";
+interface Props { modo: "novo" | "editar" }
+const { modo } = Astro.props;
+const UFS = ["AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS","MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO"];
+const ANO = new Date().getFullYear();
+---
+<form id="fp" class="cartao" novalidate data-modo={modo}>
+  <p class="carregando" hidden>Carregando seu perfil…</p>
+
+  <h2>Quem é você</h2>
+  <div class="dupla">
+    <label>Nome e sobrenome *<input name="nome" required maxlength="80" autocomplete="name" /></label>
+    <label>Área *
+      <select name="especialidade" required>
+        <option value="">Escolha</option>
+        {ESPECIALIDADES.map((e) => <option value={e.slug}>{rotulo(e)}</option>)}
+      </select>
+    </label>
+  </div>
+  <div class="dupla">
+    <label>E-mail *<input name="email" type="email" required maxlength="200" autocomplete="email" disabled={modo === "editar"} /></label>
+    <label>WhatsApp<input name="whatsapp" type="tel" maxlength="20" autocomplete="tel" placeholder="(47) 99999-9999" /></label>
+  </div>
+  <p class="ajuda">E-mail, WhatsApp, sobrenome completo e número do registro só aparecem para empresas cadastradas.</p>
+
+  <h2>Formação e registro</h2>
+  <div class="dupla">
+    <label>Formação *<input name="formacao" required maxlength="100" placeholder="Engenharia Civil" /></label>
+    <label>Ano de formação *<input name="ano_formacao" type="number" inputmode="numeric" min="1960" max={ANO + 1} required placeholder="2015" /></label>
+  </div>
+  <label>Instituição<input name="instituicao" maxlength="100" placeholder="UNIVALI" /></label>
+  <div class="tripla">
+    <label>Conselho
+      <select name="registro_tipo"><option value="">Nenhum</option><option>CREA</option><option>CAU</option><option>CFT</option></select>
+    </label>
+    <label>Número do registro<input name="registro_numero" maxlength="30" /></label>
+    <label>UF do registro<select name="registro_uf"><option value="">UF</option>{UFS.map((u) => <option>{u}</option>)}</select></label>
+  </div>
+
+  <h2>Softwares que domina *</h2>
+  <div class="chips">
+    {op.softwares.map((s) => <label class="chip"><input type="checkbox" name="softwares" value={s} /><span>{s}</span></label>)}
+  </div>
+  <label>Outros softwares<input name="softwares_outros" maxlength="120" placeholder="Separe por vírgula" /></label>
+
+  <h2>Serviços que você faz *</h2>
+  <div class="chips">
+    {tax.categorias_projeto.filter((c) => c.slug !== "outro").map((c) => <label class="chip"><input type="checkbox" name="servicos" value={c.slug} /><span>{c.nome}</span></label>)}
+  </div>
+
+  <h2>Experiência executada</h2>
+  <p class="ajuda">Some a área (m²) e a quantidade de projetos ou obras que você já fez em cada tipo. Deixe em branco o que não fez. É o que as empresas usam para filtrar.</p>
+  <div class="exps">
+    <div class="exp cab"><span>Tipo</span><span>m² executados</span><span>Nº de projetos</span></div>
+    {op.tipos_projeto.map((t) => (
+      <div class="exp" data-tipo={t.slug}>
+        <span>{t.nome}</span>
+        <input type="number" inputmode="numeric" min="0" step="1" aria-label={`m² em ${t.nome}`} class="m2" placeholder="0" />
+        <input type="number" inputmode="numeric" min="0" step="1" aria-label={`projetos em ${t.nome}`} class="np" placeholder="0" />
+      </div>
+    ))}
+  </div>
+  <label>Resumo profissional<textarea name="resumo" maxlength="1200" rows="5" placeholder="Principais obras e projetos, em que fase você atua, diferenciais."></textarea></label>
+  <label>Link do portfólio<input name="portfolio_url" type="url" maxlength="300" placeholder="https://drive.google.com/… (PDF ou site)" /></label>
+  <label>Valor de referência<input name="valor_referencia" maxlength="80" placeholder="R$ 25/m² de projeto, R$ 120/hora ou a combinar" /></label>
+
+  <h2>Onde e quando</h2>
+  <label class="check"><input type="checkbox" name="remoto" /> Atendo a distância</label>
+  <div class="dupla">
+    <label>Cidade<input name="cidade" maxlength="60" placeholder="Itapema" /></label>
+    <label>Estado<select name="uf"><option value="">UF</option>{UFS.map((u) => <option>{u}</option>)}</select></label>
+  </div>
+  <details>
+    <summary>Outros estados que você atende</summary>
+    <div class="chips ufs">{UFS.map((u) => <label class="chip"><input type="checkbox" name="ufs_atendidas" value={u} /><span>{u}</span></label>)}</div>
+  </details>
+  <label>Disponibilidade
+    <select name="disponibilidade">{op.disponibilidade.map((d) => <option value={d.slug}>{d.nome}</option>)}</select>
+  </label>
+
+  {modo === "novo" && (
+    <label class="check aceite"><input type="checkbox" name="aceite" />
+      <span>As informações são verdadeiras e autorizo mostrar meu perfil no site e meu contato a empresas cadastradas. Posso editar ou apagar o perfil quando quiser (<a href="/privacidade/">privacidade</a>).</span>
+    </label>
+  )}
+  {modo === "novo" && SITE.turnstileSiteKey && <div class="cf-turnstile" data-sitekey={SITE.turnstileSiteKey} data-language="pt-br"></div>}
+  <button class="btn grande" type="submit">{modo === "novo" ? "Criar meu perfil" : "Salvar alterações"}</button>
+  <p class="msg" role="status" hidden></p>
+  {modo === "editar" && <div class="rodape-ed"><a class="ver" href="#">Ver meu perfil</a><button type="button" class="apagar">Apagar meu perfil</button></div>}
+</form>
+
+<style>
+  .cartao { background: var(--branco); border: 1px solid var(--linha); border-radius: 16px; padding: 24px 20px; box-shadow: 0 6px 24px rgba(15, 23, 42, .05); display: grid; gap: 14px; }
+  .cartao h2 { font-size: 1.1rem; margin: 12px 0 0; }
+  .cartao label { display: grid; gap: 6px; font-weight: 700; font-size: .92rem; color: var(--tinta); }
+  .cartao input:not([type=checkbox]), .cartao select, .cartao textarea { font: inherit; font-size: 16px; font-weight: 400; min-height: 48px; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 10px; background: var(--branco); width: 100%; box-sizing: border-box; }
+  .cartao textarea { resize: vertical; line-height: 1.5; }
+  .dupla { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
+  .tripla { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr)); }
+  .ajuda { margin: -6px 0 0; color: var(--suave); font-size: .88rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { display: inline-flex !important; cursor: pointer; }
+  .chip input { position: absolute; opacity: 0; pointer-events: none; }
+  .chip span { display: inline-block; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 999px; font-weight: 600; font-size: .88rem; background: var(--branco); }
+  .chip input:checked + span { background: var(--marca); border-color: var(--marca); color: var(--branco); }
+  .chip input:focus-visible + span { outline: 3px solid var(--marca-borda); outline-offset: 2px; }
+  .ufs .chip span { min-width: 34px; text-align: center; padding: 6px 8px; }
+  .exps { display: grid; gap: 8px; }
+  .exp { display: grid; grid-template-columns: 1fr 110px 90px; gap: 8px; align-items: center; font-size: .9rem; font-weight: 600; }
+  .exp.cab { font-size: .78rem; color: var(--suave); text-transform: uppercase; letter-spacing: .03em; }
+  .exp input { min-height: 42px !important; padding: 6px 10px !important; }
+  details summary { cursor: pointer; font-weight: 700; font-size: .92rem; }
+  details .chips { margin-top: 10px; }
+  .check { display: flex !important; gap: 10px; align-items: flex-start; font-weight: 600 !important; cursor: pointer; }
+  .check input { accent-color: var(--marca); width: 20px; height: 20px; margin-top: 1px; flex: none; }
+  .aceite { padding: 14px; background: var(--fundo); border-radius: 12px; font-weight: 500 !important; font-size: .88rem !important; }
+  .btn.grande { width: 100%; min-height: 54px; font-size: 1.05rem; }
+  .msg { font-weight: 600; margin: 0; text-align: center; }
+  .msg.ok { color: var(--marca-esc); }
+  .msg.erro { color: #b91c1c; }
+  .rodape-ed { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .apagar { background: none; border: 0; color: #b91c1c; font: 600 .92rem var(--fonte); cursor: pointer; text-decoration: underline; }
+  @media (max-width: 480px) { .exp { grid-template-columns: 1fr 90px 70px; font-size: .82rem; } }
+</style>
+
+<script is:inline>
+  {
+    const f = document.getElementById("fp");
+    const modo = f.dataset.modo;
+    const msg = f.querySelector(".msg"), btn = f.querySelector('button[type="submit"]');
+    const mostrar = (t, tipo) => { msg.textContent = t; msg.className = "msg " + tipo; msg.hidden = false; msg.scrollIntoView({ block: "nearest" }); };
+    const q = new URLSearchParams(location.search);
+    const id = q.get("id"), t = q.get("t");
+    const marcados = (n) => [...f.querySelectorAll(`input[name="${n}"]:checked`)].map((i) => i.value);
+    const v = (n) => (f[n]?.value || "").trim();
+
+    function preencher(p) {
+      for (const k of ["nome","especialidade","email","whatsapp","formacao","ano_formacao","instituicao","registro_tipo","registro_numero","registro_uf","resumo","portfolio_url","valor_referencia","cidade","uf","disponibilidade"]) {
+        if (f[k] && p[k] != null) f[k].value = p[k];
+      }
+      f.remoto.checked = !!p.remoto;
+      const conhecidos = new Set([...f.querySelectorAll('input[name="softwares"]')].map((i) => i.value));
+      for (const n of ["softwares", "servicos", "ufs_atendidas"]) {
+        const sel = new Set(p[n] || []);
+        f.querySelectorAll(`input[name="${n}"]`).forEach((i) => { i.checked = sel.has(i.value); });
+      }
+      f.softwares_outros.value = (p.softwares || []).filter((s) => !conhecidos.has(s)).join(", ");
+      for (const e of p.experiencias || []) {
+        const linha = f.querySelector(`.exp[data-tipo="${e.tipo}"]`);
+        if (linha) { linha.querySelector(".m2").value = e.m2 || ""; linha.querySelector(".np").value = e.projetos || ""; }
+      }
+      const ver = f.querySelector(".ver");
+      if (ver) ver.href = "/profissionais/perfil/?id=" + encodeURIComponent(p.id);
+    }
+
+    if (modo === "editar") {
+      const carregando = f.querySelector(".carregando");
+      carregando.hidden = false;
+      fetch(`/api/profissional?id=${encodeURIComponent(id || "")}&t=${encodeURIComponent(t || "")}`).then(async (r) => {
+        const d = await r.json().catch(() => ({}));
+        carregando.hidden = true;
+        if (!r.ok) { f.innerHTML = `<p class="msg erro">${d.erro || "Link inválido."}</p><a class="btn" href="/profissionais/cadastrar/">Pedir um link novo</a>`; return; }
+        preencher(d);
+        if (d.status === "pendente") mostrar("Seu perfil ainda não foi confirmado: clique no link do e-mail de confirmação para ele aparecer na busca.", "erro");
+      });
+      f.querySelector(".apagar").addEventListener("click", async () => {
+        if (!confirm("Apagar seu perfil de vez? Ele sai da busca na hora e os dados são excluídos.")) return;
+        const r = await fetch(`/api/profissional?id=${encodeURIComponent(id)}&t=${encodeURIComponent(t)}`, { method: "DELETE" });
+        f.innerHTML = r.ok ? '<p class="msg ok">Perfil apagado. Seus dados foram excluídos.</p>' : '<p class="msg erro">Não conseguimos apagar agora. Tente de novo.</p>';
+      });
+    } else if (q.get("erro") === "link") {
+      mostrar("Esse link de confirmação não vale mais. Preencha de novo com o mesmo e-mail para receber outro.", "erro");
+    }
+
+    f.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const checagens = [
+        [v("nome").split(/\s+/).length >= 2, "nome", "Informe nome e sobrenome."],
+        [!!v("especialidade"), "especialidade", "Escolha sua área."],
+        [modo === "editar" || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v("email")), "email", "Digite um e-mail válido."],
+        [v("formacao").length >= 5, "formacao", "Informe sua formação."],
+        [+v("ano_formacao") >= 1960, "ano_formacao", "Informe o ano de formação."],
+        [marcados("softwares").length || v("softwares_outros"), "softwares_outros", "Marque pelo menos um software."],
+        [marcados("servicos").length, "resumo", "Marque pelo menos um serviço que você faz."],
+        [f.remoto.checked || (v("cidade") && v("uf")), "cidade", "Informe cidade e estado, ou marque que atende a distância."],
+        [modo === "editar" || f.aceite.checked, "aceite", "Confirme que aceita as regras."],
+      ];
+      const falha = checagens.find(([ok]) => !ok);
+      if (falha) { f[falha[1]]?.focus(); return mostrar(falha[2], "erro"); }
+      const token = f.querySelector('[name="cf-turnstile-response"]')?.value;
+      if (modo === "novo" && f.querySelector(".cf-turnstile") && !token) return mostrar("Conclua a verificação de segurança.", "erro");
+
+      const experiencias = [...f.querySelectorAll(".exp[data-tipo]")].map((l) => ({ tipo: l.dataset.tipo, m2: +l.querySelector(".m2").value || 0, projetos: +l.querySelector(".np").value || 0 })).filter((x) => x.m2 || x.projetos);
+      const dados = Object.fromEntries(["nome","especialidade","email","whatsapp","formacao","ano_formacao","instituicao","registro_tipo","registro_numero","registro_uf","resumo","portfolio_url","valor_referencia","cidade","uf","disponibilidade","softwares_outros"].map((n) => [n, v(n)]));
+      Object.assign(dados, { softwares: marcados("softwares"), servicos: marcados("servicos"), ufs_atendidas: marcados("ufs_atendidas"), experiencias, remoto: f.remoto.checked });
+      if (modo === "editar") Object.assign(dados, { id, t }); else Object.assign(dados, { aceite: true, token });
+
+      btn.disabled = true; btn.textContent = "Enviando…";
+      try {
+        const r = await fetch("/api/profissional", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(dados) });
+        const d = await r.json().catch(() => ({}));
+        if (r.ok && modo === "novo") {
+          f.innerHTML = d.jaAtivo
+            ? '<p class="msg ok" style="font-size:1.1rem">Você já tem um perfil com esse e-mail. Mandamos um link para editar.</p>'
+            : '<p class="msg ok" style="font-size:1.1rem">Quase lá! Enviamos um e-mail de confirmação. Clique no link para publicar seu perfil.</p><p class="ajuda" style="text-align:center">Não chegou? Olhe a caixa de spam ou promoções.</p>';
+          return;
+        }
+        if (r.ok) mostrar("Alterações salvas.", "ok");
+        else { mostrar(d.erro || "Não conseguimos salvar agora. Tente de novo.", "erro"); window.turnstile?.reset(); }
+      } catch { mostrar("Sem conexão. Tente de novo.", "erro"); }
+      btn.disabled = false; btn.textContent = modo === "novo" ? "Criar meu perfil" : "Salvar alterações";
+    });
+  }
+</script>

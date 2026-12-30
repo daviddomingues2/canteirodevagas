@@ -1,0 +1,26 @@
+---
+import Base from "../../layouts/Base.astro";
+import FormProfissional from "../../components/FormProfissional.astro";
+import { SITE } from "../../config";
+---
+<Base titulo={`Cadastre seu perfil de engenheiro ou arquiteto — ${SITE.nome}`}
+      descricao="Projetista, orçamentista, engenheiro ou arquiteto autônomo: crie seu perfil grátis com formação, softwares e m² executados e seja encontrado por construtoras e escritórios.">
+  {SITE.turnstileSiteKey && <script slot="head" src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+  <section class="topo-cad">
+    <div class="wrap estreito">
+      <h1>Seja encontrado por quem contrata</h1>
+      <p>Crie seu perfil de profissional autônomo. Construtoras e escritórios filtram por área, softwares, experiência em m² e região, e falam direto com você.</p>
+      <ul class="garantias"><li>Grátis</li><li>Contato só para empresas cadastradas</li><li>Edite ou apague quando quiser</li></ul>
+    </div>
+  </section>
+  <section class="secao" style="padding-top:0">
+    <div class="wrap estreito"><FormProfissional modo="novo" /></div>
+  </section>
+</Base>
+<style>
+  .topo-cad { text-align: center; padding: 56px 0 40px; background: #f3f7fa; }
+  .topo-cad h1 { font-size: clamp(1.8rem, 6vw, 2.6rem); margin: 0 0 12px; }
+  .topo-cad p { margin: 0 auto 18px; max-width: 560px; font-size: 1.05rem; }
+  .garantias { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; font-size: .92rem; }
+  .garantias li::before { content: "✓"; color: var(--marca); font-weight: 800; margin-right: 6px; }
+</style>

@@ -1,0 +1,14 @@
+---
+import Base from "../../layouts/Base.astro";
+import FormProfissional from "../../components/FormProfissional.astro";
+import { SITE } from "../../config";
+---
+<Base titulo={`Editar meu perfil — ${SITE.nome}`} descricao="Edite ou apague seu perfil de profissional.">
+  <meta slot="head" name="robots" content="noindex" />
+  <section class="secao">
+    <div class="wrap estreito">
+      <h1 style="margin:0 0 18px">Editar meu perfil</h1>
+      <FormProfissional modo="editar" />
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,111 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE, ESPECIALIDADES, rotulo } from "../../config";
+import tax from "../../../../data/taxonomia.json";
+import op from "../../../lib/opcoes-profissionais.json";
+const nomes = {
+  esp: Object.fromEntries(ESPECIALIDADES.map((e) => [e.slug, rotulo(e)])),
+  serv: Object.fromEntries(tax.categorias_projeto.map((c) => [c.slug, c.nome])),
+  disp: Object.fromEntries(op.disponibilidade.map((d) => [d.slug, d.nome])),
+  tipo: Object.fromEntries(op.tipos_projeto.map((t) => [t.slug, t.nome])),
+};
+---
+<Base titulo={`Perfil profissional — ${SITE.nome}`} descricao="Perfil de engenheiro ou arquiteto autônomo no Canteiro de Vagas.">
+  <meta slot="head" name="robots" content="noindex" />
+  <section class="secao">
+    <div class="wrap estreito">
+      <a class="voltar" href="/profissionais/">← Todos os profissionais</a>
+      <div id="aviso"></div>
+      <article id="perfil" class="cartao"><p>Carregando…</p></article>
+    </div>
+  </section>
+</Base>
+
+<script is:inline define:vars={{ nomes }}>
+  {
+    const q = new URLSearchParams(location.search);
+    const id = q.get("id") || "";
+    const el = document.getElementById("perfil"), aviso = document.getElementById("aviso");
+    const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+    const m2 = (n) => Number(n || 0).toLocaleString("pt-BR");
+
+    if (q.get("novo") === "1") {
+      const t = q.get("t");
+      aviso.innerHTML = `<div class="ok">Seu perfil está no ar! Empresas cadastradas já podem encontrar você. ${t ? `<a href="/profissionais/editar/?id=${encodeURIComponent(id)}&t=${encodeURIComponent(t)}">Editar perfil</a>` : ""}</div>`;
+      history.replaceState(null, "", "?id=" + encodeURIComponent(id));
+    }
+
+    fetch("/api/perfil?id=" + encodeURIComponent(id)).then(async (r) => {
+      const p = await r.json().catch(() => ({}));
+      if (!r.ok) { el.innerHTML = `<p>${esc(p.erro || "Perfil não encontrado.")}</p>`; return; }
+      document.title = `${p.nome}, ${nomes.esp[p.especialidade] || p.formacao} — Canteiro de Vagas`;
+      const anos = Math.max(0, new Date().getFullYear() - p.ano_formacao);
+      const local = [p.cidade && `${esc(p.cidade)}/${esc(p.uf)}`, p.remoto && "atende a distância", p.ufs_atendidas.length && `também em ${p.ufs_atendidas.map(esc).join(", ")}`].filter(Boolean).join(" · ");
+      el.innerHTML = `
+        <header>
+          <h1>${esc(p.nome)}</h1>
+          <p class="sub">${esc(nomes.esp[p.especialidade] || "")} · ${anos} ${anos === 1 ? "ano" : "anos"} de formado</p>
+          <p class="disp d-${esc(p.disponibilidade)}">${esc(nomes.disp[p.disponibilidade] || "")}</p>
+        </header>
+        <div id="contato" class="contato">
+          <button class="btn" id="ver">Ver contato</button>
+          <p class="ajuda">Nome completo, e-mail, WhatsApp${p.registro ? ", número do registro" : ""}${p.tem_portfolio ? " e portfólio" : ""} aparecem para empresas cadastradas (grátis).</p>
+        </div>
+        <dl>
+          <dt>Formação</dt><dd>${esc(p.formacao)}${p.instituicao ? ` · ${esc(p.instituicao)}` : ""} · ${p.ano_formacao}</dd>
+          ${p.registro ? `<dt>Registro</dt><dd>${esc(p.registro)} informado</dd>` : ""}
+          <dt>Onde atende</dt><dd>${local || "—"}</dd>
+          ${p.valor_referencia ? `<dt>Valor de referência</dt><dd>${esc(p.valor_referencia)}</dd>` : ""}
+        </dl>
+        ${p.resumo ? `<h2>Resumo</h2><p class="resumo">${esc(p.resumo)}</p>` : ""}
+        ${p.experiencias.length ? `<h2>Experiência executada${p.m2_total ? ` · ${m2(p.m2_total)} m² no total` : ""}</h2>
+          <table><thead><tr><th>Tipo</th><th>m²</th><th>Projetos</th></tr></thead><tbody>
+          ${p.experiencias.map((e) => `<tr><td>${esc(nomes.tipo[e.tipo] || e.tipo)}</td><td>${e.m2 ? m2(e.m2) : "—"}</td><td>${e.projetos || "—"}</td></tr>`).join("")}
+          </tbody></table>` : ""}
+        <h2>Softwares</h2><p class="chips">${p.softwares.map((s) => `<i>${esc(s)}</i>`).join("")}</p>
+        <h2>Serviços</h2><ul class="serv">${p.servicos.map((s) => `<li>${esc(nomes.serv[s] || s)}</li>`).join("")}</ul>
+        <p class="atual">Atualizado em ${esc(p.atualizado_em.split("-").reverse().join("/"))}. As informações são declaradas pelo profissional; confira o registro no conselho antes de contratar.</p>`;
+
+      document.getElementById("ver").addEventListener("click", async () => {
+        const c = document.getElementById("contato");
+        const r = await fetch("/api/contato?id=" + encodeURIComponent(id));
+        const d = await r.json().catch(() => ({}));
+        if (r.status === 401) { location.href = "/empresas/entrar/?volta=" + encodeURIComponent(location.pathname + location.search); return; }
+        if (!r.ok) { c.innerHTML = `<p class="erro">${esc(d.erro || "Não conseguimos carregar o contato.")}</p>`; return; }
+        const wa = d.whatsapp ? (d.whatsapp.startsWith("55") ? d.whatsapp : "55" + d.whatsapp) : "";
+        c.innerHTML = `<p class="nome-c">${esc(d.nome)}</p>
+          <p><a href="mailto:${esc(d.email)}">${esc(d.email)}</a></p>
+          ${wa ? `<p><a class="btn" href="https://wa.me/${esc(wa)}?text=${encodeURIComponent("Olá! Vi seu perfil no Canteiro de Vagas.")}" target="_blank" rel="noopener">Chamar no WhatsApp</a></p>` : ""}
+          ${d.registro ? `<p>Registro: ${esc(d.registro)}</p>` : ""}
+          ${d.portfolio_url ? `<p><a href="${esc(d.portfolio_url)}" target="_blank" rel="noopener nofollow">Abrir portfólio</a></p>` : ""}`;
+      });
+    });
+  }
+</script>
+
+<style>
+  .voltar { display: inline-block; margin-bottom: 14px; font-weight: 600; }
+  .ok { background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; padding: 14px 16px; border-radius: 12px; margin-bottom: 14px; font-weight: 600; }
+  .cartao { background: var(--branco); border: 1px solid var(--linha); border-radius: 16px; padding: 24px 20px; }
+  :global(#perfil h1) { margin: 0; font-size: clamp(1.6rem, 5vw, 2.2rem); }
+  :global(#perfil h2) { font-size: 1.05rem; margin: 22px 0 8px; }
+  :global(#perfil .sub) { margin: 4px 0 0; color: var(--suave); }
+  :global(#perfil .disp) { margin: 6px 0 0; font-weight: 700; font-size: .9rem; }
+  :global(#perfil .d-imediata), :global(#perfil .d-15dias) { color: #15803d; }
+  :global(#perfil .contato) { margin: 18px 0; padding: 16px; background: var(--fundo); border-radius: 12px; }
+  :global(#perfil .contato p) { margin: 6px 0; }
+  :global(#perfil .nome-c) { font-weight: 800; font-size: 1.05rem; }
+  :global(#perfil .ajuda) { color: var(--suave); font-size: .86rem; }
+  :global(#perfil .erro) { color: #b91c1c; font-weight: 600; }
+  :global(#perfil dl) { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0; }
+  :global(#perfil dt) { font-weight: 700; color: var(--suave); font-size: .9rem; }
+  :global(#perfil dd) { margin: 0; }
+  :global(#perfil .resumo) { white-space: pre-line; margin: 0; }
+  :global(#perfil table) { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  :global(#perfil th), :global(#perfil td) { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--linha); }
+  :global(#perfil .chips) { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+  :global(#perfil .chips i) { font-style: normal; font-size: .82rem; font-weight: 600; background: var(--fundo); border: 1px solid var(--linha); border-radius: 999px; padding: 4px 10px; }
+  :global(#perfil .serv) { margin: 0; padding-left: 20px; }
+  :global(#perfil .atual) { margin-top: 22px; font-size: .82rem; color: var(--suave); }
+  @media (max-width: 480px) { :global(#perfil dl) { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,141 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE, ESPECIALIDADES, rotulo } from "../../config";
+import tax from "../../../../data/taxonomia.json";
+import op from "../../../lib/opcoes-profissionais.json";
+const UFS = ["AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS","MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO"];
+const nomes = {
+  esp: Object.fromEntries(ESPECIALIDADES.map((e) => [e.slug, rotulo(e)])),
+  serv: Object.fromEntries(tax.categorias_projeto.map((c) => [c.slug, c.nome])),
+  disp: Object.fromEntries(op.disponibilidade.map((d) => [d.slug, d.nome])),
+};
+---
+<Base titulo={`Contrate engenheiros e arquitetos autônomos — ${SITE.nome}`}
+      descricao="Encontre projetistas, orçamentistas, engenheiros e arquitetos para terceirizar: filtre por área, softwares, anos de formado, m² executados e região.">
+  <section class="topo">
+    <div class="wrap">
+      <h1>Profissionais para <em>terceirizar</em></h1>
+      <p>Projetistas, orçamentistas, engenheiros e arquitetos autônomos. Filtre por softwares, experiência em m² e região.</p>
+      <div class="acoes">
+        <a class="btn" href="/profissionais/cadastrar/">Sou profissional: criar perfil</a>
+        <a class="btn sec" id="btn-emp" href="/empresas/entrar/?volta=/profissionais/">Sou empresa: entrar</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" style="padding-top:28px">
+    <div class="wrap">
+      <form id="filtros" class="filtros">
+        <select name="esp" aria-label="Área"><option value="">Todas as áreas</option>{ESPECIALIDADES.map((e) => <option value={e.slug}>{rotulo(e)}</option>)}</select>
+        <select name="servico" aria-label="Serviço"><option value="">Qualquer serviço</option>{tax.categorias_projeto.filter((c) => c.slug !== "outro").map((c) => <option value={c.slug}>{c.nome}</option>)}</select>
+        <select name="software" aria-label="Software"><option value="">Qualquer software</option>{op.softwares.map((s) => <option>{s}</option>)}</select>
+        <select name="uf" aria-label="Estado"><option value="">Todo o Brasil</option>{UFS.map((u) => <option>{u}</option>)}</select>
+        <select name="anos" aria-label="Tempo de formado"><option value="">Qualquer tempo de formado</option><option value="2">2+ anos de formado</option><option value="5">5+ anos</option><option value="10">10+ anos</option><option value="15">15+ anos</option></select>
+        <select name="tipo" aria-label="Tipo de projeto"><option value="">Qualquer tipo de projeto</option>{op.tipos_projeto.map((t) => <option value={t.slug}>{t.nome}</option>)}</select>
+        <select name="m2" aria-label="Área mínima executada"><option value="">Qualquer m² executado</option><option value="1000">1.000+ m²</option><option value="5000">5.000+ m²</option><option value="20000">20.000+ m²</option><option value="50000">50.000+ m²</option><option value="100000">100.000+ m²</option></select>
+        <select name="ordem" aria-label="Ordem"><option value="recentes">Mais recentes</option><option value="m2">Mais m² executados</option><option value="experiencia">Mais tempo de formado</option></select>
+        <label class="ck"><input type="checkbox" name="remoto" value="1" /> Atende a distância</label>
+        <label class="ck"><input type="checkbox" name="disp" value="1" /> Disponível em até 15 dias</label>
+        <label class="ck"><input type="checkbox" name="registro" value="1" /> Com CREA/CAU</label>
+      </form>
+      <p class="total" id="total" aria-live="polite"></p>
+      <ul class="grade" id="lista"></ul>
+      <div class="mais"><button class="btn sec" id="mais" hidden>Ver mais</button></div>
+      <div class="vazio" id="vazio" hidden>
+        <h2>Nenhum profissional com esses filtros</h2>
+        <p>Tente tirar algum filtro. A base é nova e cresce todo dia: se você é autônomo, cadastre-se e apareça aqui.</p>
+        <a class="btn" href="/profissionais/cadastrar/">Criar meu perfil</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<script is:inline define:vars={{ nomes }}>
+  {
+    const f = document.getElementById("filtros"), lista = document.getElementById("lista"), total = document.getElementById("total");
+    const mais = document.getElementById("mais"), vazio = document.getElementById("vazio");
+    const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+    const m2 = (n) => Number(n || 0).toLocaleString("pt-BR");
+    const ano = new Date().getFullYear();
+    let pagina = 1;
+
+    // filtros vindos da URL
+    const q = new URLSearchParams(location.search);
+    for (const [k, v] of q) { const el = f.elements[k]; if (!el) continue; if (el.type === "checkbox") el.checked = v === "1"; else el.value = v; }
+
+    const cartao = (p) => {
+      const anos = Math.max(0, ano - p.ano_formacao);
+      const local = p.remoto ? (p.cidade ? `${esc(p.cidade)}/${esc(p.uf)} · a distância` : "A distância") : `${esc(p.cidade)}/${esc(p.uf)}`;
+      return `<li class="prof"><a href="/profissionais/perfil/?id=${encodeURIComponent(p.id)}">
+        <span class="topo-c"><b class="nome">${esc(p.nome)}</b>${p.registro ? `<span class="reg">${esc(p.registro)}</span>` : ""}</span>
+        <span class="area">${esc(nomes.esp[p.especialidade] || p.formacao)} · ${anos} ${anos === 1 ? "ano" : "anos"} de formado</span>
+        ${p.m2_total ? `<span class="m2"><b>${m2(p.m2_total)} m²</b> executados</span>` : ""}
+        <span class="softs">${p.softwares.slice(0, 5).map((s) => `<i>${esc(s)}</i>`).join("")}${p.softwares.length > 5 ? `<i>+${p.softwares.length - 5}</i>` : ""}</span>
+        <span class="serv">${p.servicos.slice(0, 3).map((s) => esc(nomes.serv[s] || s)).join(" · ")}${p.servicos.length > 3 ? " …" : ""}</span>
+        <span class="rodape"><span>${local}</span><span class="disp d-${esc(p.disponibilidade)}">${esc(nomes.disp[p.disponibilidade] || "")}</span></span>
+      </a></li>`;
+    };
+
+    async function buscar(novo) {
+      if (novo) pagina = 1;
+      const params = new URLSearchParams();
+      for (const el of f.elements) {
+        if (!el.name) continue;
+        if (el.type === "checkbox") { if (el.checked) params.set(el.name, "1"); }
+        else if (el.value && !(el.name === "ordem" && el.value === "recentes")) params.set(el.name, el.value);
+      }
+      if (novo) history.replaceState(null, "", params.toString() ? "?" + params : location.pathname);
+      params.set("pagina", pagina);
+      total.textContent = "Buscando…";
+      try {
+        const r = await fetch("/api/profissionais?" + params);
+        const d = await r.json();
+        if (!r.ok) throw new Error(d.erro);
+        if (novo) lista.innerHTML = "";
+        lista.insertAdjacentHTML("beforeend", d.profissionais.map(cartao).join(""));
+        total.textContent = d.total ? `${d.total} ${d.total === 1 ? "profissional" : "profissionais"}` : "";
+        vazio.hidden = d.total > 0;
+        mais.hidden = pagina * d.por_pagina >= d.total;
+      } catch { total.textContent = "Não conseguimos carregar agora. Recarregue a página."; }
+    }
+    f.addEventListener("change", () => buscar(true));
+    f.addEventListener("submit", (e) => { e.preventDefault(); buscar(true); });
+    mais.addEventListener("click", () => { pagina++; buscar(false); });
+    buscar(true);
+
+    fetch("/api/empresa").then((r) => r.ok ? r.json() : null).then((e) => {
+      if (!e) return;
+      const b = document.getElementById("btn-emp");
+      b.textContent = "Entrou como " + e.nome; b.href = "/empresas/entrar/";
+    }).catch(() => {});
+  }
+</script>
+
+<style>
+  .topo { text-align: center; padding: 56px 0 36px; background: #f3f7fa; }
+  .topo h1 { font-size: clamp(1.9rem, 6vw, 2.8rem); margin: 0 0 12px; }
+  .topo h1 em { font-style: normal; color: var(--marca); }
+  .topo p { margin: 0 auto 22px; max-width: 600px; font-size: 1.05rem; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .filtros { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); margin-bottom: 14px; }
+  .filtros select { font: inherit; font-size: 15px; min-height: 46px; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 10px; background: var(--branco); }
+  .ck { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: .92rem; cursor: pointer; }
+  .ck input { accent-color: var(--marca); width: 18px; height: 18px; }
+  .total { color: var(--suave); font-weight: 600; margin: 6px 0 14px; }
+  .grade { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+  .prof a { display: grid; gap: 8px; height: 100%; box-sizing: border-box; padding: 18px; background: var(--branco); border: 1px solid var(--linha); border-radius: 14px; text-decoration: none; color: var(--tinta); }
+  .prof a:hover { border-color: var(--marca-borda); box-shadow: 0 6px 20px rgba(15, 23, 42, .06); }
+  .topo-c { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .nome { font-size: 1.1rem; }
+  .reg { font-size: .75rem; font-weight: 700; color: var(--marca-esc); background: #fdeaf3; border-radius: 999px; padding: 3px 8px; white-space: nowrap; }
+  .area { color: var(--suave); font-size: .9rem; }
+  .m2 { font-size: .95rem; }
+  .softs { display: flex; flex-wrap: wrap; gap: 6px; }
+  .softs i { font-style: normal; font-size: .78rem; font-weight: 600; background: var(--fundo); border: 1px solid var(--linha); border-radius: 999px; padding: 3px 9px; }
+  .serv { font-size: .86rem; color: var(--suave); }
+  .rodape { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: .82rem; color: var(--suave); border-top: 1px solid var(--linha); padding-top: 8px; margin-top: auto; }
+  .disp { font-weight: 700; }
+  .d-imediata, .d-15dias { color: #15803d; }
+  .mais { text-align: center; margin-top: 20px; }
+  .vazio { text-align: center; padding: 40px 16px; background: var(--fundo); border-radius: 16px; }
+</style>

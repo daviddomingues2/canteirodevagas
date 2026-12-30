@@ -1,0 +1,85 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE } from "../../config";
+---
+<Base titulo={`Acesso de empresas — ${SITE.nome}`} descricao="Entre como empresa para ver o contato de engenheiros e arquitetos autônomos.">
+  <meta slot="head" name="robots" content="noindex" />
+  {SITE.turnstileSiteKey && <script slot="head" src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+  <section class="secao">
+    <div class="wrap estreito">
+      <div id="logado" class="cartao" hidden>
+        <h1>Você entrou como <span id="emp-nome"></span></h1>
+        <p>Já pode ver o contato dos profissionais.</p>
+        <a class="btn" href="/profissionais/">Buscar profissionais</a>
+        <button class="sair" id="sair">Sair</button>
+      </div>
+      <form id="fe" class="cartao" novalidate hidden>
+        <h1>Acesso de empresas</h1>
+        <p>Sem senha: digite o e-mail e mandamos um link de acesso. Grátis.</p>
+        <label>E-mail da empresa *<input name="email" type="email" required maxlength="200" autocomplete="email" /></label>
+        <div id="novo" hidden>
+          <p class="ajuda">Primeiro acesso: conte quem é a empresa.</p>
+          <label>Nome da empresa *<input name="nome" maxlength="100" autocomplete="organization" /></label>
+          <label>CNPJ<input name="cnpj" maxlength="20" inputmode="numeric" placeholder="Opcional" /></label>
+          <label>Seu nome *<input name="responsavel" maxlength="80" autocomplete="name" /></label>
+        </div>
+        {SITE.turnstileSiteKey && <div class="cf-turnstile" data-sitekey={SITE.turnstileSiteKey} data-language="pt-br"></div>}
+        <button class="btn grande" type="submit">Receber link de acesso</button>
+        <p class="msg" role="status" hidden></p>
+      </form>
+    </div>
+  </section>
+</Base>
+
+<script is:inline>
+  {
+    const q = new URLSearchParams(location.search);
+    const volta = q.get("volta") || "/profissionais/";
+    const f = document.getElementById("fe"), logado = document.getElementById("logado");
+    const msg = f.querySelector(".msg"), btn = f.querySelector('button[type="submit"]'), novo = document.getElementById("novo");
+    const mostrar = (t, tipo) => { msg.textContent = t; msg.className = "msg " + tipo; msg.hidden = false; };
+    const erros = { link: "Esse link não vale mais. Peça outro.", expirado: "O link expirou (vale 1 hora). Peça outro.", bloqueada: "Este acesso está suspenso." };
+
+    fetch("/api/empresa").then((r) => r.ok ? r.json() : null).then((e) => {
+      if (e) { document.getElementById("emp-nome").textContent = e.nome; logado.hidden = false; }
+      else { f.hidden = false; if (erros[q.get("erro")]) mostrar(erros[q.get("erro")], "erro"); }
+    });
+    document.getElementById("sair").addEventListener("click", async () => { await fetch("/api/empresa", { method: "DELETE" }); location.reload(); });
+
+    f.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const v = (n) => f[n].value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v("email"))) { f.email.focus(); return mostrar("Digite um e-mail válido.", "erro"); }
+      const token = f.querySelector('[name="cf-turnstile-response"]')?.value;
+      if (f.querySelector(".cf-turnstile") && !token) return mostrar("Conclua a verificação de segurança.", "erro");
+      btn.disabled = true; btn.textContent = "Enviando…";
+      try {
+        const r = await fetch("/api/empresa", { method: "POST", headers: { "content-type": "application/json" },
+          body: JSON.stringify({ email: v("email"), nome: v("nome"), cnpj: v("cnpj"), responsavel: v("responsavel"), volta, token }) });
+        const d = await r.json().catch(() => ({}));
+        if (r.ok) { f.innerHTML = `<p class="msg ok" style="font-size:1.1rem">Enviamos o link de acesso para ${v("email").replace(/[<>&"]/g, "")}. Ele vale por 1 hora.</p><p class="ajuda" style="text-align:center">Não chegou? Olhe a caixa de spam ou promoções.</p>`; return; }
+        if (d.novo) { novo.hidden = false; f.nome.focus(); }
+        mostrar(d.erro || "Não conseguimos enviar agora.", "erro");
+        window.turnstile?.reset();
+      } catch { mostrar("Sem conexão. Tente de novo.", "erro"); }
+      btn.disabled = false; btn.textContent = "Receber link de acesso";
+    });
+  }
+</script>
+
+<style>
+  .cartao { background: var(--branco); border: 1px solid var(--linha); border-radius: 16px; padding: 24px 20px; display: grid; gap: 14px; }
+  .cartao h1 { margin: 0; font-size: clamp(1.5rem, 5vw, 2rem); }
+  .cartao p { margin: 0; }
+  .cartao label { display: grid; gap: 6px; font-weight: 700; font-size: .92rem; }
+  .cartao input { font: inherit; font-size: 16px; font-weight: 400; min-height: 48px; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 10px; }
+  .cartao[hidden] { display: none; }
+  #novo { display: grid; gap: 14px; }
+  #novo[hidden] { display: none; }
+  .ajuda { color: var(--suave); font-size: .9rem; }
+  .btn.grande { width: 100%; min-height: 54px; }
+  .msg { font-weight: 600; text-align: center; }
+  .msg.ok { color: var(--marca-esc); }
+  .msg.erro { color: #b91c1c; }
+  .sair { background: none; border: 0; color: var(--suave); text-decoration: underline; cursor: pointer; font: 600 .92rem var(--fonte); justify-self: start; }
+</style>
