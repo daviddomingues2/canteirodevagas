@@ -49,7 +49,7 @@ const nomes = {
         </header>
         <div id="contato" class="contato">
           <button class="btn" id="ver">Ver contato</button>
-          <p class="ajuda">Nome completo, e-mail, WhatsApp${p.registro ? ", número do registro" : ""}${p.tem_portfolio ? " e portfólio" : ""} aparecem para empresas cadastradas (grátis).</p>
+          <p class="ajuda">${(() => { const it = ["Nome completo", "e-mail", "WhatsApp"]; if (p.registro) it.push("número do registro"); if (p.tem_portfolio) it.push("portfólio"); return it.slice(0, -1).join(", ") + " e " + it[it.length - 1]; })()} aparecem para empresas cadastradas (grátis).</p>
         </div>
         <dl>
           <dt>Formação</dt><dd>${esc(p.formacao)}${p.instituicao ? ` · ${esc(p.instituicao)}` : ""} · ${p.ano_formacao}</dd>
