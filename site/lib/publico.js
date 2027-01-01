@@ -24,5 +24,6 @@ export function perfilPublico(r) {
     ufs_atendidas: j(r.ufs_atendidas),
     disponibilidade: r.disponibilidade,
     atualizado_em: (r.atualizado_em || "").slice(0, 10),
+    destaque: !!(r.destaque_ate && r.destaque_ate > new Date().toISOString()),
   };
 }

@@ -1,0 +1,156 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE, ESPECIALIDADES, rotulo } from "../config";
+import { projetos, localProjeto } from "../lib/projetos";
+const abertos = [...projetos].sort((a, b) => String(b.publicado_em).localeCompare(String(a.publicado_em))).slice(0, 4);
+const nomesEsp = Object.fromEntries(ESPECIALIDADES.map((e) => [e.slug, rotulo(e)]));
+const faq = [
+  ["Quanto custa?", "Nada, para os dois lados. Empresa publica projeto e vê o contato dos profissionais de graça, e o profissional cria o perfil de graça. O Canteiro não cobra comissão sobre o serviço: vocês combinam valor e pagamento direto."],
+  ["Como a empresa vê o contato do profissional?", "Entra com o e-mail da empresa, sem senha: mandamos um link de acesso. Depois disso, o botão \"Ver contato\" mostra nome completo, e-mail, WhatsApp, registro e portfólio."],
+  ["Como o profissional aparece na busca?", "Preenche o perfil com formação, registro no CREA ou CAU, softwares, m² executados e região, e confirma o e-mail. O perfil entra na busca na hora."],
+  ["O Canteiro confere as informações?", "Não. Os dados são declarados pelo profissional. Antes de contratar, confira o registro no conselho e peça o portfólio."],
+];
+---
+<Base titulo={`Contrate engenheiros e arquitetos autônomos — ${SITE.nome}`}
+      descricao="Precisa terceirizar um levantamento, orçamento, projeto complementar ou laudo? Encontre engenheiros e arquitetos autônomos ou publique sua demanda de graça.">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage",
+    mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) })} />
+
+  <section class="hero-c">
+    <div class="wrap">
+      <p class="selo">Sem comissão · grátis para os dois lados</p>
+      <h1>Precisa terceirizar? <em>Encontre um profissional.</em></h1>
+      <p class="lead">Levantamento, orçamento, projeto complementar, BIM, laudo. Engenheiros e arquitetos autônomos filtrados por softwares, experiência em m² e região.</p>
+      <div class="caminhos">
+        <div class="caminho">
+          <h2>Quero contratar</h2>
+          <p>Sou construtora, escritório ou engenheiro e preciso de alguém para uma parte do trabalho.</p>
+          <a class="btn" href="/profissionais/">Buscar profissionais</a>
+          <a class="btn sec" href="/projetos/publicar/">Publicar um projeto</a>
+        </div>
+        <div class="caminho">
+          <h2>Sou profissional</h2>
+          <p>Sou autônomo e quero ser encontrado por quem contrata, ou pegar projetos pontuais.</p>
+          <a class="btn" href="/profissionais/cadastrar/">Criar meu perfil grátis</a>
+          <a class="btn sec" href="/projetos/">Ver projetos abertos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao">
+    <div class="wrap">
+      <div class="cab-sec"><h2>Profissionais cadastrados</h2><a href="/profissionais/">Ver todos e filtrar →</a></div>
+      <ul class="grade-p" id="ultimos"><li class="carregando">Carregando…</li></ul>
+    </div>
+  </section>
+
+  <section class="secao cinza">
+    <div class="wrap">
+      <div class="cab-sec"><h2>Projetos abertos</h2><a href="/projetos/">Ver todos →</a></div>
+      {abertos.length ? (
+        <ul class="projs">
+          {abertos.map((p) => (
+            <li><a href={`/projetos/${p.slug}/`}>
+              <span class="cat">{p.categoria_nome}</span>
+              <b>{p.titulo}</b>
+              <span class="meta">{localProjeto(p)}{p.orcamento ? ` · ${p.orcamento}` : ""}</span>
+            </a></li>
+          ))}
+        </ul>
+      ) : (
+        <p>Nenhum projeto aberto agora. <a href="/projetos/publicar/">Publique o primeiro</a>.</p>
+      )}
+    </div>
+  </section>
+
+  <section class="secao">
+    <div class="wrap">
+      <h2 class="centro">Como funciona</h2>
+      <div class="dois">
+        <div>
+          <h3>Para quem contrata</h3>
+          <ol>
+            <li>Filtre por área, serviço, software, m² executados e estado.</li>
+            <li>Entre com o e-mail da empresa e veja o contato.</li>
+            <li>Chame no WhatsApp e combine direto. Ou publique o projeto e receba propostas.</li>
+          </ol>
+        </div>
+        <div>
+          <h3>Para o profissional</h3>
+          <ol>
+            <li>Crie o perfil com formação, registro, softwares e experiência.</li>
+            <li>Apareça na busca das empresas e nos projetos da sua área.</li>
+            <li>Receba o contato e feche o serviço sem pagar comissão.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao cinza">
+    <div class="wrap estreito">
+      <h2 class="centro">Perguntas frequentes</h2>
+      {faq.map(([q, a]) => <details class="faq"><summary>{q}</summary><p>{a}</p></details>)}
+    </div>
+  </section>
+</Base>
+
+<script is:inline define:vars={{ nomesEsp }}>
+  {
+    const ul = document.getElementById("ultimos");
+    const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+    const ano = new Date().getFullYear();
+    fetch("/api/profissionais?ordem=recentes").then((r) => r.json()).then((d) => {
+      const lista = (d.profissionais || []).slice(0, 6);
+      if (!lista.length) {
+        ul.outerHTML = '<div class="vazio-p"><p>Os primeiros profissionais estão se cadastrando agora.</p><a class="btn" href="/profissionais/cadastrar/">Seja um dos primeiros</a></div>';
+        return;
+      }
+      ul.innerHTML = lista.map((p) => {
+        const anos = Math.max(0, ano - p.ano_formacao);
+        return `<li><a href="/profissionais/perfil/?id=${encodeURIComponent(p.id)}">
+          <b>${esc(p.nome)}</b>${p.registro ? ` <span class="reg">${esc(p.registro)}</span>` : ""}
+          <span>${esc(nomesEsp[p.especialidade] || p.formacao)} · ${anos} ${anos === 1 ? "ano" : "anos"} de formado</span>
+          <span class="softs">${p.softwares.slice(0, 4).map(esc).join(" · ")}</span>
+          <span class="loc">${p.remoto ? "Atende a distância" : esc(p.cidade + "/" + p.uf)}</span>
+        </a></li>`;
+      }).join("");
+    }).catch(() => { ul.innerHTML = '<li><a href="/profissionais/">Ver profissionais</a></li>'; });
+  }
+</script>
+
+<style is:global>
+  .hero-c { background: linear-gradient(180deg, #fff7fb 0%, #f3f7fa 100%); padding: 56px 0 48px; text-align: center; }
+  .hero-c .selo { display: inline-block; margin: 0 0 14px; padding: 6px 14px; border-radius: 999px; background: #fdeaf3; color: var(--marca-esc); font-weight: 700; font-size: .85rem; }
+  .hero-c h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; margin: 0 0 14px; }
+  .hero-c h1 em { font-style: normal; color: var(--marca); display: block; }
+  .hero-c .lead { max-width: 620px; margin: 0 auto 30px; font-size: 1.08rem; }
+  .caminhos { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); max-width: 860px; margin: 0 auto; text-align: left; }
+  .caminho { background: var(--branco); border: 1px solid var(--linha); border-radius: 18px; padding: 24px; display: grid; gap: 10px; align-content: start; box-shadow: 0 8px 28px rgba(15, 23, 42, .06); }
+  .caminho h2 { margin: 0; font-size: 1.35rem; }
+  .caminho p { margin: 0 0 6px; color: var(--suave); }
+  .caminho .btn { width: 100%; box-sizing: border-box; }
+  .cab-sec { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .cab-sec h2 { margin: 0; }
+  .cab-sec a { font-weight: 700; }
+  .grade-p { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+  .grade-p a { display: grid; gap: 4px; padding: 16px; border: 1px solid var(--linha); border-radius: 14px; background: var(--branco); color: var(--tinta); text-decoration: none; height: 100%; box-sizing: border-box; }
+  .grade-p a:hover { border-color: var(--marca-borda); }
+  .grade-p span { font-size: .88rem; color: var(--suave); }
+  .grade-p .reg { display: inline; font-size: .72rem; font-weight: 700; color: var(--marca-esc); background: #fdeaf3; border-radius: 999px; padding: 2px 7px; }
+  .grade-p .carregando { color: var(--suave); }
+  .vazio-p { text-align: center; padding: 28px 16px; border: 1px dashed var(--linha); border-radius: 14px; }
+  .vazio-p p { margin: 0 0 14px; }
+  .projs { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .projs a { display: grid; gap: 4px; padding: 16px; background: var(--branco); border: 1px solid var(--linha); border-radius: 14px; color: var(--tinta); text-decoration: none; }
+  .projs .cat { font-size: .78rem; font-weight: 700; color: var(--marca-esc); text-transform: uppercase; letter-spacing: .03em; }
+  .projs .meta { font-size: .88rem; color: var(--suave); }
+  .centro { text-align: center; margin-top: 0; }
+  .dois { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+  .dois h3 { margin: 0 0 8px; }
+  .dois ol { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+  .faq { background: var(--branco); border: 1px solid var(--linha); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; }
+  .faq summary { font-weight: 700; cursor: pointer; }
+  .faq p { margin: 10px 0 0; }
+</style>

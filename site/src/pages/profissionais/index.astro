@@ -66,8 +66,8 @@ const nomes = {
     const cartao = (p) => {
       const anos = Math.max(0, ano - p.ano_formacao);
       const local = p.remoto ? (p.cidade ? `${esc(p.cidade)}/${esc(p.uf)} · a distância` : "A distância") : `${esc(p.cidade)}/${esc(p.uf)}`;
-      return `<li class="prof"><a href="/profissionais/perfil/?id=${encodeURIComponent(p.id)}">
-        <span class="topo-c"><b class="nome">${esc(p.nome)}</b>${p.registro ? `<span class="reg">${esc(p.registro)}</span>` : ""}</span>
+      return `<li class="prof${p.destaque ? " destaque" : ""}"><a href="/profissionais/perfil/?id=${encodeURIComponent(p.id)}">
+        <span class="topo-c"><b class="nome">${esc(p.nome)}${p.destaque ? ' <span class="tag-d">Destaque</span>' : ""}</b>${p.registro ? `<span class="reg">${esc(p.registro)}</span>` : ""}</span>
         <span class="area">${esc(nomes.esp[p.especialidade] || p.formacao)} · ${anos} ${anos === 1 ? "ano" : "anos"} de formado</span>
         ${p.m2_total ? `<span class="m2"><b>${m2(p.m2_total)} m²</b> executados</span>` : ""}
         <span class="softs">${p.softwares.slice(0, 5).map((s) => `<i>${esc(s)}</i>`).join("")}${p.softwares.length > 5 ? `<i>+${p.softwares.length - 5}</i>` : ""}</span>
@@ -136,6 +136,8 @@ const nomes = {
   .rodape { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: .82rem; color: var(--suave); border-top: 1px solid var(--linha); padding-top: 8px; margin-top: auto; }
   .disp { font-weight: 700; }
   .d-imediata, .d-15dias { color: #15803d; }
+  .prof.destaque a { border: 2px solid var(--marca); }
+  .tag-d { font-size: .7rem; font-weight: 800; color: #fff; background: var(--marca); border-radius: 999px; padding: 2px 8px; vertical-align: middle; }
   .mais { text-align: center; margin-top: 20px; }
   .mais .btn[hidden], .vazio[hidden] { display: none; }
   .vazio { text-align: center; padding: 40px 16px; background: var(--fundo); border-radius: 16px; }

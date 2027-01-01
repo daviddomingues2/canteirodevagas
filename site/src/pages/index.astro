@@ -41,6 +41,17 @@ const empresas = vagas.filter((v) => v.logo && v.empresa !== "Confidencial" && !
     </div>
   </section>
 
+  <section class="faixa-contratar">
+    <div class="wrap">
+      <div>
+        <h2>Precisa terceirizar? Encontre um profissional.</h2>
+        <p>Projetistas, orçamentistas, engenheiros e arquitetos autônomos. Grátis e sem comissão.</p>
+      </div>
+      <a class="btn" href="/contratar/">Quero contratar</a>
+      <a class="btn sec" href="/profissionais/cadastrar/">Sou profissional</a>
+    </div>
+  </section>
+
   <section class="secao cinza">
     <div class="wrap">
       <div class="titulo-secao"><h2>Como funciona</h2></div>
@@ -58,6 +69,14 @@ const empresas = vagas.filter((v) => v.logo && v.empresa !== "Confidencial" && !
 </Base>
 
 <style>
+  .faixa-contratar { background: #811841; color: #fff; padding: 32px 0; }
+  .faixa-contratar .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; }
+  .faixa-contratar .wrap > div { flex: 1 1 340px; }
+  .faixa-contratar h2 { color: #fff; margin: 0 0 4px; font-size: clamp(1.3rem, 4vw, 1.7rem); }
+  .faixa-contratar p { margin: 0; color: #f6d3e3; }
+  .faixa-contratar .btn.sec { background: transparent; color: #fff; border-color: rgba(255,255,255,.5); }
+  .faixa-contratar .btn.sec:hover { background: rgba(255,255,255,.1); }
+
   .hero { text-align: center; padding: 64px 0 64px; background: #f3f5f9; }
   .hero h1 { font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1.04; margin: 0 0 22px; font-weight: 800; letter-spacing: -0.03em; }
   .hero h1 em { font-style: normal; color: var(--marca); display: block; }

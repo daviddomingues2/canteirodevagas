@@ -32,7 +32,9 @@ export async function onRequestGet({ request, env }) {
   const q = txt(s.get("q"), 60).toLowerCase();
   if (q) add("(lower(resumo) LIKE ? OR lower(formacao) LIKE ? OR lower(softwares) LIKE ?)", `%${q}%`, `%${q}%`, `%${q}%`);
 
-  const ordem = { m2: "m2_total DESC", experiencia: "ano_formacao ASC", recentes: "atualizado_em DESC" }[s.get("ordem")] || "atualizado_em DESC";
+  // perfis em destaque (plano Pro, quando existir) vêm primeiro em qualquer ordem
+  const destaque = `(COALESCE(destaque_ate, '') > '${new Date().toISOString()}') DESC, `;
+  const ordem = destaque + ({ m2: "m2_total DESC", experiencia: "ano_formacao ASC", recentes: "atualizado_em DESC" }[s.get("ordem")] || "atualizado_em DESC");
   const pagina = Math.max(1, parseInt(s.get("pagina")) || 1);
   const where = onde.join(" AND ");
   const [total, linhas] = await env.DB.batch([
