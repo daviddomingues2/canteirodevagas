@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import VagaItem from "../../components/VagaItem.astro";
 import Alerta from "../../components/Alerta.astro";
+import CadastroRapido from "../../components/CadastroRapido.astro";
 import { SITE } from "../../config";
 import { vagas, type Vaga, dataLonga, iniciais, rotuloVaga } from "../../lib/vagas";
 import { CONTEUDO, trecho } from "../../lib/conteudo";
@@ -49,6 +50,7 @@ const ld = {
 const temDescricao = true;
 ---
 <Base titulo={`${v.titulo} — ${v.empresa} | ${SITE.nome}`} descricao={descricaoMeta}>
+  {SITE.turnstileSiteKey && <script slot="head" src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
   {temDescricao && <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />}
   <article class="secao">
     <div class="wrap estreito">
@@ -74,6 +76,8 @@ const temDescricao = true;
         {v.prazo && <li><span>Inscrições até</span>{dataLonga(v.prazo)}</li>}
         {v.pcd && <li><span>PcD</span>Vaga também para PcD</li>}
       </ul>
+
+      <CadastroRapido esp={v.especialidade_slug} rotulo={rotuloVaga(v)} uf={v.modelo === "Remoto" ? "" : v.uf} />
 
       <div class="descricao">
         <section>

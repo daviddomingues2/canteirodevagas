@@ -1,0 +1,66 @@
+---
+// Cadastro rápido nos alertas, no topo da página da vaga (para quem chega por um link compartilhado).
+// Já vem com a área e o estado da vaga; a pessoa só digita nome e e-mail.
+import { SITE } from "../config";
+interface Props { esp: string; rotulo: string; uf?: string }
+const { esp, rotulo, uf = "" } = Astro.props;
+const UFS = ["AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS","MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO"];
+---
+<form class="rapido" id="cad-rapido" novalidate data-esp={esp}>
+  <p class="tit">Receba vagas de <b>{rotulo}</b> no seu e-mail</p>
+  <p class="sub">1 e-mail por dia no máximo, grátis. Cancele com 1 clique.</p>
+  <div class="campos">
+    <input name="nome" required autocomplete="given-name" placeholder="Primeiro nome" maxlength="60" aria-label="Primeiro nome" />
+    <input name="email" type="email" required autocomplete="email" placeholder="seu@email.com" maxlength="200" aria-label="E-mail" />
+    <select name="uf" aria-label="Estado">
+      <option value="">Todo o Brasil</option>
+      {UFS.map((u) => <option value={u} selected={u === uf}>{u}</option>)}
+    </select>
+  </div>
+  {SITE.turnstileSiteKey && <div class="cf-turnstile" data-sitekey={SITE.turnstileSiteKey} data-language="pt-br" data-size="flexible"></div>}
+  <button class="btn" type="submit">Quero receber vagas</button>
+  <p class="msg" role="status" hidden></p>
+</form>
+
+<style>
+  .rapido { margin: 18px 0 8px; padding: 18px; border: 2px solid var(--marca); border-radius: 14px; background: #fff7fb; display: grid; gap: 10px; }
+  .tit { margin: 0; font-weight: 700; font-size: 1.05rem; color: var(--tinta); }
+  .sub { margin: -6px 0 0; font-size: .88rem; color: var(--suave); }
+  .campos { display: grid; gap: 8px; grid-template-columns: 1fr 1.4fr 110px; }
+  .rapido input, .rapido select { font: inherit; font-size: 16px; min-height: 48px; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; min-width: 0; box-sizing: border-box; width: 100%; }
+  .rapido .btn { width: 100%; min-height: 50px; }
+  .msg { margin: 0; font-weight: 600; text-align: center; }
+  .msg.erro { color: #b91c1c; }
+  @media (max-width: 560px) { .campos { grid-template-columns: 1fr 1fr; } .campos input[type=email] { grid-column: 1 / -1; order: -1; } }
+</style>
+
+<script is:inline>
+  {
+    const f = document.getElementById("cad-rapido");
+    const msg = f.querySelector(".msg"), btn = f.querySelector('button[type="submit"]');
+    const mostrar = (t) => { msg.textContent = t; msg.className = "msg erro"; msg.hidden = false; };
+    f.addEventListener("input", () => { msg.hidden = true; });
+    f.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const nome = f.nome.value.trim(), email = f.email.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { f.email.focus(); return mostrar("Digite um e-mail válido."); }
+      if (!nome) { f.nome.focus(); return mostrar("Digite seu primeiro nome."); }
+      const token = f.querySelector('[name="cf-turnstile-response"]')?.value;
+      if (f.querySelector(".cf-turnstile") && !token) return mostrar("Aguarde a verificação de segurança e tente de novo.");
+      const dados = { nome, email, especialidades: [f.dataset.esp], modelos: [], estados: f.uf.value ? [f.uf.value] : [], projetos: true };
+      btn.disabled = true; btn.textContent = "Enviando…";
+      try {
+        const r = await fetch("/api/inscrever", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ...dados, token }) });
+        const d = await r.json().catch(() => ({}));
+        if (r.ok) {
+          try { sessionStorage.setItem("cv-cadastro", JSON.stringify({ ...dados, assinado: d.assinado })); } catch {}
+          location.href = "/cadastrar/confirme/";
+          return;
+        }
+        mostrar(d.erro || "Não conseguimos cadastrar agora. Tente de novo.");
+        window.turnstile?.reset(f.querySelector(".cf-turnstile"));
+      } catch { mostrar("Sem conexão. Tente de novo."); }
+      btn.disabled = false; btn.textContent = "Quero receber vagas";
+    });
+  }
+</script>
