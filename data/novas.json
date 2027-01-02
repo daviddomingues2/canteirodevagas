@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2027-01-02T00:07-03:00",
- "total": 584,
+ "atualizado_em": "2027-01-02T03:07-03:00",
+ "total": 606,
  "novas": [
   {
    "titulo": "Engenheiro / Custos - Obras de infraestrutura ",
@@ -22,8 +22,8 @@
    "funcao_slug": "orcamento",
    "funcao": "Orçamento e custos",
    "slug": "engenheiro-custos-obras-de-infraestrutura-grupo-htb-12912245",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -60,8 +60,8 @@
    "funcao_slug": "projetos",
    "funcao": "Projetos",
    "slug": "pessoa-engenheira-de-projetos-timenow-12973330",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -98,8 +98,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-eletricista-grupo-sereng-12966172",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -136,8 +136,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-de-seguranca-do-trabalho-confidencial-13059895",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -173,8 +173,8 @@
    "funcao_slug": "planejamento",
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-de-planejamento-vinci-1242698090025537214",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--7828669528908934796",
@@ -196,8 +196,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-de-seguranca-do-trabalho-hibrido-capco-7828669528908934796",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-7713423586889417572",
@@ -219,31 +219,100 @@
    "funcao_slug": "planejamento",
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-de-planejamento-hibrido-santos-sp-capco-7713423586889417572",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
-   "id": "jooble--5291253288204359778",
-   "titulo": "Engenheiro Civil",
-   "empresa": "Caderno Nacional",
-   "cidade": "Jaguarari",
-   "uf": "BA",
+   "id": "jooble--892583619122939946",
+   "titulo": "Engenheiro civil",
+   "empresa": "UKA reforma",
+   "cidade": "São Paulo",
+   "uf": "SP",
    "modelo": "",
-   "contrato": "",
+   "contrato": "CLT",
    "pcd": false,
-   "publicada_em": "2027-01-01",
-   "url": "https://br.jooble.org/jdp/-5291253288204359778",
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/-892583619122939946",
    "salario": "",
    "fonte": "Jooble",
-   "resumo": "Engenheiro Civil - Detalhes da Vaga. ● O(a) profissional será responsável por coordenar a equipe, acompanhar a execução das atividades em campo e garantir que os prazos, custos, padrões de qualidade e segurança sejam rigorosamente atendidos. ●ResponsabilidadesGerenciar...",
+   "resumo": "... Engenheiro Civil — Responsável Técnico e Gestão de Obras UKA Reforma | São Paulo/SP | Presencial | Início imediato (JANEIRO) A UKA Reforma é uma construtora especializada em reformas completas de casas e apartamentos , atuando principalmente no modelo de empreitada...",
    "area": "engenharia",
    "especialidade_slug": "civil",
    "especialidade": "Civil",
    "funcao_slug": "outras",
    "funcao": "Outras funções",
-   "slug": "engenheiro-civil-caderno-nacional-5291253288204359778",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "slug": "engenheiro-civil-uka-reforma-892583619122939946",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble-6485664700303395923",
+   "titulo": "Engenheiro civil",
+   "empresa": "Construtora Novolar",
+   "cidade": "Indaiatuba",
+   "uf": "SP",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/6485664700303395923",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "...Belo Horizonte, especializada em empreendimentos imobiliários residenciais e comerciais de alto padrão em MG, RJ e SP. Vaga: ENGENHEIRO CIVIL (Indaiatuba-SP) RESPONSABILIDADES / ATIVIDADES: O profissional será responsável pelo gerenciamento de todas as...",
+   "area": "engenharia",
+   "especialidade_slug": "civil",
+   "especialidade": "Civil",
+   "funcao_slug": "outras",
+   "funcao": "Outras funções",
+   "slug": "engenheiro-civil-construtora-novolar-6485664700303395923",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble--1849819797307626724",
+   "titulo": "Engenheiro Civil - Estruturas, Fundações e Geotecnia",
+   "empresa": "Capitani Engenheiros",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/-1849819797307626724",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "...interface técnica com projetistas e demais disciplinas de engenharia. Requisitos obrigatórios Formação superior em Engenharia Civil; CREA ativo; Experiência sugerida de, no mínimo, 8 anos em obras civis de infraestrutura; Sólidos conhecimentos em concreto...",
+   "area": "engenharia",
+   "especialidade_slug": "civil",
+   "especialidade": "Civil",
+   "funcao_slug": "outras",
+   "funcao": "Outras funções",
+   "slug": "engenheiro-civil-estruturas-fundacoes-e-geotecnia-capitani-engenheiros-1849819797307626724",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble--3988154399118624509",
+   "titulo": "Engenheiro Civil - Hidrossanitário - Especialista em BIM",
+   "empresa": "Vega Engenharia e Arquitetura",
+   "cidade": "Joinville",
+   "uf": "SC",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/-3988154399118624509",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "***VAGA PRESENCIAL PARA JOINVILLE/SC*** Contrata-se engenheiro( a) projetista para instalações hidrossanitárias especialista em BIM, com experiência em softwares de projeto de instalações, Auto cad, Revit, Builder, com experiência no desenvolvimento de projetos industriais...",
+   "area": "engenharia",
+   "especialidade_slug": "civil",
+   "especialidade": "Civil",
+   "funcao_slug": "bim",
+   "funcao": "BIM e compatibilização",
+   "slug": "engenheiro-civil-hidrossanitario-especialista-em-bim-vega-engenharia-e-3988154399118624509",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-4245873385526493915",
@@ -265,8 +334,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-civil-caderno-nacional-4245873385526493915",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--4442400461247604232",
@@ -288,8 +357,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-civil-em-sao-paulo-caderno-nacional-4442400461247604232",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--5228808211522595280",
@@ -311,54 +380,77 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-a-civil-employer-not-named-pandape-brazil-5228808211522595280",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
-   "id": "jooble--2845491136226491137",
-   "titulo": "Engenheiro Civil",
-   "empresa": "Pró Mais Gestão - Inteligência em Pessoas",
-   "cidade": "Rio do Sul",
-   "uf": "SC",
+   "id": "jooble-2667861306929160775",
+   "titulo": "Engenheiro Eletricista Sênior para Comissionamento de Obras",
+   "empresa": "B2DC Engenharia",
+   "cidade": "São Paulo",
+   "uf": "SP",
    "modelo": "",
-   "contrato": "",
+   "contrato": "CLT",
    "pcd": false,
-   "publicada_em": "2026-12-17",
-   "url": "https://br.jooble.org/jdp/-2845491136226491137",
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/2667861306929160775",
    "salario": "",
    "fonte": "Jooble",
-   "resumo": "...Estamos com oportunidade para Engenheiro(a) Civil! Empresa do segmento de construção civil, localizada em Rio do Sul/SC, busca um(a) profissional para atuar no acompanhamento técnico e administrativo de obras públicas, com foco na elaboração de aditivos contratuais,...",
+   "resumo": "...Responsabilidades Coordenar a equipe de engenheiros de comissionamento. Inspecionar em campo equipamentos e instalações, com a finalidade de verificar a conformidade aos projetos e especificações. Realizar inspeções e testes em fábrica dos equipamentos que serão...",
    "area": "engenharia",
-   "especialidade_slug": "civil",
-   "especialidade": "Civil",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-civil-pro-mais-gestao-inteligencia-em-pessoas-2845491136226491137",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "especialidade_slug": "eletrica",
+   "especialidade": "Elétrica",
+   "funcao_slug": "obras",
+   "funcao": "Obras e execução",
+   "slug": "engenheiro-eletricista-senior-para-comissionamento-de-obras-b2dc-engenharia-2667861306929160775",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
-   "id": "jooble-3269436917791880091",
-   "titulo": "Engenheiro Segurança do Trabalho - Home Office",
-   "empresa": "Capco",
-   "cidade": "",
-   "uf": "",
+   "id": "jooble-4781448402253401274",
+   "titulo": "Engenheira Eletricista - ATO | Exclusiva para Mulheres (242)",
+   "empresa": "TRACTEBEL",
+   "cidade": "Vitória",
+   "uf": "ES",
    "modelo": "",
-   "contrato": "",
+   "contrato": "CLT",
    "pcd": false,
-   "publicada_em": "2026-12-18",
-   "url": "https://br.jooble.org/jdp/3269436917791880091",
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/4781448402253401274",
    "salario": "",
    "fonte": "Jooble",
-   "resumo": "Analista de SMS com foco em Saúde e Segurança (Engº Segurança do Trabalho) EXPERIÊNCIA ~experiência após formação em engenharia de segurança do trabalho, atuando na área de segurança do trabalho em empresas do setor de óleo e gás, com experiência comprovada em vigilância...",
+   "resumo": "...deixar um legado de engenharia do qual nos orgulhamos — e buscamos talentos que queiram fazer parte dessa transformação como Engenheira Eletricista - ATO. ATRIBUIÇÕES DO CARGO: Analisar e aprovar projetos executivos de engenharia, verificando sua conformidade...",
    "area": "engenharia",
-   "especialidade_slug": "seguranca-do-trabalho",
-   "especialidade": "Segurança do Trabalho",
+   "especialidade_slug": "eletrica",
+   "especialidade": "Elétrica",
    "funcao_slug": "outras",
    "funcao": "Outras funções",
-   "slug": "engenheiro-seguranca-do-trabalho-home-office-capco-3269436917791880091",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "slug": "engenheira-eletricista-ato-exclusiva-para-mulheres-242-tractebel-4781448402253401274",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble--733977994594471664",
+   "titulo": "Engenheiro Eletricista | Planos de Manutenção e Predição Elétrica",
+   "empresa": "Tata Consultancy Services",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/-733977994594471664",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "...através das ferramentas certas, contribuindo para nosso sucesso num ambiente colaborativo. Estamos em busca de um(a) Engenheiro(a) Eletricista com experiência em manutenção preditiva elétrica e gestão de planos de manutenção, para atuar no diagnóstico de falhas, na...",
+   "area": "engenharia",
+   "especialidade_slug": "eletrica",
+   "especialidade": "Elétrica",
+   "funcao_slug": "manutencao",
+   "funcao": "Manutenção",
+   "slug": "engenheiro-eletricista-planos-de-manutencao-e-predicao-eletrica-tata-733977994594471664",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--5120365891824688080",
@@ -380,8 +472,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-capex-eletricista-igua-saneamento-5120365891824688080",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-5092197800544478708",
@@ -403,8 +495,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-capex-eletricista-igua-saneamento-5092197800544478708",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-68920422759381345",
@@ -426,31 +518,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-capex-eletricista-igua-saneamento-68920422759381345",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
-  },
-  {
-   "id": "jooble-2870554204206568507",
-   "titulo": "Engenheiro Eletricista",
-   "empresa": "Grupo SERENG",
-   "cidade": "Parauapebas",
-   "uf": "PA",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-12-10",
-   "url": "https://br.jooble.org/jdp/2870554204206568507",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "GRUPO SERENG - empresa de engenharia especializada em projetos, consultoria, gerenciamento, apoio técnico e gestão de ativos (manutenção), atuando nos mais diversos segmentos industriais! Responsabilidades e atribuições Planejar e analisar o planejamento de obras...",
-   "area": "engenharia",
-   "especialidade_slug": "eletrica",
-   "especialidade": "Elétrica",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-eletricista-grupo-sereng-2870554204206568507",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-43886276853571281",
@@ -472,8 +541,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-eletricista-retrofit-scala-data-centers-43886276853571281",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-7057820796188710725",
@@ -495,8 +564,31 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-eletricista-grupo-sereng-7057820796188710725",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble-2870554204206568507",
+   "titulo": "Engenheiro Eletricista",
+   "empresa": "Grupo SERENG",
+   "cidade": "Parauapebas",
+   "uf": "PA",
+   "modelo": "",
+   "contrato": "",
+   "pcd": false,
+   "publicada_em": "2026-12-10",
+   "url": "https://br.jooble.org/jdp/2870554204206568507",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "GRUPO SERENG - empresa de engenharia especializada em projetos, consultoria, gerenciamento, apoio técnico e gestão de ativos (manutenção), atuando nos mais diversos segmentos industriais! Responsabilidades e atribuições Planejar e analisar o planejamento de obras...",
+   "area": "engenharia",
+   "especialidade_slug": "eletrica",
+   "especialidade": "Elétrica",
+   "funcao_slug": "outras",
+   "funcao": "Outras funções",
+   "slug": "engenheiro-eletricista-grupo-sereng-2870554204206568507",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--2986897862216513302",
@@ -518,8 +610,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-eletricista-csn-companhia-siderurgica-nacional-2986897862216513302",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-7149503861079996763",
@@ -541,31 +633,8 @@
    "funcao_slug": "projetos",
    "funcao": "Projetos",
    "slug": "engenheiro-a-eletricista-de-projetos-pleno-vemsercbmm-7149503861079996763",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
-  },
-  {
-   "id": "jooble--7794457065337600437",
-   "titulo": "Engenheiro Eletricista",
-   "empresa": "Grupo SERENG",
-   "cidade": "Canaã dos Carajás",
-   "uf": "PA",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-12-01",
-   "url": "https://br.jooble.org/jdp/-7794457065337600437",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "A SERENG é uma empresa de engenharia especializada em Projetos, Consultoria, Gerenciamento, Apoio Técnico e Gestão de Ativos (Manutenção), atuando nos mais diversos segmentos industriais! Responsabilidades e atribuições Fiscalizar atividades de montagem eletromecânica...",
-   "area": "engenharia",
-   "especialidade_slug": "eletrica",
-   "especialidade": "Elétrica",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-eletricista-grupo-sereng-7794457065337600437",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--4278986648529129214",
@@ -587,31 +656,77 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-eletricista-grupo-sereng-4278986648529129214",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
-   "id": "jooble--4354056422630558220",
-   "titulo": "Engenheiro Mecanico",
-   "empresa": "Caderno Nacional",
-   "cidade": "São Paulo",
-   "uf": "SP",
+   "id": "jooble--7794457065337600437",
+   "titulo": "Engenheiro Eletricista",
+   "empresa": "Grupo SERENG",
+   "cidade": "Canaã dos Carajás",
+   "uf": "PA",
    "modelo": "",
    "contrato": "",
    "pcd": false,
-   "publicada_em": "2027-01-01",
-   "url": "https://br.jooble.org/jdp/-4354056422630558220",
+   "publicada_em": "2026-12-01",
+   "url": "https://br.jooble.org/jdp/-7794457065337600437",
    "salario": "",
    "fonte": "Jooble",
-   "resumo": "Engenheiro Mecanico - Detalhes da Vaga. ● Responsabilidades:Supervisionar e acompanhar a execução de projetos mecânicos, com foco em sistemas rotativos; Verificar, acompanhareanalisar os projetos, atuando como o fiscal da empresa de engenharia contratada; Garantir a conformidadetécnica...",
+   "resumo": "A SERENG é uma empresa de engenharia especializada em Projetos, Consultoria, Gerenciamento, Apoio Técnico e Gestão de Ativos (Manutenção), atuando nos mais diversos segmentos industriais! Responsabilidades e atribuições Fiscalizar atividades de montagem eletromecânica...",
+   "area": "engenharia",
+   "especialidade_slug": "eletrica",
+   "especialidade": "Elétrica",
+   "funcao_slug": "outras",
+   "funcao": "Outras funções",
+   "slug": "engenheiro-eletricista-grupo-sereng-7794457065337600437",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble--1777584396470707147",
+   "titulo": "Engenheiro Mecânico PLH",
+   "empresa": "Qualitech IRM",
+   "cidade": "Macaé",
+   "uf": "RJ",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/-1777584396470707147",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "...Estamos em busca de um(a) Engenheiro(a) Mecânico( a) PLH para fazer parte do nosso time: Local de trabalho: Macaé/RJ Modalidade: presencial. Responsabilidades e Atribuições: Atuar como PLH nas atividades relacionadas à NR-13; Elaborar e revisar planos...",
    "area": "engenharia",
    "especialidade_slug": "mecanica",
    "especialidade": "Mecânica",
    "funcao_slug": "outras",
    "funcao": "Outras funções",
-   "slug": "engenheiro-mecanico-caderno-nacional-4354056422630558220",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "slug": "engenheiro-mecanico-plh-qualitech-irm-1777584396470707147",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble-7687551858520215122",
+   "titulo": "Engenheiro(a) Mecânico(a) Sênior - Manutenção de Usinas Hidrelétricas",
+   "empresa": "Capitani Engenheiros",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/7687551858520215122",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "...A Capitani busca profissional sênior para atuar como referência técnica em manutenção mecânica, com foco em unidades geradoras do tipo Bulbo, garantindo a confiabilidade, disponibilidade e segurança operacional dos equipamentos. Principais responsabilidades: Coordenar...",
+   "area": "engenharia",
+   "especialidade_slug": "eletrica",
+   "especialidade": "Elétrica",
+   "funcao_slug": "manutencao",
+   "funcao": "Manutenção",
+   "slug": "engenheiro-a-mecanico-a-senior-manutencao-de-usinas-hidreletricas-capitani-7687551858520215122",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--7533998941502312016",
@@ -633,8 +748,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-mecanico-tereme-7533998941502312016",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-6111476519578406242",
@@ -656,8 +771,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-mecanico-primient-6111476519578406242",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-5060333533290751674",
@@ -679,8 +794,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-mecanico-grupo-mendes-5060333533290751674",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--7272777933431050900",
@@ -702,8 +817,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-mecanico-grupo-mendes-7272777933431050900",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-8432512846336795366",
@@ -725,8 +840,8 @@
    "funcao_slug": "projetos",
    "funcao": "Projetos",
    "slug": "pessoa-engenheira-de-projetos-mecanica-timenow-8432512846336795366",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--8579385003164493342",
@@ -748,31 +863,54 @@
    "funcao_slug": "projetos",
    "funcao": "Projetos",
    "slug": "engenheiro-a-de-projetos-mecanico-planit-gerenciamento-de-projetos-8579385003164493342",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
-   "id": "jooble--1267657675730542882",
-   "titulo": "Engenheiro(a) Mecânico(a) - HVAC",
-   "empresa": "BUILD WAY",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
+   "id": "jooble--8443814625762044113",
+   "titulo": "Engenheiro/a de Subcontratos (Obras Rodoviárias)",
+   "empresa": "Odebrecht Engenharia & Construção",
+   "cidade": "Ponta Grossa",
+   "uf": "PR",
    "modelo": "",
-   "contrato": "",
+   "contrato": "CLT",
    "pcd": false,
-   "publicada_em": "2026-12-09",
-   "url": "https://br.jooble.org/jdp/-1267657675730542882",
-   "salario": "R$ 8.000 a R$ 9.000 mensal",
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/-8443814625762044113",
+   "salario": "",
    "fonte": "Jooble",
-   "resumo": "Faixa salarial: R$ 8.000,00 a R$ 9.000,00 Sobre a vaga A BUILD WAY busca profissional de Engenharia Mecânica para elaborar e acompanhar projetos, com foco em sistemas de climatização e ar-condicionado (HVAC). A pessoa contratada atuará em interface com equipes de campo...",
+   "resumo": "...Engenharia & Construção, maior construtora pesada do Brasil, está com uma oportunidade de Engenheiro/ a de Subcontratos, com foco em projetos rodoviários, para atuar em uma de suas obras localizada na região de Ponta Grossa/PR. Este/a profissional será responsável pela...",
    "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-a-mecanico-a-hvac-build-way-1267657675730542882",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "especialidade_slug": "civil",
+   "especialidade": "Civil",
+   "funcao_slug": "obras",
+   "funcao": "Obras e execução",
+   "slug": "engenheiro-a-de-subcontratos-obras-rodoviarias-odebrecht-engenharia-construcao-8443814625762044113",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble--1268131021844465026",
+   "titulo": "Engenheiro residente - Obras de infraestrutura",
+   "empresa": "Pedrisa Pavimentações",
+   "cidade": "Cuiabá",
+   "uf": "MT",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/-1268131021844465026",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "...Empresa em forte crescimento, com gestão e espaço real para quem quer crescer junto. Atribuições Responder pela execução das obras com segurança e qualidade, garantindo que o projeto, as especificações e as NRs sejam seguidos; Planejar e programar os serviços,...",
+   "area": "engenharia",
+   "especialidade_slug": "civil",
+   "especialidade": "Civil",
+   "funcao_slug": "obras",
+   "funcao": "Obras e execução",
+   "slug": "engenheiro-residente-obras-de-infraestrutura-pedrisa-pavimentacoes-1268131021844465026",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-5770408304928455128",
@@ -794,8 +932,8 @@
    "funcao_slug": "obras",
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-obras-via-araucaria-5770408304928455128",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-5570089152058567703",
@@ -817,31 +955,8 @@
    "funcao_slug": "obras",
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-obras-campo-largo-via-araucaria-5570089152058567703",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
-  },
-  {
-   "id": "jooble-1093448957285038982",
-   "titulo": "Engenheiro(a) de Segurança do Trabalho | Obras",
-   "empresa": "CONSTRUCAP",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-12-18",
-   "url": "https://br.jooble.org/jdp/1093448957285038982",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "...ambiente. Responsabilidades e atribuições Principais responsabilidades: Atuar na gestão de Segurança do Trabalho em obras, garantindo o cumprimento das normas regulamentadoras e dos procedimentos internos. Acompanhar e orientar as equipes quanto às...",
-   "area": "engenharia",
-   "especialidade_slug": "seguranca-do-trabalho",
-   "especialidade": "Segurança do Trabalho",
-   "funcao_slug": "obras",
-   "funcao": "Obras e execução",
-   "slug": "engenheiro-a-de-seguranca-do-trabalho-obras-construcap-1093448957285038982",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--7677872642005835426",
@@ -863,8 +978,31 @@
    "funcao_slug": "orcamento",
    "funcao": "Orçamento e custos",
    "slug": "engenheiro-custos-obras-de-infraestrutura-grupo-htb-7677872642005835426",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble-1093448957285038982",
+   "titulo": "Engenheiro(a) de Segurança do Trabalho | Obras",
+   "empresa": "CONSTRUCAP",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modelo": "",
+   "contrato": "",
+   "pcd": false,
+   "publicada_em": "2026-12-18",
+   "url": "https://br.jooble.org/jdp/1093448957285038982",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "...ambiente. Responsabilidades e atribuições Principais responsabilidades: Atuar na gestão de Segurança do Trabalho em obras, garantindo o cumprimento das normas regulamentadoras e dos procedimentos internos. Acompanhar e orientar as equipes quanto às...",
+   "area": "engenharia",
+   "especialidade_slug": "seguranca-do-trabalho",
+   "especialidade": "Segurança do Trabalho",
+   "funcao_slug": "obras",
+   "funcao": "Obras e execução",
+   "slug": "engenheiro-a-de-seguranca-do-trabalho-obras-construcap-1093448957285038982",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--8109894856157308486",
@@ -886,8 +1024,8 @@
    "funcao_slug": "projetos",
    "funcao": "Projetos",
    "slug": "engenheiro-a-projetos-obras-ii-energisa-8109894856157308486",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-5728981485788429206",
@@ -909,8 +1047,8 @@
    "funcao_slug": "obras",
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-obras-base-congonhas-mg-grupo-tigre-5728981485788429206",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-2160460401433855543",
@@ -932,8 +1070,8 @@
    "funcao_slug": "obras",
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-instalacoes-obras-de-acabamento-fino-grupo-htb-2160460401433855543",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--6541678023580004106",
@@ -955,8 +1093,8 @@
    "funcao_slug": "obras",
    "funcao": "Obras e execução",
    "slug": "engenheiro-residente-obras-sao-bernardo-do-campo-plano-plano-6541678023580004106",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--2738106449785480150",
@@ -978,8 +1116,8 @@
    "funcao_slug": "orcamento",
    "funcao": "Orçamento e custos",
    "slug": "engenheiro-custos-obras-de-infraestrutura-grupo-htb-2738106449785480150",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--586572985515882161",
@@ -1001,8 +1139,8 @@
    "funcao_slug": "planejamento",
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-de-planejamento-obras-de-infraestrutura-grande-sao-paulo-passarelli-586572985515882161",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-157859263129279950",
@@ -1024,20 +1162,20 @@
    "funcao_slug": "obras",
    "funcao": "Obras e execução",
    "slug": "supervisor-de-obras-engenheiro-civil-construtora-mega-157859263129279950",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
-   "id": "jooble--1860760186768576400",
+   "id": "jooble-1796947896789142899",
    "titulo": "Engenheiro de Produção - Obras de Infraestrutura - Grande São Paulo",
    "empresa": "Passarelli",
-   "cidade": "Guarulhos",
+   "cidade": "São Paulo",
    "uf": "SP",
    "modelo": "",
    "contrato": "",
    "pcd": false,
-   "publicada_em": "2026-12-09",
-   "url": "https://br.jooble.org/jdp/-1860760186768576400",
+   "publicada_em": "2026-12-10",
+   "url": "https://br.jooble.org/jdp/1796947896789142899",
    "salario": "",
    "fonte": "Jooble",
    "resumo": "...superior completa em Engenharia Civil ou Engenharia de Produção. CREA ativo. Experiência em execução e acompanhamento da produção em obras de infraestrutura. Experiência com planejamento e controle de frentes de trabalho, produtividade e recursos. Conhecimento em...",
@@ -1046,9 +1184,9 @@
    "especialidade": "Produção",
    "funcao_slug": "obras",
    "funcao": "Obras e execução",
-   "slug": "engenheiro-de-producao-obras-de-infraestrutura-grande-sao-paulo-passarelli-1860760186768576400",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "slug": "engenheiro-de-producao-obras-de-infraestrutura-grande-sao-paulo-passarelli-1796947896789142899",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-653143826833131123",
@@ -1070,8 +1208,8 @@
    "funcao_slug": "obras",
    "funcao": "Obras e execução",
    "slug": "engenheiro-civil-de-obras-sao-paulo-sp-cyrela-653143826833131123",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--5614889564138662300",
@@ -1093,54 +1231,31 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-de-seguranca-do-trabalho-presencial-capco-5614889564138662300",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
-   "id": "jooble--7746845374655475364",
-   "titulo": "GRUPO BRINGEL - ENGENHEIRO DE SEGURANÇA DO TRABALHO - MANAUS/ AM",
-   "empresa": "Grupo Bringel",
-   "cidade": "",
-   "uf": "AM",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-12-30",
-   "url": "https://br.jooble.org/jdp/-7746845374655475364",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "...saúde, meio ambiental, terminais alfandegários, logísticos, segurança, finanças e incorporadora. Estamos prontos para ir... ...excepcionais em todas as nossas empresas. Como Engenheiro de Segurança do Trabalho você será responsável por: Elaborar e implementar programas...",
-   "area": "engenharia",
-   "especialidade_slug": "seguranca-do-trabalho",
-   "especialidade": "Segurança do Trabalho",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "grupo-bringel-engenheiro-de-seguranca-do-trabalho-manaus-am-grupo-bringel-7746845374655475364",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
-  },
-  {
-   "id": "jooble-4684567050999809979",
-   "titulo": "Engenheiro Segurança Do Trabalho",
-   "empresa": "Caderno Nacional",
-   "cidade": "São Paulo",
+   "id": "jooble-4240069566948325250",
+   "titulo": "Engenheiro(a) de Segurança do Trabalho Júnior",
+   "empresa": "Aegea Saneamento",
+   "cidade": "Indaiatuba",
    "uf": "SP",
    "modelo": "",
-   "contrato": "",
+   "contrato": "CLT",
    "pcd": false,
-   "publicada_em": "2027-01-01",
-   "url": "https://br.jooble.org/jdp/4684567050999809979",
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/4240069566948325250",
    "salario": "",
    "fonte": "Jooble",
-   "resumo": "Engenheiro Segurança Do Trabalho - Detalhes da Vaga. ● Valorizamos o trabalho em equipe, a troca de experiências e o poder da colaboração para alcançar grandes resultados. ●Somos uma empresa movida por resultados, com foco, garra e paixão pelo que fazemos. ● Aqui, cada...",
+   "resumo": "...A Aegea tem o compromisso com a promoção de um ambiente de trabalho mais igualitário, diverso e inclusivo, e estimula o respeito e... ...ações preventivas e corretivas. Conduzir reuniões semanais de Segurança do Trabalho. Elaborar apresentações corporativas, relatórios...",
    "area": "engenharia",
    "especialidade_slug": "seguranca-do-trabalho",
    "especialidade": "Segurança do Trabalho",
    "funcao_slug": "outras",
    "funcao": "Outras funções",
-   "slug": "engenheiro-seguranca-do-trabalho-caderno-nacional-4684567050999809979",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "slug": "engenheiro-a-de-seguranca-do-trabalho-junior-aegea-saneamento-4240069566948325250",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-1261593825429660433",
@@ -1162,31 +1277,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-de-seguranca-do-trabalho-1261593825429660433",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
-  },
-  {
-   "id": "jooble--8772997742674245184",
-   "titulo": "Engenheiro(A) De Segurança Do Trabalho Junior",
-   "empresa": "Caderno Nacional",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2027-01-01",
-   "url": "https://br.jooble.org/jdp/-8772997742674245184",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "Engenheiro(A) De Segurança Do Trabalho Junior - Detalhes da Vaga. ● Desenvolver e implantar programas, campanhas e treinamentos relacionados às normas de segurança do trabalho, definindo o conteúdo, público alvo, periodicidade, entre outros; Estabelecer planos de melhoria...",
-   "area": "engenharia",
-   "especialidade_slug": "seguranca-do-trabalho",
-   "especialidade": "Segurança do Trabalho",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-a-de-seguranca-do-trabalho-junior-caderno-nacional-8772997742674245184",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--7250704058029333704",
@@ -1208,8 +1300,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-de-seguranca-do-trabalho-7250704058029333704",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--3880842021115854476",
@@ -1231,8 +1323,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-seguranca-do-trabalho-grupo-equatorial-energia-3880842021115854476",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-888303805619450674",
@@ -1254,8 +1346,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-seguranca-do-trabalho-pleno-ero-888303805619450674",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-400140467390919860",
@@ -1277,8 +1369,8 @@
    "funcao_slug": "gestao",
    "funcao": "Gestão e coordenação",
    "slug": "engenheiro-supervisor-de-seguranca-do-trabalho-j-f-investimentos-400140467390919860",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--7019969755853227396",
@@ -1300,8 +1392,8 @@
    "funcao_slug": "gestao",
    "funcao": "Gestão e coordenação",
    "slug": "engenheiro-supervisor-de-seguranca-do-trabalho-j-f-investimentos-7019969755853227396",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-1252188796191284802",
@@ -1323,31 +1415,146 @@
    "funcao_slug": "gestao",
    "funcao": "Gestão e coordenação",
    "slug": "engenheiro-coordenador-de-seguranca-do-trabalho-arteris-administrativo-1252188796191284802",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
-   "id": "jooble-5798883203242913069",
-   "titulo": "ENGENHEIRO(A) DE SEGURANÇA DO TRABALHO (SP)",
-   "empresa": "Confidencial",
-   "cidade": "São Paulo",
-   "uf": "SP",
+   "id": "jooble-3269436917791880091",
+   "titulo": "Engenheiro Segurança do Trabalho - Home Office",
+   "empresa": "Capco",
+   "cidade": "",
+   "uf": "",
    "modelo": "",
    "contrato": "",
    "pcd": false,
-   "publicada_em": "2026-12-14",
-   "url": "https://br.jooble.org/jdp/5798883203242913069",
+   "publicada_em": "2026-12-18",
+   "url": "https://br.jooble.org/jdp/3269436917791880091",
    "salario": "",
    "fonte": "Jooble",
-   "resumo": "...Responsabilidades e atribuições Descrição da vaga Buscamos um profissional para integrar nosso time de Saúde e Segurança do Trabalho, atuando na prevenção de riscos ocupacionais, no atendimento aos requisitos legais e no fortalecimento da cultura de saúde,...",
+   "resumo": "Analista de SMS com foco em Saúde e Segurança (Engº Segurança do Trabalho) EXPERIÊNCIA ~experiência após formação em engenharia de segurança do trabalho, atuando na área de segurança do trabalho em empresas do setor de óleo e gás, com experiência comprovada em vigilância...",
    "area": "engenharia",
    "especialidade_slug": "seguranca-do-trabalho",
    "especialidade": "Segurança do Trabalho",
    "funcao_slug": "outras",
    "funcao": "Outras funções",
-   "slug": "engenheiro-a-de-seguranca-do-trabalho-sp-confidencial-5798883203242913069",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "slug": "engenheiro-seguranca-do-trabalho-home-office-capco-3269436917791880091",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble-278540221757514461",
+   "titulo": "Engenheiro Ambiental -Analista de Conformidade e Autos de Infração",
+   "empresa": "EME Engenharia Ambiental",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/278540221757514461",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "...Exigências: Formação Superior em Engenharia Ambiental com registro no Conselho de Classe. Dois anos de experiência comprovada com conformidade ambiental. Conhecimentos de informática. Ter disponibilidade para viagens. Habilitação para dirigir - categoria...",
+   "area": "engenharia",
+   "especialidade_slug": "ambiental",
+   "especialidade": "Ambiental e Sanitária",
+   "funcao_slug": "outras",
+   "funcao": "Outras funções",
+   "slug": "engenheiro-ambiental-analista-de-conformidade-e-autos-de-infracao-eme-278540221757514461",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble--2315298904007052401",
+   "titulo": "Engenheiro Geotécnico",
+   "empresa": "Fugro",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/-2315298904007052401",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "...Responsabilidades Supervisionar tecnicamente a implantação de sistemas de monitoramento com instrumentação geotécnica, estrutural e ambiental; manual ou automatizada. Atuar em campo garantindo a execução eficiente do escopo do projeto em conformidade com os requisitos...",
+   "area": "engenharia",
+   "especialidade_slug": "civil",
+   "especialidade": "Civil",
+   "funcao_slug": "outras",
+   "funcao": "Outras funções",
+   "slug": "engenheiro-geotecnico-fugro-2315298904007052401",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble--8278475515387897240",
+   "titulo": "Engenheiro de Processos",
+   "empresa": "Atvos",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/-8278475515387897240",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "...mulheres e PCDs. Descrição da vaga: Buscamos um(a) Engenheiro( a) de Processos para atuar no time de Engenharia da Atvos, prestando... ...industriais, equipamentos, tubulações e sistemas aplicados à produção. Vivência com elaboração e interpretação de fluxogramas de...",
+   "area": "engenharia",
+   "especialidade_slug": "outras",
+   "especialidade": "Outras engenharias",
+   "funcao_slug": "outras",
+   "funcao": "Outras funções",
+   "slug": "engenheiro-de-processos-atvos-8278475515387897240",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble--393798756786898404",
+   "titulo": "Engenheiro de Projetos",
+   "empresa": "The Adecco Group",
+   "cidade": "Jarinu",
+   "uf": "SP",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/-393798756786898404",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "...seus clientes. Descrição da Vaga : Buscamos um(a) Engenheiro( a) de Projetos para atuar na gestão e execução de um projeto... ...Superior completo em Engenharia Mecânica, Elétrica, Química, Produção ou áreas correlatas. Experiência sólida em gestão de projetos...",
+   "area": "engenharia",
+   "especialidade_slug": "outras",
+   "especialidade": "Outras engenharias",
+   "funcao_slug": "projetos",
+   "funcao": "Projetos",
+   "slug": "engenheiro-de-projetos-the-adecco-group-393798756786898404",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble-2802592411862220946",
+   "titulo": "Engenheiro | Suprimentos",
+   "empresa": "Tata Consultancy Services",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/2802592411862220946",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "... Engenheiro | Suprimentos Venha para uma das maiores empresas de Serviços de TI do mundo! Aqui você pode transformar sua carreira!... ...Graduação em Engenharia Elétrica, Eletrônica, Mecânica, Metalúrgica, Produção ou Petróleo com registro ativo no CREA; Experiência...",
+   "area": "engenharia",
+   "especialidade_slug": "outras",
+   "especialidade": "Outras engenharias",
+   "funcao_slug": "outras",
+   "funcao": "Outras funções",
+   "slug": "engenheiro-suprimentos-tata-consultancy-services-2802592411862220946",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--1079158879308772949",
@@ -1369,8 +1576,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-de-producao-construcap-1079158879308772949",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--6052495265510002014",
@@ -1392,8 +1599,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "pessoa-engenheira-de-producao-cury-construtora-6052495265510002014",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--1356240785935260361",
@@ -1415,8 +1622,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-de-producao-rocontec-rocha-construcao-e-tecnologia-1356240785935260361",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--998032961966725019",
@@ -1438,8 +1645,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "pessoa-engenheira-de-producao-cury-construtora-998032961966725019",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-899088035084929271",
@@ -1461,11 +1668,11 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-de-producao-horizonte-azul-vemserbbl-899088035084929271",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
-   "id": "jooble-4287824769380989212",
+   "id": "jooble--8548957299411110284",
    "titulo": "Engenheiro De ProduçãO - Horizonte Azul",
    "empresa": "#VemSerBBL#",
    "cidade": "Itapecerica da Serra",
@@ -1474,7 +1681,7 @@
    "contrato": "CLT",
    "pcd": false,
    "publicada_em": "2026-12-30",
-   "url": "https://br.jooble.org/jdp/4287824769380989212",
+   "url": "https://br.jooble.org/jdp/-8548957299411110284",
    "salario": "",
    "fonte": "Jooble",
    "resumo": "...para entregas dentro dos requisitos do contrato.Responsabilidades e atribuições- Orientar tecnicamente encarregados e equipes de produção. - Inspecionar serviços e acompanhar segurança, sinalização e resíduos.- Avaliar interferências e apoiar soluções com os responsáveis...",
@@ -1483,9 +1690,9 @@
    "especialidade": "Produção",
    "funcao_slug": "outras",
    "funcao": "Outras funções",
-   "slug": "engenheiro-de-producao-horizonte-azul-vemserbbl-4287824769380989212",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "slug": "engenheiro-de-producao-horizonte-azul-vemserbbl-8548957299411110284",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--1039054496705043112",
@@ -1507,8 +1714,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-de-producao-edificacoes-aeroportuarias-grupo-htb-1039054496705043112",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-4656592016283336410",
@@ -1530,8 +1737,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-de-producao-brn-construtora-4656592016283336410",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--6011033464481144474",
@@ -1553,8 +1760,77 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "engenheiro-de-producao-quimica-jr-cbc-6011033464481144474",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble-6638892708103352635",
+   "titulo": "Engenheiro(a) de Planejamento Offshore",
+   "empresa": "Brunel",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/6638892708103352635",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "...responsabilidades Desenvolver, implementar e gerenciar o cronograma integrado do projeto utilizando Primavera P6. Coordenar o planejamento das atividades de engenharia, suprimentos, fabricação e instalação offshore. Planejar e otimizar campanhas marítimas,...",
+   "area": "engenharia",
+   "especialidade_slug": "outras",
+   "especialidade": "Outras engenharias",
+   "funcao_slug": "planejamento",
+   "funcao": "Planejamento e controle",
+   "slug": "engenheiro-a-de-planejamento-offshore-brunel-6638892708103352635",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble-2539028886953612170",
+   "titulo": "Engenheiro de Planejamento | Controle de Projetos",
+   "empresa": "Atvos",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/2539028886953612170",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "...vagas são destinadas a todos, com incentivo á participação de mulheres e PCDs. Descrição da Vaga: Buscamos um(a) Engenheiro(a) de Planejamento | Controle de Projetos para atuar na área de Implantação de Projetos, com foco no planejamento, controle financeiro e...",
+   "area": "engenharia",
+   "especialidade_slug": "outras",
+   "especialidade": "Outras engenharias",
+   "funcao_slug": "planejamento",
+   "funcao": "Planejamento e controle",
+   "slug": "engenheiro-de-planejamento-controle-de-projetos-atvos-2539028886953612170",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble--950004495826796619",
+   "titulo": "Engenheiro | Planejamento C&M",
+   "empresa": "Tata Consultancy Services",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/-950004495826796619",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "... Engenheiro | Planejamento C&M Venha para uma das maiores empresas de Serviços de TI do mundo! Aqui você pode transformar sua carreira! Na TCS, valorizamos o desenvolvimento profissional e oferecemos oportunidades para aprendizado contínuo em um ambiente colaborativo...",
+   "area": "engenharia",
+   "especialidade_slug": "outras",
+   "especialidade": "Outras engenharias",
+   "funcao_slug": "planejamento",
+   "funcao": "Planejamento e controle",
+   "slug": "engenheiro-planejamento-c-m-tata-consultancy-services-950004495826796619",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-2759642575727942898",
@@ -1576,8 +1852,8 @@
    "funcao_slug": "planejamento",
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-de-planejamento-confidencial-2759642575727942898",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--664692789767766425",
@@ -1599,31 +1875,8 @@
    "funcao_slug": "planejamento",
    "funcao": "Planejamento e controle",
    "slug": "pessoa-engenheira-de-planejamento-timenow-664692789767766425",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
-  },
-  {
-   "id": "jooble-3506571784925556598",
-   "titulo": "Pessoa Engenheira de Planejamento",
-   "empresa": "Timenow",
-   "cidade": "Anápolis",
-   "uf": "GO",
-   "modelo": "",
-   "contrato": "CLT",
-   "pcd": false,
-   "publicada_em": "2026-12-24",
-   "url": "https://br.jooble.org/jdp/3506571784925556598",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "...imaginar um futuro e engenhá-lo?Responsabilidades e atribuiçõesDescrição sumária:Desenvolver, integrar, atualizar e controlar o planejamento do projeto e da construção, alinhando engenharia, suprimentos, materiais, contratos, execução e comissionamento, com informações...",
-   "area": "engenharia",
-   "especialidade_slug": "outras",
-   "especialidade": "Outras engenharias",
-   "funcao_slug": "planejamento",
-   "funcao": "Planejamento e controle",
-   "slug": "pessoa-engenheira-de-planejamento-timenow-3506571784925556598",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--9121877974443283645",
@@ -1645,8 +1898,8 @@
    "funcao_slug": "planejamento",
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-de-planejamento-araras-brn-construtora-9121877974443283645",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--1813865857207434331",
@@ -1668,8 +1921,8 @@
    "funcao_slug": "planejamento",
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-de-planejamento-incorporacao-imobiliaria-passarelli-1813865857207434331",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-3492914140316001086",
@@ -1691,8 +1944,8 @@
    "funcao_slug": "planejamento",
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-planejamento-e-controle-concrejato-engenharia-3492914140316001086",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--1037198278433925345",
@@ -1714,100 +1967,31 @@
    "funcao_slug": "planejamento",
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-de-planejamento-belo-horizonte-mg-lbr-engenharia-1037198278433925345",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
-   "id": "jooble--3668296840946011537",
-   "titulo": "Engenheiro(a) de Planejamento - Integridade Estrutural",
-   "empresa": "Timenow",
-   "cidade": "Conceição do Mato Dentro",
-   "uf": "MG",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-12-01",
-   "url": "https://br.jooble.org/jdp/-3668296840946011537",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "...imaginar um futuro e engenhá-lo? Responsabilidades e atribuições Descrição sumária: Estamos em busca de um(a) Engenheiro(a) de Planejamento para atuar na área de Integridade Estrutural , contribuindo para o planejamento, acompanhamento e controle de...",
-   "area": "engenharia",
-   "especialidade_slug": "civil",
-   "especialidade": "Civil",
-   "funcao_slug": "planejamento",
-   "funcao": "Planejamento e controle",
-   "slug": "engenheiro-a-de-planejamento-integridade-estrutural-timenow-3668296840946011537",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
-  },
-  {
-   "id": "jooble--3381778433760681726",
-   "titulo": "Arquiteto Em Indaiatuba",
-   "empresa": "Caderno Nacional",
-   "cidade": "Indaiatuba",
+   "id": "jooble-8896009812760651855",
+   "titulo": "Arquiteto de domínio",
+   "empresa": "Tata Consultancy Services",
+   "cidade": "São Paulo",
    "uf": "SP",
    "modelo": "",
-   "contrato": "",
+   "contrato": "CLT",
    "pcd": false,
-   "publicada_em": "2027-01-01",
-   "url": "https://br.jooble.org/jdp/-3381778433760681726",
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/8896009812760651855",
    "salario": "",
    "fonte": "Jooble",
-   "resumo": "Arquiteto Em Indaiatuba - Detalhes da Vaga. ● Quais serão suas funções no trabalho? Você se encarregará da gestão e realização dos trabalhos de Arquiteto, assim como atendimento aos clientes. ● Horários flexíveis. ● Remuneração flexível. ●. Requisitos para participar do...",
+   "resumo": "...cenário ideal para expandir ideias através das ferramentas certas, contribuindo para nosso sucesso num ambiente colaborativo. Arquiteto de Domínio – End User Computer Estamos buscando profissionais para atuar na área de Soluções Empresariais que queiram aprender...",
    "area": "arquitetura",
    "especialidade_slug": "arquitetura",
    "especialidade": "Arquitetura e Urbanismo",
    "funcao_slug": "outras",
    "funcao": "Outras funções",
-   "slug": "arquiteto-em-indaiatuba-caderno-nacional-3381778433760681726",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
-  },
-  {
-   "id": "jooble-9053784219126240957",
-   "titulo": "Arquiteto Em Gramado",
-   "empresa": "Caderno Nacional",
-   "cidade": "Gramado",
-   "uf": "RS",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2027-01-01",
-   "url": "https://br.jooble.org/jdp/9053784219126240957",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "Arquiteto Em Gramado - Detalhes da Vaga. ● Quais serão suas funções no trabalho? Você se encarregará da gestão e realização dos trabalhos de Arquiteto, assim como atendimento aos clientes. ● Horários flexíveis. ● Remuneração flexível. ●. Requisitos para participar do processo...",
-   "area": "arquitetura",
-   "especialidade_slug": "arquitetura",
-   "especialidade": "Arquitetura e Urbanismo",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "arquiteto-em-gramado-caderno-nacional-9053784219126240957",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
-  },
-  {
-   "id": "jooble--8720211865450865478",
-   "titulo": "Arquiteto Em Londrina",
-   "empresa": "Caderno Nacional",
-   "cidade": "Londrina",
-   "uf": "PR",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2027-01-01",
-   "url": "https://br.jooble.org/jdp/-8720211865450865478",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "Arquiteto Em Londrina - Detalhes da Vaga. ● Quais serão suas funções no trabalho? Você se encarregará da gestão e realização dos trabalhos de Arquiteto, assim como atendimento aos clientes. ● Horários flexíveis. ● Remuneração flexível. ●. Requisitos para participar do processo...",
-   "area": "arquitetura",
-   "especialidade_slug": "arquitetura",
-   "especialidade": "Arquitetura e Urbanismo",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "arquiteto-em-londrina-caderno-nacional-8720211865450865478",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "slug": "arquiteto-de-dominio-tata-consultancy-services-8896009812760651855",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble--131076612359482957",
@@ -1829,8 +2013,8 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "arquiteto-de-nuvem-caderno-nacional-131076612359482957",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-6503710111641806961",
@@ -1852,8 +2036,8 @@
    "funcao_slug": "projetos",
    "funcao": "Projetos",
    "slug": "arquiteto-gestor-de-projetos-caderno-nacional-6503710111641806961",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-3647939334418382163",
@@ -1875,8 +2059,31 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "consultor-arquiteto-nuclea-3647939334418382163",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
+  },
+  {
+   "id": "jooble--7907795820510190278",
+   "titulo": "ARQUITETO DE PROJETOS INDUSTRIAIS - ÓLEO E GÁS",
+   "empresa": "Tata Consultancy Services",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modelo": "",
+   "contrato": "CLT",
+   "pcd": false,
+   "publicada_em": "2027-01-02",
+   "url": "https://br.jooble.org/away/-7907795820510190278",
+   "salario": "",
+   "fonte": "Jooble",
+   "resumo": "Venha para uma das maiores empresas de Serviços de TI do mundo!! Aqui você pode transformar sua carreira! Por que fazer parte da TCS? Aqui na TCS acreditamos que as pessoas fazem a diferença, por isso vivemos uma cultura de aprendizado ilimitado, cheia de oportunidades...",
+   "area": "arquitetura",
+   "especialidade_slug": "arquitetura",
+   "especialidade": "Arquitetura e Urbanismo",
+   "funcao_slug": "projetos",
+   "funcao": "Projetos",
+   "slug": "arquiteto-de-projetos-industriais-oleo-e-gas-tata-consultancy-services-7907795820510190278",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
    "id": "jooble-6621803073836862102",
@@ -1898,31 +2105,31 @@
    "funcao_slug": "outras",
    "funcao": "Outras funções",
    "slug": "arquiteto-construtora-mega-6621803073836862102",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
-   "id": "jooble--4356435669494361275",
-   "titulo": "Arquiteto(a) de Projetos e Obras",
-   "empresa": "Beltis",
-   "cidade": "São Paulo",
-   "uf": "SP",
+   "id": "jooble-9053784219126240957",
+   "titulo": "Arquiteto Em Gramado",
+   "empresa": "Caderno Nacional",
+   "cidade": "Gramado",
+   "uf": "RS",
    "modelo": "",
-   "contrato": "Temporário",
+   "contrato": "",
    "pcd": false,
-   "publicada_em": "2026-12-24",
-   "url": "https://br.jooble.org/jdp/-4356435669494361275",
+   "publicada_em": "2027-01-01",
+   "url": "https://br.jooble.org/jdp/9053784219126240957",
    "salario": "",
    "fonte": "Jooble",
-   "resumo": "Buscamos um profissional para atuar no desenvolvimento de projetos arquitetônicos, planejamento e acompanhamento de obras, reformas e adequações de espaços corporativos, assegurando a qualidade técnica das soluções e o atendimento aos requisitos estabelecidos. What you...",
+   "resumo": "Arquiteto Em Gramado - Detalhes da Vaga. ● Quais serão suas funções no trabalho? Você se encarregará da gestão e realização dos trabalhos de Arquiteto, assim como atendimento aos clientes. ● Horários flexíveis. ● Remuneração flexível. ●. Requisitos para participar do processo...",
    "area": "arquitetura",
    "especialidade_slug": "arquitetura",
    "especialidade": "Arquitetura e Urbanismo",
-   "funcao_slug": "projetos",
-   "funcao": "Projetos",
-   "slug": "arquiteto-a-de-projetos-e-obras-beltis-4356435669494361275",
-   "visto_primeiro_em": "2027-01-02T00:07-03:00",
-   "visto_ultimo_em": "2027-01-02T00:07-03:00"
+   "funcao_slug": "outras",
+   "funcao": "Outras funções",
+   "slug": "arquiteto-em-gramado-caderno-nacional-9053784219126240957",
+   "visto_primeiro_em": "2027-01-02T03:07-03:00",
+   "visto_ultimo_em": "2027-01-02T03:07-03:00"
   }
  ]
 }
