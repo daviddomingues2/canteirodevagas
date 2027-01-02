@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2027-01-02T06:07-03:00",
- "total": 582,
+ "atualizado_em": "2027-01-02T09:08-03:00",
+ "total": 560,
  "vagas": [
   {
    "id": "jooble--892583619122939946",
@@ -1679,7 +1679,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-seguranca-do-trabalho-confidencial-13059975",
    "visto_primeiro_em": "2026-12-30T12:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -1808,7 +1808,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-seguranca-do-trabalho-pleno-ero-13048827",
    "visto_primeiro_em": "2026-12-30T10:06-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -1869,7 +1869,7 @@
    "funcao": "Obras e execução",
    "slug": "pessoa-engenheira-residente-cury-construtora-13048665",
    "visto_primeiro_em": "2026-12-30T12:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -1906,7 +1906,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-geotecnico-mariana-mg-cedro-mineracao-13088123",
    "visto_primeiro_em": "2026-12-30T15:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -1943,7 +1943,7 @@
    "funcao": "Manutenção",
    "slug": "engenheiro-engenharia-de-manutencao-santo-agostinho-hospital-mater-dei-s-a-13088347",
    "visto_primeiro_em": "2026-12-30T15:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -1980,7 +1980,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-producao-horizonte-azul-vemserbbl-13088467",
    "visto_primeiro_em": "2026-12-30T15:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -2018,7 +2018,7 @@
    "funcao": "Outras funções",
    "slug": "analista-de-engenharia-jr-assistencia-tecnica-arbore-vagas-13049182",
    "visto_primeiro_em": "2026-12-30T15:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -2055,7 +2055,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-turnaround-execucao-turnaround-engineer-execution-modec-13088176",
    "visto_primeiro_em": "2026-12-30T15:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -2092,7 +2092,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-ai-tools-senior-asaas-13024563",
    "visto_primeiro_em": "2026-12-30T15:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -2500,29 +2500,6 @@
    "visto_ultimo_em": "2027-01-02T03:07-03:00"
   },
   {
-   "id": "jooble-7421517513111548052",
-   "titulo": "Engenheiro Eletricista",
-   "empresa": "LX Tecnologia",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "CLT",
-   "pcd": false,
-   "publicada_em": "2026-12-29",
-   "url": "https://br.jooble.org/jdp/7421517513111548052",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "...tipo Prestador de Serviços (PJ) | Sistema de Automação Luxcontrol A empresa, fabricante do sistema de automação, busca um(a) Engenheiro(a) Eletricista para integrar sua equipe de desenvolvimento e engenharia. What you need ~ AutoCAD Job details Location: São...",
-   "area": "engenharia",
-   "especialidade_slug": "eletrica",
-   "especialidade": "Elétrica",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-eletricista-lx-tecnologia-7421517513111548052",
-   "visto_primeiro_em": "2026-12-30T06:07-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00"
-  },
-  {
    "id": "jooble--5208445817997837321",
    "titulo": "Engenheiro Eletricista",
    "empresa": "Grupobrinfra",
@@ -2635,7 +2612,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "coordenador-a-de-engenharia-e-infraestrutura-telecomunicacoes-green4t-13081343",
    "visto_primeiro_em": "2026-12-29T00:08-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -2673,7 +2650,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "coordenador-a-de-engenharia-e-infraestrutura-telecomunicacoes-green4t-13081341",
    "visto_primeiro_em": "2026-12-29T00:08-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -2711,7 +2688,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "coordenador-a-de-engenharia-e-infraestrutura-telecomunicacoes-green4t-13081340",
    "visto_primeiro_em": "2026-12-29T00:08-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -2749,7 +2726,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "coordenador-a-de-engenharia-e-infraestrutura-telecomunicacoes-green4t-13081339",
    "visto_primeiro_em": "2026-12-29T00:08-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -2787,7 +2764,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "coordenador-a-de-engenharia-e-infraestrutura-telecomunicacoes-green4t-13081337",
    "visto_primeiro_em": "2026-12-29T00:08-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -2825,7 +2802,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "coordenador-a-de-engenharia-e-infraestrutura-telecomunicacoes-green4t-13081338",
    "visto_primeiro_em": "2026-12-29T00:08-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -2863,7 +2840,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-mecanico-grupo-mendes-13082499",
    "visto_primeiro_em": "2026-12-29T11:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -2879,29 +2856,6 @@
     }
    ],
    "prazo": "2027-02-01"
-  },
-  {
-   "id": "jooble-5321127264536905838",
-   "titulo": "Engenheiro Mecanico",
-   "empresa": "Tereme",
-   "cidade": "Vitória",
-   "uf": "ES",
-   "modelo": "",
-   "contrato": "CLT",
-   "pcd": false,
-   "publicada_em": "2026-12-29",
-   "url": "https://br.jooble.org/jdp/5321127264536905838",
-   "salario": "R$ 15.500",
-   "fonte": "Jooble",
-   "resumo": "...Estamos em busca de um Engenheiro Mecânico para atuar no desenvolvimento e gerenciamento de projetos industriais, envolvendo montagens eletromecânicas, instalações e manutenção industrial. What you'll do Desenvolver, analisar e acompanhar projetos mecânicos industriais...",
-   "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-mecanico-tereme-5321127264536905838",
-   "visto_primeiro_em": "2026-12-30T06:07-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00"
   },
   {
    "titulo": "ENGENHEIRO(A) DE SEGURANÇA DO TRABALHO - SOROCABA",
@@ -2924,7 +2878,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-seguranca-do-trabalho-sorocaba-confidencial-13081728",
    "visto_primeiro_em": "2026-12-29T11:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -2961,7 +2915,7 @@
    "funcao": "Outras funções",
    "slug": "analista-de-produto-engenharia-de-produto-datacom-13081943",
    "visto_primeiro_em": "2026-12-29T11:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -2998,7 +2952,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-processos-sr-rha4995-spread-tecnologia-13079806",
    "visto_primeiro_em": "2026-12-29T11:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3036,7 +2990,7 @@
    "funcao": "Outras funções",
    "slug": "assistente-de-engenharia-paraiso-sp-grupo-gsh-13032896",
    "visto_primeiro_em": "2026-12-29T13:55-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3073,7 +3027,7 @@
    "funcao": "Outras funções",
    "slug": "analista-de-engenharia-pleno-costafoods-brasil-13083020",
    "visto_primeiro_em": "2026-12-29T13:55-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3111,7 +3065,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-senior-de-automacao-ou-eletrica-fabrica-de-soldagem-byd-brasil-13065433",
    "visto_primeiro_em": "2026-12-29T13:55-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3149,7 +3103,7 @@
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-de-planejamento-confidencial-13084393",
    "visto_primeiro_em": "2026-12-29T18:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3209,7 +3163,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "engenheiro-supervisor-de-seguranca-do-trabalho-j-f-investimentos-13085360",
    "visto_primeiro_em": "2026-12-29T18:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3247,7 +3201,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-seguranca-do-trabalho-grupo-equatorial-energia-13039386",
    "visto_primeiro_em": "2026-12-29T18:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3284,7 +3238,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-processos-pleno-https-www-linkedin-com-company-boston-metal-do-13085424",
    "visto_primeiro_em": "2026-12-29T18:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3345,29 +3299,6 @@
    "slug": "engenheiro-americanas-3708263099706595703",
    "visto_primeiro_em": "2026-12-29T21:08-03:00",
    "visto_ultimo_em": "2027-01-02T03:07-03:00"
-  },
-  {
-   "id": "jooble--181225268840069212",
-   "titulo": "Engenheiro Mecânico | Elevadores",
-   "empresa": "Hire Now®",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-12-29",
-   "url": "https://br.jooble.org/desc/-181225268840069212",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "...instalação de elevadores, seguindo projetos, especificações técnicas e procedimentos da empresa. Realizar a montagem de componentes mecânicos, elétricos e eletromecânicos dos equipamentos. Interpretar desenhos técnicos, esquemas elétricos, manuais e documentações de...",
-   "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-mecanico-elevadores-hire-now-181225268840069212",
-   "visto_primeiro_em": "2026-12-29T21:08-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00"
   },
   {
    "id": "jooble-3586867960038033572",
@@ -3623,29 +3554,6 @@
    "visto_ultimo_em": "2027-01-02T06:07-03:00"
   },
   {
-   "id": "jooble--2529483826061959714",
-   "titulo": "Engenheiro Civil",
-   "empresa": "Employer not named (InfoJobs Brazil)",
-   "cidade": "São José dos Campos",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "CLT",
-   "pcd": false,
-   "publicada_em": "2026-12-28",
-   "url": "https://br.jooble.org/jdp/-2529483826061959714",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "...Área e especialização profissional: Engenharia - Engenharia Civil Regime de contratação de tipo Prestador de Serviços (PJ) What you'll do Gerenciar contratos e supervisionar a execução de obras Coordenar e acompanhar as atividades das equipes de engenharia, fiscalização...",
-   "area": "engenharia",
-   "especialidade_slug": "civil",
-   "especialidade": "Civil",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-civil-employer-not-named-infojobs-brazil-2529483826061959714",
-   "visto_primeiro_em": "2026-12-30T06:07-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00"
-  },
-  {
    "id": "jooble--354592298406110051",
    "titulo": "Engenheiro(a) Civil",
    "empresa": "",
@@ -3758,7 +3666,7 @@
    "funcao": "Projetos",
    "slug": "engenheira-o-sr-projeto-sustaining-e-integridade-vempranexa-brasil-13080112",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3795,7 +3703,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-eletricista-de-projetos-pleno-vemsercbmm-13064005",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3833,7 +3741,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-capex-eletricista-igua-saneamento-13053752",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3871,7 +3779,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-seguranca-do-trabalho-montes-claros-mg-alpargatas-13039740",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3909,7 +3817,7 @@
    "funcao": "Outras funções",
    "slug": "consultor-arquiteto-nuclea-13044813",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3946,7 +3854,7 @@
    "funcao": "Manutenção",
    "slug": "especialista-de-engenharia-e-manutencao-porto-13026122",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -3984,7 +3892,7 @@
    "funcao": "Planejamento e controle",
    "slug": "rodovia-coordenador-a-planejamento-engenharia-motiva-13077522",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -4022,7 +3930,7 @@
    "funcao": "Outras funções",
    "slug": "especialista-em-engenharia-de-processos-e-npi-de-servidores-datacom-13077181",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -4059,7 +3967,7 @@
    "funcao": "Outras funções",
    "slug": "auditor-i-engenharia-sabesp-13077142",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -4097,7 +4005,7 @@
    "funcao": "Comercial e técnico-comercial",
    "slug": "analista-de-novos-negocios-i-vic-engenharia-vic-engenharia-13076981",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -4134,7 +4042,7 @@
    "funcao": "Outras funções",
    "slug": "analista-de-engenharia-duque-de-caxias-rj-r2pharma-12975040",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -4172,7 +4080,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-processos-pl-iii-diadema-elgin-13041103",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -4365,75 +4273,6 @@
    "resumo": "Engenheiro Eletricista RTENERGIA"
   },
   {
-   "id": "jooble-2860068244211315115",
-   "titulo": "Engenheiro Mecânico",
-   "empresa": "Primient",
-   "cidade": "Santa Rosa de Viterbo",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "CLT",
-   "pcd": false,
-   "publicada_em": "2026-12-27",
-   "url": "https://br.jooble.org/jdp/2860068244211315115",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "... Engenheiro Mecânico at Primient. Desenvolver e acompanhar projetos mecânicos, hidráulicos e de estruturas metálicas. What you'll do Desenvolver e acompanhar projetos mecânicos, hidráulicos e de estruturas metálicas Realizar dimensionamento de equipamentos e estruturas...",
-   "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-mecanico-primient-2860068244211315115",
-   "visto_primeiro_em": "2026-12-29T21:08-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00"
-  },
-  {
-   "id": "jooble-3263439009465058448",
-   "titulo": "Engenheiro Civil - Técnico - Tucuruí!",
-   "empresa": "Quadra Engenharia",
-   "cidade": "Tucuruí",
-   "uf": "PA",
-   "modelo": "",
-   "contrato": "CLT",
-   "pcd": false,
-   "publicada_em": "2026-12-26",
-   "url": "https://br.jooble.org/jdp/3263439009465058448",
-   "salario": "",
-   "fonte": "Jooble",
-   "area": "engenharia",
-   "especialidade_slug": "civil",
-   "especialidade": "Civil",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-civil-tecnico-tucurui-quadra-engenharia-3263439009465058448",
-   "visto_primeiro_em": "2026-12-29T00:32-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00",
-   "resumo": "...Confira a vaga para Engenheiro Civil – Técnico | Tucuruí em tucuruí. Veja os detalhes e como se candidatar. (adsbygoogle = window.adsbygoogle || []).push({}); Há 47 anos, dedicamo-nos a transformar a paisagem urbana de Belém com construções de alto padrão. Somos referência..."
-  },
-  {
-   "id": "jooble-8617482819274321759",
-   "titulo": "Engenheiro Civil - Recursos Hídricos",
-   "empresa": "Head5 Engenharia Ltda",
-   "cidade": "Home office",
-   "uf": "",
-   "modelo": "",
-   "contrato": "Temporário",
-   "pcd": false,
-   "publicada_em": "2026-12-25",
-   "url": "https://br.jooble.org/jdp/8617482819274321759",
-   "salario": "",
-   "fonte": "Jooble",
-   "area": "engenharia",
-   "especialidade_slug": "civil",
-   "especialidade": "Civil",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-civil-recursos-hidricos-head5-engenharia-ltda-8617482819274321759",
-   "visto_primeiro_em": "2026-12-29T00:32-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00",
-   "resumo": "... Engenheiro Civil - Recursos Hídricos at Head5 Engenharia Ltda. Atuação no setor de geração de energia e infraestrutura, com participação ativa nos estudos hidrológicos e hidráulicos necessários ao desenvolvimento de projetos de…. What you'll do Executar as etapas..."
-  },
-  {
    "id": "jooble--3703260270272414142",
    "titulo": "Engenheiro Civil",
    "empresa": "Summit Inc.",
@@ -4477,7 +4316,7 @@
    "funcao": "Outras funções",
    "slug": "analista-de-engenharia-mecanica-pleno-tecto-data-centers-13005145",
    "visto_primeiro_em": "2026-12-24T15:40-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -4514,7 +4353,7 @@
    "funcao": "Planejamento e controle",
    "slug": "pessoa-engenheira-de-planejamento-timenow-13074174",
    "visto_primeiro_em": "2026-12-24T15:40-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -4576,29 +4415,6 @@
    "visto_primeiro_em": "2026-12-29T00:32-03:00",
    "visto_ultimo_em": "2027-01-01T00:07-03:00",
    "resumo": "...equipe de trabalho, promovendo integração e produtividade. Requisitos obrigatórios: Formação superior completa em Engenharia Civil; Experiência comprovada em construção civil de grande porte; Conhecimento avançado em softwares técnicos como SolidWorks, AutoCAD..."
-  },
-  {
-   "id": "jooble-2780394950304637167",
-   "titulo": "Engenheiro Mecânico - Duque de Caxias/ RJ",
-   "empresa": "VLI",
-   "cidade": "Duque de Caxias",
-   "uf": "RJ",
-   "modelo": "",
-   "contrato": "CLT",
-   "pcd": false,
-   "publicada_em": "2026-12-24",
-   "url": "https://br.jooble.org/jdp/2780394950304637167",
-   "salario": "",
-   "fonte": "Jooble",
-   "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-mecanico-duque-de-caxias-rj-vli-2780394950304637167",
-   "visto_primeiro_em": "2026-12-29T00:32-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00",
-   "resumo": "Há mais de 26 anos, transformamos desafios industriais em soluções estratégicas, técnicas e seguras. Somos referência em Engenharia e Consultoria, atuando ao lado dos principais players da indústria, com projetos que impactam diretamente o desenvolvimento e a performance..."
   },
   {
    "id": "jooble--2469373236762044776",
@@ -4804,7 +4620,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-de-projetos-pl-seguranca-contra-incendio-e-panico-avcb-vemsercbmm-13070888",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -4838,7 +4654,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-eletricista-retrofit-scala-data-centers-13002353",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -4876,7 +4692,7 @@
    "funcao": "Projetos",
    "slug": "arquiteto-de-projetos-industrias-libbs-farmaceutica-13073382",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -4914,7 +4730,7 @@
    "funcao": "Projetos",
    "slug": "analista-de-projetos-engenharia-e-facilities-espacolaser-13072921",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -4952,7 +4768,7 @@
    "funcao": "Outras funções",
    "slug": "especialista-engenharia-i-preferencial-para-mulheres-vemserecoviascerrado-13072088",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -4990,7 +4806,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "lider-de-engenharia-de-integridade-integrity-engineer-lead-modec-13070949",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5027,7 +4843,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-integridade-tronox-brasil-13065785",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5066,7 +4882,7 @@
    "funcao": "Obras e execução",
    "slug": "rodovia-i-coordenador-a-engenharia-obras-motiva-13074639",
    "visto_primeiro_em": "2026-12-23T22:22-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5104,7 +4920,7 @@
    "funcao": "Projetos",
    "slug": "coordenador-de-projetos-arquitetura-shopping-villamar-grupo-mendes-13074568",
    "visto_primeiro_em": "2026-12-23T22:22-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5142,7 +4958,7 @@
    "funcao": "Outras funções",
    "slug": "analista-de-engenharia-i-uberlandia-uberlandia-refrescos-13048057",
    "visto_primeiro_em": "2026-12-23T22:22-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5181,29 +4997,6 @@
    "visto_primeiro_em": "2026-12-29T00:27-03:00",
    "visto_ultimo_em": "2027-01-02T06:07-03:00",
    "resumo": "...contratação de tipo: Efetivo – CLT Jornada: Período Integral Área e especialização profissional: Engenharia - Engenharia Mecânica, Mecatrônica Nível hierárquico: Especialista Requisitos Escolaridade Mínima: Ensino Superior Habilitação para dirigir..."
-  },
-  {
-   "id": "jooble--3235772833165954860",
-   "titulo": "Engenheiro Mecânico - Duque de Caxias/ RJ",
-   "empresa": "IDG ENGENHARIA E CONSULTORIA",
-   "cidade": "Duque de Caxias",
-   "uf": "RJ",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-12-23",
-   "url": "https://br.jooble.org/jdp/-3235772833165954860",
-   "salario": "",
-   "fonte": "Jooble",
-   "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-mecanico-duque-de-caxias-rj-idg-engenharia-e-consultoria-3235772833165954860",
-   "visto_primeiro_em": "2026-12-29T00:32-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00",
-   "resumo": "...e atualização da documentação técnica, conforme procedimentos e padrões estabelecidos. Requisitos: Superior em Engenharia Mecânica; CREA Ativo Experiência comprovada na elaboração de projetos conceituais e básicos para unidades de refino ou instalações industriais..."
   },
   {
    "id": "jooble-870714781689411211",
@@ -5317,7 +5110,7 @@
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-de-planejamento-belo-horizonte-mg-lbr-engenharia-13003660",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5355,7 +5148,7 @@
    "funcao": "Orçamento e custos",
    "slug": "engenheiro-a-de-projetos-pl-gestao-de-custos-vibra-energia-13066172",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5392,7 +5185,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "engenheiro-coordenador-de-seguranca-do-trabalho-itapetininga-sp-seara-jbs-13066296",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5429,7 +5222,7 @@
    "funcao": "Projetos",
    "slug": "especialista-de-projetos-arquitetura-grupo-mendes-13065899",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5467,7 +5260,7 @@
    "funcao": "Projetos",
    "slug": "assistente-de-engenharia-projetos-via-araucaria-13064517",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5505,7 +5298,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "coordenador-engenharia-estrutura-coopercitrus-13064502",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5543,7 +5336,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "gerente-de-engenharia-grupo-real-13064418",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5581,7 +5374,7 @@
    "funcao": "Planejamento e controle",
    "slug": "assistente-de-engenharia-planejamento-grande-sao-paulo-passarelli-13064366",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5619,7 +5412,7 @@
    "funcao": "Ensino e pesquisa",
    "slug": "banco-de-reserva-senai-instrutor-a-de-educacao-profissional-tecnica-engenharia-13064145",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5656,7 +5449,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-seguranca-de-processos-sr-raizen-13042334",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5732,7 +5525,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-drenagem-pl-entrevias-13065517",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5807,7 +5600,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-manufatura-direction-solucoes-empresariais-13036433",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -5824,29 +5617,6 @@
    ],
    "prazo": "2027-02-15",
    "estado": "Pernambuco"
-  },
-  {
-   "id": "jooble--8743827831552802953",
-   "titulo": "Gerente de Contrato (Engenheiro Civil)",
-   "empresa": "CCB Construtora",
-   "cidade": "Goiás",
-   "uf": "",
-   "modelo": "",
-   "contrato": "CLT",
-   "pcd": false,
-   "publicada_em": "2026-12-22",
-   "url": "https://br.jooble.org/jdp/-8743827831552802953",
-   "salario": "",
-   "fonte": "Jooble",
-   "area": "engenharia",
-   "especialidade_slug": "civil",
-   "especialidade": "Civil",
-   "funcao_slug": "gestao",
-   "funcao": "Gestão e coordenação",
-   "slug": "gerente-de-contrato-engenheiro-civil-ccb-construtora-8743827831552802953",
-   "visto_primeiro_em": "2026-12-29T00:32-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00",
-   "resumo": "...Bem-vindo à CCB Construtora!Atuamos no mercado em todos os escopos da construção civil, desde 1986.Empreendimentos finalizados, traduzem a filosofia da empresa que é satisfazer as expectativas do cliente, atendendo prazos acordados e os requisitos de qualidade e segurança..."
   },
   {
    "id": "jooble--2982718862597077852",
@@ -6033,98 +5803,6 @@
    "resumo": "Estamos em busca de um(a) Arquiteto( a) Junior para se juntar à nossa equipe em um escritório de arquitetura e interiores. O profissional será responsável pelo desenvolvimento de projetos executivos e pelo acompanhamento de obras.As principais atribuições incluem: - Monitorar..."
   },
   {
-   "id": "jooble--5541754684290200318",
-   "titulo": "Engenheiro(a) Civil BIM Sênior | Senior Civil BIM...",
-   "empresa": "CTS Group",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-12-22",
-   "url": "https://br.jooble.org/jdp/-5541754684290200318",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "...missão crítica e oportunidades de desenvolvimento em um ambiente global de alta performance. Visão Geral da Posição O(A) Engenheiro(a) Civil BIM Sênior define a estratégia de modelagem BIM/Revit para o escopo de civil/estrutural em projetos de data center e de...",
-   "area": "engenharia",
-   "especialidade_slug": "civil",
-   "especialidade": "Civil",
-   "funcao_slug": "bim",
-   "funcao": "BIM e compatibilização",
-   "slug": "engenheiro-a-civil-bim-senior-senior-civil-bim-cts-group-5541754684290200318",
-   "visto_primeiro_em": "2026-12-29T21:08-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00"
-  },
-  {
-   "id": "jooble--9104471917951842949",
-   "titulo": "Engenheiro(a) Mecânico(a) BIM Júnior | Junior Mechanical...",
-   "empresa": "CTS Group",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-12-22",
-   "url": "https://br.jooble.org/jdp/-9104471917951842949",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "...missão crítica e oportunidades de desenvolvimento em um ambiente global de alta performance. Visão Geral da Posição O(A) Engenheiro(a) Mecânico( a) BIM Júnior apoia o desenvolvimento de modelos BIM/Revit de mecânica (HVAC, refrigeração e tubulações) para data centers...",
-   "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "bim",
-   "funcao": "BIM e compatibilização",
-   "slug": "engenheiro-a-mecanico-a-bim-junior-junior-mechanical-cts-group-9104471917951842949",
-   "visto_primeiro_em": "2026-12-29T21:08-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00"
-  },
-  {
-   "id": "jooble-332350525646207775",
-   "titulo": "Engenheiro(a) Mecânico(a) BIM Sênior | Senior Mechanical...",
-   "empresa": "CTS Group",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-12-22",
-   "url": "https://br.jooble.org/jdp/332350525646207775",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "...missão crítica e oportunidades de desenvolvimento em um ambiente global de alta performance. Visão Geral da Posição O(A) Engenheiro(a) Mecânico( a) BIM Sênior define a estratégia de modelagem BIM/Revit para o escopo de mecânica (HVAC, refrigeração e tubulações) em...",
-   "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "bim",
-   "funcao": "BIM e compatibilização",
-   "slug": "engenheiro-a-mecanico-a-bim-senior-senior-mechanical-cts-group-332350525646207775",
-   "visto_primeiro_em": "2026-12-29T21:08-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00"
-  },
-  {
-   "id": "jooble--1162932081886651543",
-   "titulo": "Engenheiro(a) Mecânico(a) | Mechanical Engineer - Nova...",
-   "empresa": "CTS Group",
-   "cidade": "São Bernardo do Campo",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-12-22",
-   "url": "https://br.jooble.org/jdp/-1162932081886651543",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "...vai construir a infraestrutura crítica que sustenta o crescimento digital do país e do mundo. Sobre a posição Como Engenheiro(a) Mecânico( a) , você será a referência de engenharia de manufatura para o escopo mecânico dos EPODs produzidos na planta de São Bernardo...",
-   "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-a-mecanico-a-mechanical-engineer-nova-cts-group-1162932081886651543",
-   "visto_primeiro_em": "2026-12-29T21:08-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00"
-  },
-  {
    "id": "jooble-3388774004510332441",
    "titulo": "Arquiteto Junior",
    "empresa": "",
@@ -6213,7 +5891,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "gerente-de-contrato-engenheiro-civil-ccb-construtora-13053495",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6250,7 +5928,7 @@
    "funcao": "Obras e execução",
    "slug": "p-p-banco-de-talentos-engenheiro-residente-obras-plano-plano-13061282",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6287,7 +5965,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-obras-campo-largo-via-araucaria-13059776",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6325,7 +6003,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-de-projetos-pl-conceitual-montes-claros-eurofarma-13060557",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6363,7 +6041,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-seguranca-do-trabalho-sao-paulo-sp-vem-pra-vivo-13044804",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6401,7 +6079,7 @@
    "funcao": "Manutenção",
    "slug": "fabrica-carpina-programador-de-engenharia-da-manutencao-pcm-alpargatas-12950904",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6439,7 +6117,7 @@
    "funcao": "Outras funções",
    "slug": "p-p-banco-de-talentos-assistente-de-engenharia-plano-plano-13061241",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6476,7 +6154,7 @@
    "funcao": "Obras e execução",
    "slug": "p-p-banco-de-talentos-analista-de-engenharia-obras-plano-plano-13061189",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6513,7 +6191,7 @@
    "funcao": "Obras e execução",
    "slug": "analista-de-engenharia-controladoria-de-obras-plano-plano-13061056",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6550,7 +6228,7 @@
    "funcao": "Ensino e pesquisa",
    "slug": "senai-es-pesquisador-pl-engenharia-mecanica-findes-13032205",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6588,7 +6266,7 @@
    "funcao": "Outras funções",
    "slug": "cia-aguas-de-itapema-assistente-de-engenharia-conasa-aguas-de-itapema-13060052",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6625,7 +6303,7 @@
    "funcao": "Outras funções",
    "slug": "analista-de-engenharia-de-produto-sve-volkswagen-group-services-south-america-13059419",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6663,7 +6341,7 @@
    "funcao": "Outras funções",
    "slug": "cia-aguas-de-itapema-analista-de-engenharia-conasa-aguas-de-itapema-13059529",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6700,7 +6378,7 @@
    "funcao": "Outras funções",
    "slug": "analista-de-engenharia-mecanica-pleno-guararapes-paineis-13020357",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6737,7 +6415,7 @@
    "funcao": "Outras funções",
    "slug": "pessoa-engenheira-senior-pmo-comgas-13050086",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6775,7 +6453,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-reparos-rotativos-senior-prio-13058949",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -6838,29 +6516,6 @@
    "slug": "engenheiro-a-de-seguranca-do-trabalho-vivo-telefonica-brasil-3926242989484806116",
    "visto_primeiro_em": "2026-12-29T21:08-03:00",
    "visto_ultimo_em": "2027-01-01T03:07-03:00"
-  },
-  {
-   "id": "jooble--8449771162728865479",
-   "titulo": "Engenheiro de Obras",
-   "empresa": "VIA Araucária",
-   "cidade": "Campo Largo",
-   "uf": "PR",
-   "modelo": "",
-   "contrato": "CLT",
-   "pcd": false,
-   "publicada_em": "2026-12-21",
-   "url": "https://br.jooble.org/jdp/-8449771162728865479",
-   "salario": "",
-   "fonte": "Jooble",
-   "area": "engenharia",
-   "especialidade_slug": "civil",
-   "especialidade": "Civil",
-   "funcao_slug": "obras",
-   "funcao": "Obras e execução",
-   "slug": "engenheiro-de-obras-via-araucaria-8449771162728865479",
-   "visto_primeiro_em": "2026-12-29T00:27-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00",
-   "resumo": "...O profissional será responsável pela execução e gestão das obras em campo, orientação aos técnicos de engenharia e fiscalização das empresas terceirizadas, avaliando a qualidade da execução e a produtividade, além de propor soluções técnicas alinhadas às normas e ao plano..."
   },
   {
    "id": "jooble-7758315470171131723",
@@ -7158,7 +6813,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-civil-viva-serenita-biguacu-sc-cba-corp-13025768",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7196,7 +6851,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-a-obras-rd-grupo-equatorial-13043785",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7233,7 +6888,7 @@
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-de-planejamento-araras-brn-construtora-13051967",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7271,7 +6926,7 @@
    "funcao": "Orçamento e custos",
    "slug": "dentista-orcamentista-clinica-odontologica-13048812",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7308,7 +6963,7 @@
    "funcao": "Orçamento e custos",
    "slug": "analista-tecnico-de-orcamentos-engenharia-fiscaltech-12954970",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7346,7 +7001,7 @@
    "funcao": "Orçamento e custos",
    "slug": "engenheiro-de-custos-jr-cacau-park-parques-13054429",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7384,7 +7039,7 @@
    "funcao": "Obras e execução",
    "slug": "coordenador-de-obras-sao-paulo-sp-mais-pet-planos-veterinarios-13056691",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7422,7 +7077,7 @@
    "funcao": "Obras e execução",
    "slug": "coordenador-de-obras-aparecida-de-goiania-gna-mais-pet-planos-veterinarios-13056503",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7498,7 +7153,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-a-de-seguranca-do-trabalho-obras-construcap-13053602",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7536,7 +7191,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "engenheiro-coordenador-de-seguranca-do-trabalho-arteris-administrativo-13040940",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7612,7 +7267,7 @@
    "funcao": "Projetos",
    "slug": "coordenador-a-engenharia-projetos-agua-igua-saneamento-13031820",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7650,7 +7305,7 @@
    "funcao": "Projetos",
    "slug": "coordenador-a-de-projetos-de-arquitetura-hospitalar-metodo-grupo-13053306",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7801,7 +7456,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-desenvolvimento-de-produto-motor-e-pos-tratamento-de-gases-de-13050561",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7838,7 +7493,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-desenvolvimento-de-produto-ats-mercedes-benz-caminhoes-onibus-13050409",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7944,7 +7599,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-civil-pro-mais-gestao-inteligencia-em-pessoas-13046002",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -7982,7 +7637,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-instalacoes-obras-de-acabamento-fino-grupo-htb-13046320",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8043,7 +7698,7 @@
    "funcao": "Orçamento e custos",
    "slug": "engenheiro-custos-obras-de-infraestrutura-grupo-htb-13047322",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8081,7 +7736,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-obras-base-congonhas-mg-grupo-tigre-13046431",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8119,7 +7774,7 @@
    "funcao": "Orçamento e custos",
    "slug": "orcamentista-grupo-normatel-13048256",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8157,7 +7812,7 @@
    "funcao": "Outras funções",
    "slug": "pessoa-engenheira-de-producao-cury-construtora-13023691",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8195,7 +7850,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-equipamentos-sorocaba-sp-michael-page-enterprise-solutions-2-13049316",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8233,7 +7888,7 @@
    "funcao": "Qualidade",
    "slug": "engenheiro-de-qualidade-construcap-13047110",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8271,7 +7926,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-automacao-iii-auren-energia-9532263",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8378,7 +8033,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-campo-solenis-michael-page-enterprise-solutions-2-13048068",
    "visto_primeiro_em": "2026-12-30T10:06-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8462,29 +8117,6 @@
    "visto_primeiro_em": "2026-12-29T00:27-03:00",
    "visto_ultimo_em": "2026-12-31T00:07-03:00",
    "resumo": "...PPerfil de Vaga – Engenheiro de Gerenciamento de Obras Sobre a oportunidade Buscamos um(a) profissional de Engenharia Civil para gerenciamento de obras, com foco em planejamento físico, controle de custos, análise de aditivos e consolidação de informações gerenciais..."
-  },
-  {
-   "id": "jooble-1096801398729435461",
-   "titulo": "Analista de Projetos Mecânicos Pleno - Engenheiro Mecânico",
-   "empresa": "Presto RH Headhunters",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-12-17",
-   "url": "https://br.jooble.org/jdp/1096801398729435461",
-   "salario": "",
-   "fonte": "Jooble",
-   "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "projetos",
-   "funcao": "Projetos",
-   "slug": "analista-de-projetos-mecanicos-pleno-engenheiro-mecanico-presto-rh-headhunters-1096801398729435461",
-   "visto_primeiro_em": "2026-12-29T00:32-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00",
-   "resumo": "...Precisamos de alguém com bastante experiência em desenvolvimento de produtos/projetos mecânicos. Perfil próximo de alcançar uma senioridade. Criação e análise de novos produtos. CAD 3D. Testes de Produtos. Estudar os testes, estudar equipamentos, montar o equipamento..."
   },
   {
    "id": "jooble--150065285962858297",
@@ -8667,7 +8299,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-civil-build-way-2cea5341fe54",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Rio Grande do Sul"
   },
   {
@@ -8690,7 +8322,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-projetos-obras-ii-energisa-13042021",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8728,7 +8360,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-projetos-obras-ii-energisa-13039345",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8789,7 +8421,7 @@
    "funcao": "Orçamento e custos",
    "slug": "orcamentista-linha-de-transmissao-vinci-energies-e-suas-marcas-de-atuacao-13042601",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8827,7 +8459,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-producao-construcap-13039031",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8888,7 +8520,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-senior-producao-edificacoes-aeroportuarias-grupo-htb-13022419",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -8926,7 +8558,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-csn-companhia-siderurgica-nacional-13043681",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -9001,7 +8633,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-my-id-tucuruvi-sao-paulo-arbore-vagas-12966690",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -9038,7 +8670,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-trainee-guarulhos-cavazani-construtora-13041124",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -9075,7 +8707,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-desenvolvimento-de-produto-calibracao-de-motores-mercedes-benz-13039473",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -9112,7 +8744,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-desenvolvimento-de-produto-sistema-de-injecao-mercedes-benz-13039175",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -9259,7 +8891,7 @@
    "especialidade": "Civil",
    "slug": "engenheiro-civil-bahia-salvador-confidencial-13038195",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "area": "engenharia",
    "especialidade_slug": "civil",
    "funcao_slug": "outras",
@@ -9292,7 +8924,7 @@
    "especialidade": "Civil",
    "slug": "engenheiro-a-de-projetos-civil-projeto-para-12-meses-planit-gerenciamento-de-13034773",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "logo": "https://attachments.gupy.io/production/companies/1912/career/2991/images/2020-12-18_00-35_logo.png",
    "area": "engenharia",
    "especialidade_slug": "civil",
@@ -9330,7 +8962,7 @@
    "especialidade": "Mecânica",
    "slug": "engenheiro-a-de-projetos-mecanicos-especialista-em-adequacao-de-maquinas-e-13033891",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "logo": "https://attachments.gupy.io/production/companies/1912/career/2991/images/2020-12-18_00-35_logo.png",
    "area": "engenharia",
    "especialidade_slug": "mecanica",
@@ -9396,7 +9028,7 @@
    "funcao": "Orçamento e custos",
    "slug": "engenheiro-de-planejamento-e-custos-grupo-monto-13034985",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Amazonas",
    "secoes": [
     {
@@ -9433,7 +9065,7 @@
    "funcao": "Orçamento e custos",
    "slug": "especialista-orcamentista-personalizacao-desenvolvimento-imobiliario-jhsf-13032267",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -9471,7 +9103,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-com-atuacao-em-projetos-de-saneamento-itapetininga-sp-engeform-13033911",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -9509,7 +9141,7 @@
    "funcao": "Manutenção",
    "slug": "engenheiro-de-manutencao-villares-metals-13032588",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -9546,7 +9178,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-seguranca-do-trabalho-aparecida-de-goiania-telemont-12986138",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Goiás",
    "secoes": [
     {
@@ -9951,7 +9583,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-seguranca-do-trabalho-sp-confidencial-13027770",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -9988,7 +9620,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-seguranca-do-trabalho-rj-confidencial-13027719",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Rio de Janeiro",
    "secoes": [
     {
@@ -10025,7 +9657,7 @@
    "funcao": "Qualidade",
    "slug": "engenheiro-da-qualidade-frasle-mobility-site-sorocaba-randoncorp-13013121",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -10063,7 +9695,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-obra-i-mitre-realty-12933833",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -10337,7 +9969,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-seguranca-trabalho-goiania-brasilcenter-comunicacoes-12967322",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -10374,7 +10006,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-seguranca-trabalho-brasilcenter-comunicacoes-12967320",
    "visto_primeiro_em": "2026-12-28T19:20-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -10456,7 +10088,7 @@
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-de-planejamento-vinci-energies-e-suas-marcas-de-atuacao-actemium-13030060",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "",
    "secoes": [
     {
@@ -10738,7 +10370,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-ii-projetos-de-infraestrutura-rodoviaria-arteris-engenharia-13020769",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -10993,7 +10625,7 @@
    "especialidade": "Elétrica",
    "slug": "engenheiro-eletricista-grupo-sereng-13017466",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "logo": "https://attachments.gupy.io/production/companies/43861/career/86899/images/2022-08-04_13-24_logo.png",
    "area": "engenharia",
    "especialidade_slug": "eletrica",
@@ -11031,7 +10663,7 @@
    "especialidade": "Elétrica",
    "slug": "engenheiro-eletricista-grupo-sereng-13017390",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "logo": "https://attachments.gupy.io/production/companies/43861/career/86899/images/2022-08-04_13-24_logo.png",
    "area": "engenharia",
    "especialidade_slug": "eletrica",
@@ -11120,7 +10752,7 @@
    "funcao": "Orçamento e custos",
    "slug": "orcamentista-junior-arn-assessoria-em-recursos-humanos-negocios-13015082",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -11158,7 +10790,7 @@
    "funcao": "Projetos",
    "slug": "pessoa-engenheira-de-projetos-timenow-13014466",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Pará",
    "secoes": [
     {
@@ -11196,7 +10828,7 @@
    "funcao": "Gestão e coordenação",
    "slug": "engenheiro-coordenador-de-seguranca-do-trabalho-jaguapita-pr-seara-jbs-13015249",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Paraná",
    "secoes": [
     {
@@ -11233,7 +10865,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-producao-edificacoes-aeroportuarias-grupo-htb-13008509",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -11318,7 +10950,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-gestao-projetos-pleno-foco-em-pavimentacao-vemserecorodovias-13014540",
    "visto_primeiro_em": "2026-12-23T22:22-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -11511,7 +11143,7 @@
    "especialidade": "Civil",
    "slug": "engenheiro-a-de-projetos-civil-industrial-planit-gerenciamento-de-projetos-13010303",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "logo": "https://attachments.gupy.io/production/companies/1912/career/2991/images/2020-12-18_00-35_logo.png",
    "area": "engenharia",
    "especialidade_slug": "civil",
@@ -11549,7 +11181,7 @@
    "especialidade": "Mecânica",
    "slug": "engenheiro-a-de-projetos-mecanico-planit-gerenciamento-de-projetos-13010551",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "logo": "https://attachments.gupy.io/production/companies/1912/career/2991/images/2020-12-18_00-35_logo.png",
    "area": "engenharia",
    "especialidade_slug": "mecanica",
@@ -11585,7 +11217,7 @@
    "fonte": "Gupy",
    "id": "gupy-12982586",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "slug": "arquiteta-o-pleno-sao-paulo-dexco-12982586",
    "area": "arquitetura",
    "especialidade_slug": "arquitetura",
@@ -11622,7 +11254,7 @@
    "fonte": "Gupy",
    "id": "gupy-12953394",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "slug": "arquiteto-pl-aviva-12953394",
    "area": "arquitetura",
    "especialidade_slug": "arquitetura",
@@ -11667,7 +11299,7 @@
    "funcao": "Obras e execução",
    "slug": "gerente-de-obras-sao-paulo-opotunidade-confidencial-12958343",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo"
   },
   {
@@ -11690,7 +11322,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-de-projetos-eletricos-e-automacao-industrial-planit-gerenciamento-13010628",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Bahia",
    "secoes": [
     {
@@ -11728,7 +11360,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-mecanico-a-hvac-build-way-86fbd02a447d",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Rio Grande do Sul"
   },
   {
@@ -11751,7 +11383,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-producao-obra-aam-tamandare-rocontec-rocha-construcao-e-tecnologia-13011025",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -11837,29 +11469,6 @@
    "visto_primeiro_em": "2026-12-29T00:32-03:00",
    "visto_ultimo_em": "2027-01-02T06:07-03:00",
    "resumo": "Vaga | Engenheiro(a) Civil ou Arquiteto(a) para fiscalização de obra Estamos buscando um(a) Engenheiro(a) Civil ou Arquiteto(a) e Urbanista para atuar presencialmente na fiscalização de obra em Pelotas/RS. Requisitos Formação em Engenharia Civil ou Arquitetura e Urbanismo..."
-  },
-  {
-   "id": "jooble--138240291264777761",
-   "titulo": "Engenheiro Civil - Temporário",
-   "empresa": "CXC Global",
-   "cidade": "Niterói",
-   "uf": "RJ",
-   "modelo": "",
-   "contrato": "CLT",
-   "pcd": false,
-   "publicada_em": "2026-12-09",
-   "url": "https://br.jooble.org/jdp/-138240291264777761",
-   "salario": "R$ 14.000",
-   "fonte": "Jooble",
-   "area": "engenharia",
-   "especialidade_slug": "civil",
-   "especialidade": "Civil",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-civil-temporario-cxc-global-138240291264777761",
-   "visto_primeiro_em": "2026-12-29T00:32-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00",
-   "resumo": "...Vaga para Engenheiro Civil - Temporário Área/Setor de atuação: Facilites Carga horária: de 8h – 8 meses – Disponibilidade para trabalhar sábado e domingo. Resumo da Função: Engenheiro Civil Será responsável pela gestão integral de empreendimentos..."
   },
   {
    "id": "jooble--786727612898435568",
@@ -12083,7 +11692,7 @@
    "especialidade": "Civil",
    "slug": "engenheiro-orcamentista-pleno-civil-obras-de-energia-sao-paulo-sp-andrade-13007042",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "logo": "https://attachments.gupy.io/production/companies/57325/career/120361/images/2024-06-17_17-51_companyLogoUrl.jpg",
    "area": "engenharia",
    "especialidade_slug": "civil",
@@ -12149,7 +11758,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-residente-sao-plaenge-13006545",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -12187,7 +11796,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-de-projetos-sr-via-araucaria-13002524",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Paraná",
    "secoes": [
     {
@@ -12225,7 +11834,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-desenvolvimento-eletrico-e-arquitetura-veicular-jr-sao-paulo-13002617",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -12263,7 +11872,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-producao-quimica-jr-cbc-12943062",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -12388,7 +11997,7 @@
    "especialidade": "Civil",
    "slug": "engenheiro-civil-sr-7lm-12994255",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "area": "engenharia",
    "especialidade_slug": "civil",
    "funcao_slug": "outras",
@@ -12514,7 +12123,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-producao-rocontec-rocha-construcao-e-tecnologia-12996650",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -12552,7 +12161,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-seguranca-do-trabalho-gol-linhas-aereas-12995793",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -12589,7 +12198,7 @@
    "funcao": "Outras funções",
    "slug": "arquiteto-legalizacao-7lm-12994296",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Goiás",
    "secoes": [
     {
@@ -12920,7 +12529,7 @@
    "especialidade": "Elétrica",
    "slug": "engenheiro-a-eletricista-sr-brava-energia-12990975",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "area": "engenharia",
    "especialidade_slug": "eletrica",
    "funcao_slug": "outras",
@@ -12985,7 +12594,7 @@
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-a-de-estudos-e-planejamento-pleno-normas-e-padroes-grupo-equatorial-12978922",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Rio Grande do Sul",
    "secoes": [
     {
@@ -13022,7 +12631,7 @@
    "funcao": "Planejamento e controle",
    "slug": "coordenador-de-planejamento-e-obras-arquitetura-e-interiores-grupo-moas-12991447",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -13060,7 +12669,7 @@
    "funcao": "Obras e execução",
    "slug": "coordenador-de-obras-e-expansao-pagina-de-carreiras-confidencial-12990883",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -13115,7 +12724,7 @@
    "especialidade": "Elétrica",
    "slug": "engenheiro-eletricista-csn-companhia-siderurgica-nacional-12983383",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "area": "engenharia",
    "especialidade_slug": "eletrica",
    "funcao_slug": "outras",
@@ -13176,7 +12785,7 @@
    "especialidade": "Civil",
    "slug": "engenheiro-civil-brasilia-df-venha-trabalhar-no-cte-12984555",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "area": "engenharia",
    "especialidade_slug": "civil",
    "funcao_slug": "outras",
@@ -13213,7 +12822,7 @@
    "especialidade": "Civil",
    "slug": "engenheiro-a-civil-sr-cacau-park-parques-12982572",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "area": "engenharia",
    "especialidade_slug": "civil",
    "funcao_slug": "outras",
@@ -13256,7 +12865,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-seguranca-do-trabalho-confidencial-12984185",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -13293,7 +12902,7 @@
    "funcao": "Orçamento e custos",
    "slug": "engenheiro-de-custos-senior-nivel-brasil-diase-construcoes-ltda-12980916",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -13331,7 +12940,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-seguranca-do-trabalho-santa-rita-pb-alpargatas-12939398",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Paraíba",
    "secoes": [
     {
@@ -13560,7 +13169,7 @@
    "funcao": "Orçamento e custos",
    "slug": "orcamentista-motores-eletricos-data-engenharia-12972080",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Minas Gerais",
    "secoes": [
     {
@@ -13598,7 +13207,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-de-projetos-senior-smurfit-westrock-brasil-12975438",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -13636,7 +13245,7 @@
    "funcao": "Perícia, laudos e avaliação",
    "slug": "engenheiro-de-seguranca-do-trabalho-perito-rolandia-pr-seara-jbs-12971685",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Paraná",
    "secoes": [
     {
@@ -13673,7 +13282,7 @@
    "funcao": "Outras funções",
    "slug": "analista-urbanismo-junior-construtora-alea-12964090",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -13751,7 +13360,7 @@
    "especialidade": "Elétrica",
    "slug": "engenheiro-eletricista-grupo-sereng-12966127",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "logo": "https://attachments.gupy.io/production/companies/43861/career/86899/images/2022-08-04_13-24_logo.png",
    "area": "engenharia",
    "especialidade_slug": "eletrica",
@@ -13789,7 +13398,7 @@
    "especialidade": "Civil",
    "slug": "engenheiro-a-civil-especialista-orcamento-vinci-energies-e-suas-marcas-de-12969393",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "area": "engenharia",
    "especialidade_slug": "civil",
    "funcao_slug": "orcamento",
@@ -13827,7 +13436,7 @@
    "especialidade": "Civil",
    "slug": "engenheiro-custos-construcao-civil-grupo-htb-12960734",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "area": "engenharia",
    "especialidade_slug": "civil",
    "funcao_slug": "orcamento",
@@ -13865,7 +13474,7 @@
    "especialidade": "Mecânica",
    "slug": "pessoa-engenheira-de-projetos-mecanica-timenow-12958245",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "logo": "https://attachments.gupy.io/production/companies/296/career/206/images/2021-04-22_19-36_logo.jpg",
    "area": "engenharia",
    "especialidade_slug": "mecanica",
@@ -13912,29 +13521,6 @@
    "resumo": "VAGA ENGENHEIRO CIVIL DE OBRAS O que você vai fazer: Visitar as obras e acompanhar a execução dos serviços. Organizar as frentes de trabalho com as equipes e os empreiteiros. Acompanhar o cronograma e antecipar necessidades de materiais e mão de obra. Conferir..."
   },
   {
-   "id": "jooble--7913250635660869280",
-   "titulo": "Engenheiro Civil",
-   "empresa": "MARCIO DE ARAUJO DIAS",
-   "cidade": "Pelotas",
-   "uf": "RS",
-   "modelo": "",
-   "contrato": "Temporário, Efetivo",
-   "pcd": false,
-   "publicada_em": "2026-12-01",
-   "url": "https://br.jooble.org/jdp/-7913250635660869280",
-   "salario": "R$ 9.000",
-   "fonte": "Jooble",
-   "area": "engenharia",
-   "especialidade_slug": "civil",
-   "especialidade": "Civil",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-civil-marcio-de-araujo-dias-7913250635660869280",
-   "visto_primeiro_em": "2026-12-29T00:32-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00",
-   "resumo": "...PERFIL TÉCNICO (Conhecimentos técnicos específicas necessárias para desempenhar a função): # Graduação completa em Engenharia Civil e registro ativo no CREA; # Conhecimento de execução e acompanhamento de obras, métodos construtivos e etapas de obra; #..."
-  },
-  {
    "id": "jooble--728333727643645677",
    "titulo": "Engenheiro Civil",
    "empresa": "Portal Emprega Curitiba",
@@ -13977,7 +13563,7 @@
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-a-de-planejamento-integridade-estrutural-timenow-12966095",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Minas Gerais",
    "secoes": [
     {
@@ -14015,7 +13601,7 @@
    "funcao": "Obras e execução",
    "slug": "coordenador-engenharia-obras-aeroportuarias-lado-ar-grupo-htb-12961757",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -14103,29 +13689,6 @@
    "resumo": "...Regime de contratação de tipo: Efetivo – CLT Jornada: Noturno Área e especialização profissional: Engenharia - Engenharia Mecânica, Mecatrônica Nível hierárquico: Supervisor Requisitos Escolaridade Mínima: Ensino Superior Benefícios adicionais..."
   },
   {
-   "id": "jooble-162003127210606607",
-   "titulo": "Pessoa Engenheira de Campo (Mecânica)",
-   "empresa": "Timenow",
-   "cidade": "São Luís",
-   "uf": "MA",
-   "modelo": "",
-   "contrato": "CLT",
-   "pcd": false,
-   "publicada_em": "2026-12-01",
-   "url": "https://br.jooble.org/jdp/162003127210606607",
-   "salario": "",
-   "fonte": "Jooble",
-   "resumo": "What You'll Do Develop and monitor mechanical engineering projects. Prepare and analyze equipment and material data sheets. Oversee installation and industrial modifications while ensuring compliance with project deadlines, scope, cost, and technical quality. What ...",
-   "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "obras",
-   "funcao": "Obras e execução",
-   "slug": "pessoa-engenheira-de-campo-mecanica-timenow-162003127210606607",
-   "visto_primeiro_em": "2026-12-29T21:08-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00"
-  },
-  {
    "titulo": "Engenheiro Civil",
    "empresa": "Flora Cosméticos e Limpeza",
    "cidade": "São Paulo",
@@ -14140,7 +13703,7 @@
    "especialidade": "Civil",
    "slug": "engenheiro-civil-flora-cosmeticos-e-limpeza-12896900",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "area": "engenharia",
    "especialidade_slug": "civil",
    "funcao_slug": "outras",
@@ -14244,7 +13807,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-residente-obras-sao-bernardo-do-campo-plano-plano-12960731",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -14282,7 +13845,7 @@
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-planejamento-e-controle-concrejato-engenharia-12864746",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -14320,7 +13883,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-especialista-de-projetos-mecanicos-axia-energia-12916839",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -14454,52 +14017,6 @@
    "resumo": "... Engenheiro Mecânico Pleno Essa vaga é no modelo híbrido na nossa unidade de São Bernardo do Campo - SP . Sumário O Engenheiro Mecânico é responsável pela pesquisa e desenvolvimento de design mecânico, simulação e testes para contribuir para o desenvolvimento de uma..."
   },
   {
-   "id": "jooble-3429699061640890954",
-   "titulo": "Engenheiro(a) Mecânico(a) de Projetos Sênior | Senior...",
-   "empresa": "CTS Group",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-11-28",
-   "url": "https://br.jooble.org/jdp/3429699061640890954",
-   "salario": "",
-   "fonte": "Jooble",
-   "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "projetos",
-   "funcao": "Projetos",
-   "slug": "engenheiro-a-mecanico-a-de-projetos-senior-senior-cts-group-3429699061640890954",
-   "visto_primeiro_em": "2026-12-29T00:32-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00",
-   "resumo": "...missão crítica e oportunidades de desenvolvimento em um ambiente global de alta performance. Visão Geral da Posição O(A) Engenheiro(a) Mecânico( a) de Projetos Sênior define a estratégia de engenharia de refrigeração (cooling) e HVAC para data centers e instalações de..."
-  },
-  {
-   "id": "jooble-6587927078054824073",
-   "titulo": "Engenheiro(a) Mecânico(a) de Projetos Júnior | Junior...",
-   "empresa": "CTS Group",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-11-28",
-   "url": "https://br.jooble.org/jdp/6587927078054824073",
-   "salario": "",
-   "fonte": "Jooble",
-   "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "projetos",
-   "funcao": "Projetos",
-   "slug": "engenheiro-a-mecanico-a-de-projetos-junior-junior-cts-group-6587927078054824073",
-   "visto_primeiro_em": "2026-12-29T00:32-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00",
-   "resumo": "...missão crítica e oportunidades de desenvolvimento em um ambiente global de alta performance. Visão Geral da Posição O(A) Engenheiro(a) Mecânico( a) de Projetos Júnior apoia o projeto e a entrega de sistemas de refrigeração (cooling) e HVAC para data centers e..."
-  },
-  {
    "titulo": "Engenheiro de Segurança do Trabalho",
    "empresa": "Confidencial",
    "cidade": "Santos",
@@ -14519,7 +14036,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-seguranca-do-trabalho-confidencial-12954149",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -14579,7 +14096,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-producao-obras-de-infraestrutura-grande-sao-paulo-passarelli-12958050",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -14617,7 +14134,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-producao-obras-de-infraestrutura-grande-sao-paulo-passarelli-12957739",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -14655,7 +14172,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-de-producao-obras-de-infraestrutura-rio-de-janeiro-passarelli-12957614",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Rio de Janeiro",
    "secoes": [
     {
@@ -14693,7 +14210,7 @@
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-de-planejamento-obras-de-infraestrutura-grande-sao-paulo-passarelli-12955627",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -14731,7 +14248,7 @@
    "funcao": "Orçamento e custos",
    "slug": "orcamentista-de-obras-itaim-bibi-movida-aluguel-de-carros-12861609",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -14769,7 +14286,7 @@
    "funcao": "Orçamento e custos",
    "slug": "coordenador-orcamentista-itaim-bibi-movida-aluguel-de-carros-12861607",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -14807,7 +14324,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-producao-edificacoes-sao-paulo-passarelli-12955817",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -14845,7 +14362,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-gestao-projetos-jr-vaga-afirmativa-para-mulheres-vemserecorodovias-12956453",
    "visto_primeiro_em": "2026-12-23T22:22-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -14883,7 +14400,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-gestao-projetos-senior-vemserecorodovias-12956403",
    "visto_primeiro_em": "2026-12-23T22:22-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -14921,7 +14438,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-gestao-projetos-pleno-vemserecorodovias-12956328",
    "visto_primeiro_em": "2026-12-23T22:22-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -14959,7 +14476,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-gestao-projetos-junior-vemserecorodovias-12956278",
    "visto_primeiro_em": "2026-12-23T22:22-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -15065,7 +14582,7 @@
    "funcao": "Ensino e pesquisa",
    "slug": "1014-2026-instrutor-de-areas-especificas-pl-engenheiro-eletricista-senai-juina-12861279",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Mato Grosso",
    "secoes": [
     {
@@ -15328,7 +14845,7 @@
    "especialidade": "Elétrica",
    "slug": "engenheiro-eletricista-comissionamento-scala-data-centers-12736515",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "area": "engenharia",
    "especialidade_slug": "eletrica",
    "funcao_slug": "obras",
@@ -15366,7 +14883,7 @@
    "especialidade": "Elétrica",
    "slug": "engenheiro-eletricista-shared-operations-grupos-geradores-scala-data-centers-12797672",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "area": "engenharia",
    "especialidade_slug": "eletrica",
    "funcao_slug": "outras",
@@ -15409,7 +14926,7 @@
    "funcao": "Obras e execução",
    "slug": "gerente-de-obras-sr-cba-corp-12935754",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Santa Catarina",
    "secoes": [
     {
@@ -15447,7 +14964,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-a-projetista-ii-csn-companhia-siderurgica-nacional-12943169",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -15594,7 +15111,7 @@
    "especialidade": "Mecânica",
    "slug": "engenheiro-mecanico-retrofit-scala-data-centers-12814353",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "area": "engenharia",
    "especialidade_slug": "mecanica",
    "funcao_slug": "outras",
@@ -15637,7 +15154,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-de-producao-brn-construtora-12936128",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -15698,7 +15215,7 @@
    "funcao": "Projetos",
    "slug": "engenheiro-de-projetos-betunel-oficial-12940169",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -15728,7 +15245,7 @@
    "funcao": "Obras e execução",
    "slug": "engenheiro-comissionamento-hvac-tkms-estaleiro-brasil-sul-12931327",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Santa Catarina",
    "secoes": [
     {
@@ -15766,7 +15283,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-a-de-seguranca-do-trabalho-senior-mina-subterranea-corex-copper-12843645",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Pará",
    "secoes": [
     {
@@ -15851,7 +15368,7 @@
    "funcao": "Outras funções",
    "slug": "engenheiro-mecanico-junior-afirmativa-pcd-michael-page-enterprise-solutions-2-12934853",
    "visto_primeiro_em": "2026-12-29T11:07-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "secoes": [
     {
      "titulo": "Descrição da vaga",
@@ -15882,7 +15399,7 @@
    "especialidade": "Civil",
    "slug": "supervisor-de-obras-engenheiro-civil-construtora-mega-12931136",
    "visto_primeiro_em": "2026-12-16T06:00-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "area": "engenharia",
    "especialidade_slug": "civil",
    "funcao_slug": "obras",
@@ -15925,7 +15442,7 @@
    "funcao": "Outras funções",
    "slug": "arquiteto-construtora-mega-12933178",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -15965,29 +15482,6 @@
    "visto_primeiro_em": "2026-12-29T00:32-03:00",
    "visto_ultimo_em": "2027-01-02T06:07-03:00",
    "resumo": "Estamos com uma oportunidade de parceria na área de Elétrica. Responsabilidades Experiencias em projetos de termoeletricas (UTE); Projetar e supervisionar a instalação de sistemas elétricos no segmento industrial, de acordo com os códigos e normas vigentes; ..."
-  },
-  {
-   "id": "jooble-1831394104656965201",
-   "titulo": "Engenheiro Mecânico - PJ",
-   "empresa": "Fox Engenharia e Consultoria",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modelo": "",
-   "contrato": "",
-   "pcd": false,
-   "publicada_em": "2026-11-23",
-   "url": "https://br.jooble.org/jdp/1831394104656965201",
-   "salario": "",
-   "fonte": "Jooble",
-   "area": "engenharia",
-   "especialidade_slug": "mecanica",
-   "especialidade": "Mecânica",
-   "funcao_slug": "outras",
-   "funcao": "Outras funções",
-   "slug": "engenheiro-mecanico-pj-fox-engenharia-e-consultoria-1831394104656965201",
-   "visto_primeiro_em": "2026-12-29T00:32-03:00",
-   "visto_ultimo_em": "2026-12-30T06:07-03:00",
-   "resumo": "...Estamos com uma oportunidade de parceria na área de Mecânica. Responsabilidades Verificar, acompanhar e analisar os projetos, atuando como o fiscal da empresa de engenharia contratada; Garantir a conformidade técnica e a qualidade dos projetos; Identificar..."
   },
   {
    "id": "jooble--1184260184435847463",
@@ -16124,7 +15618,7 @@
    "funcao": "Planejamento e controle",
    "slug": "engenheiro-de-planejamento-incorporacao-imobiliaria-passarelli-12920041",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -16162,7 +15656,7 @@
    "funcao": "Orçamento e custos",
    "slug": "especialista-de-engenharia-expansao-orcamentista-de-obras-rd-saude-12922702",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "São Paulo",
    "secoes": [
     {
@@ -16322,7 +15816,7 @@
    "funcao": "Orçamento e custos",
    "slug": "dentista-avaliador-a-orcamentista-unidade-de-olinda-oral-sin-implantes-12911749",
    "visto_primeiro_em": "2026-12-23T16:28-03:00",
-   "visto_ultimo_em": "2027-01-02T06:07-03:00",
+   "visto_ultimo_em": "2027-01-02T09:08-03:00",
    "estado": "Pernambuco",
    "secoes": [
     {
